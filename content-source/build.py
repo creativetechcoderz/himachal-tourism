@@ -1,0 +1,166 @@
+import markdown,re,json,sys,urllib.parse
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+OUT='../himachal-tourism/content-updates/'
+HT='https://himachaltourism.gov.in/destination/'
+def off(s,n=None): return (HT+s+'/','Himachal Tourism: '+(n or s.title()),'distances and local facts')
+S={k:off(k) for k in 'kangra chamba shimla kinnaur hamirpur sirmaur mandi bilaspur solan una'.split()}
+S['kullu']=off('kullu-2','Kullu'); S['spiti']=off('spiti-valley','Spiti Valley')
+S.update({
+'incspiti':('https://www.incredibleindia.gov.in/en/himachal-pradesh/spiti-valley','Incredible India: Spiti Valley','permits for foreign visitors'),
+'rohtang':('https://milemarked.com/blog/rohtang-pass-ngt-permit-guide','MileMarked: Rohtang permit guide','fees and closed days, checked October 2026'),
+'milemark':('https://milemarked.com/blog/rohtang-pass-ngt-permit-guide','MileMarked: Rohtang and Lahaul entry rules','checked October 2026'),
+'trib':('https://www.tribuneindia.com/news/himachal/himachal-trek-without-permission-pay-your-rescue-bill','The Tribune: Kangra winter trekking order','December 2026'),
+'triundstay':('https://www.dharamshalastay.com/blog/triund-camping-guide','Dharamshala Stay: Triund camping rules and fees','October 2026'),
+'birdheeraj':('https://discoverwithdheeraj.com/bir-billing-more-than-paragliding-2/','Discover with Dheeraj: Bir Billing','heights and prices, October 2026'),
+'week':('https://www.theweek.in/wire-updates/national/2025/07/14/des63-hp-adventure-activities-ban.html','The Week / PTI: monsoon ban on adventure sports',''),
+'cdc':('https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes','CDC: Travel to high altitudes','altitude advice'),
+'hpsdma':('https://www.hpsdma.nic.in/','Himachal Pradesh State Disaster Management Authority','emergency numbers'),
+'ghnp':('https://greathimalayannationalpark.org/plan-your-trip/fees-rules-and-guidelines/','Great Himalayan National Park: fees and rules',''),
+'kheer':('https://www.himsafar.in/blog/kheerganga-trek-from-kasol-day-trek-guide','Himsafar: Kheerganga camping ban',''),
+})
+S.pop('asi',None)
+P={ # file, author, licence, licence url, alt
+'camping':('Camping site at Triund (16260095996).jpg','Ashish Gupta','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/','Tents on the grassy ridge at Triund'),
+'rafting':('Himachal Pradesh.jpg','Balaji.B','CC BY-SA 2.0','https://creativecommons.org/licenses/by-sa/2.0/','White-water rafting on the Beas River in Himachal Pradesh'),
+'skiing':('Skiing manali.jpg','Saurc zlunag at English Wikipedia','Public domain','','Skiers on the slope at Solang near Manali'),
+'ghnp':('Great Himalayan National Park Mountain View.jpg','Pbhuker007','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','Snowy ridges seen from the Great Himalayan National Park'),
+'mcleod':('McLeodganj, view.jpg','Raghbirkhanna','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','McLeod Ganj on its wooded hillside'),
+'kalpa':('Kinner Kailash Mountain Range (edited).jpg','Anubhav Agarwal, edited by UnpetitproleX','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','The Kinner Kailash range above Kalpa at dawn'),
+'chitkul':('Chitkul Kinnaur.jpg','Shivendujha','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','Snow peaks above Chitkul in Kinnaur'),
+'bharmour':('Chaurasi temple complex courtyard (6133608552).jpg','Varun Shiv Kapur','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/','Courtyard of the Chaurasi temple complex in Bharmour'),
+'siddu':('Traditional Kulluvi Siddu.jpg','Rajani Gairshail','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','Kulluvi siddu, a steamed bread, served with ghee and chutney'),
+'sujanpur':('0051123 Narbadeshwar temple, Sujanpur Tira, Himachal Pradesh 008.jpg','Ms Sarah Welch','CC0','https://creativecommons.org/publicdomain/zero/1.0/','Narbadeshwar temple at Sujanpur Tira'),
+'rewalsar':('Rewalsar Lake.jpg','Ritpr9','CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/','Rewalsar Lake and its town in Mandi district'),
+'barot':('Uhl River at Barot Oct 2017 D72 2280.jpg','Timothy Gonsalves','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','The Uhl River at Barot'),
+'paonta':('Gurudwara Shri Paonta Sahib.jpg','Aarti Jadli','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','Paonta Sahib gurdwara lit up at night'),
+'tirthan':('TirthanRiver.jpg','Ankitwadhwa10','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','The Tirthan River in its forested valley'),
+'chail':('Mahakali Temple, Chail.jpg','Vinish K Saini','CC BY-SA 2.0','https://creativecommons.org/licenses/by-sa/2.0/','Kali Ka Tibba temple at Chail'),
+'narkanda':('Hatu Peak India1.jpg','Gv3101992','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','Snow-covered forest on Hatu Peak, seen from Narkanda'),
+'p-safety':('Atal Tunnel 01 (cropped).jpg','Jagseer S Sidhu','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','Mountain road with crash barriers near the Atal Tunnel'),
+'p-altitude':('Kunzum La-29-pass height-choerten-2016-gje.jpg','Gerd Eichmann','CC BY 4.0','https://creativecommons.org/licenses/by/4.0/','Chortens and prayer flags at Kunzum La, about 4,550 m'),
+'p-kinnaur':('Nako Lake and Nako Village, Himachal Pradesh.jpg','Snotch','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/','Nako lake and village in Kinnaur in autumn'),
+'p-mandi':('Batheri Village Mandi Himachal Jul20 D72 16806.jpg','Timothy A. Gonsalves','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','Batheri village and its green fields in Mandi district'),
+'p-reach':('Himalayan Queen Train.jpg','Raghavan V','CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/','The Himalayan Queen toy train on the Kalka-Shimla line'),
+'p-village':('Arnehar House Mandi Himachal Mar18 D72 6034.jpg','Timothy A. Gonsalves','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','A traditional village house with a slate roof in Mandi district'),
+'p-respect':('Village Wheat Mandi Himachal Mar19 D72 10092.jpg','Timothy A. Gonsalves','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','Wheat terraces around a village in Mandi district'),
+'p-responsible':('Forest Etiquette.jpg','Ankitwadhwa10','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','A Hindi forest sign in the Great Himalayan National Park asking visitors to let wildlife roam free'),
+'p-roadtrip':('Leo Spiti NH505 Himachal Jun18 D72 6785.jpg','Timothy A. Gonsalves','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','The NH505 highway winding through the mountains near Leo in Kinnaur'),
+'p-besttime':('Himalayas from Kullu Valley, Himachal Pradesh.jpg','Dainis Matisons','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/','Snow peaks above the Kullu valley'),
+'p-pack':('Kullu Valley, Bus, India.jpg','Vyacheslav Argenberg','CC BY 4.0','https://creativecommons.org/licenses/by/4.0/','A state bus with luggage on its roof on a mountain road in the Kullu valley'),
+'p-firsttime':('Kullu Valley near Manali, Himachal Pradesh, India.jpg','UnpetitproleX','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','The Kullu valley near Manali under snow peaks'),
+'p-trekking':('Bhirgu lake.jpg','Vishalwiki2606','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','Bhrigu Lake ringed by snow above Manali'),
+'p-temples':('Bhimakali Temple Complex, Sarahan, Himachal Pradesh.jpg','Rakeshk9548','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','The Bhimakali temple complex at Sarahan'),
+'p-paragliding':('Paragliders at Solang Valley, Manali.jpg','Madhumita Das','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','A paraglider over the Solang valley near Manali'),
+'p-kangra':('After the overnight snowfall (22357968579).jpg','Ashish Gupta','CC BY 2.0','https://creativecommons.org/licenses/by/2.0/','Fresh snow on the Dhauladhar range in Kangra'),
+'p-slow':('Houses Fields Kundakh Mandi Mar26 A7CR 10628.jpg','Timothy A. Gonsalves','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','Village houses among terraced fields at Kundakh in Mandi district'),
+'p-spiti':('1000 Year loop.jpg','Pranav perspective','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/','Key Monastery above the Spiti valley at sunset'),
+}
+FM={'alt':'ht_fact_altitude','time':'ht_fact_time_needed','town':'ht_fact_nearest_town','rail':'ht_fact_nearest_rail','air':'ht_fact_nearest_air'}
+# 9.3.0: batches written later keep their sources and photos in JSON files next to their text.
+import glob as _g
+for fn in sorted(_g.glob('sources-*.json')): S.update({k:tuple(v) for k,v in json.load(open(fn,encoding='utf-8')).items()})
+for fn in sorted(_g.glob('photos-*.json')):
+    for k,v in json.load(open(fn,encoding='utf-8')).items():
+        assert k not in P,k; P[k]=tuple(v)
+# Fact-check corrections (facts.json): each becomes a 'fix' update and a line on the Corrections page.
+FACTS=json.load(open('facts.json',encoding='utf-8')) if os.path.exists('facts.json') else {'pages':{},'log':''}
+FILES=[f for f in ['a%d'%i for i in range(1,30)] if os.path.exists(f+'.txt')]
+items=[]; man={}
+for f in FILES:
+    for chunk in re.split(r'^@@ ',open(f+'.txt',encoding='utf-8').read().replace('@@CORRECTIONS@@',FACTS['log']),flags=re.M)[1:]:
+        head,body=chunk.split('\n',1); h=[x.strip() for x in head.split('|')]
+        assert len(h)==9,head
+        key,typ,slug,label,mode,title,dist,photo,src=h
+        meta={}
+        while True:
+            m=re.match(r'(ex|an|d|f): (.*)\n',body)
+            if not m: break
+            meta[m[1]]=m[2].strip(); body=body[m.end():]
+        body=body.strip()+'\n'
+        warn=lambda m:'<div class="ht-warning">'+markdown.markdown(m[1],extensions=['extra'])[3:-4]+'</div>'
+        body=re.sub(r'^!! (.*)$',warn,body,flags=re.M)
+        html=markdown.markdown(body,extensions=['tables','md_in_html','sane_lists'])
+        ss=[S[s] for s in src.split(',') if s in S]
+        lis='\n'.join(f'<li><a href="{u}">{n}</a>{", for "+w if w and not re.search(r"20\d\d|ber$",w) else (", "+w if w else "")}</li>' for u,n,w in ss)
+        note='Checked in December 2026. Prices, rules and road conditions change, so confirm locally before you go.'
+        tail=f'\n<h2>Sources</h2>\n<ul>\n{lis}\n</ul>\n<p><em>{note}</em></p>' if ss else ''
+        if src and len(ss)!=len(src.split(',')): print('UNKNOWN SOURCE',key,[x for x in src.split(',') if x not in S])
+        if photo and photo not in P: print('UNKNOWN PHOTO',key,photo)
+        if mode=='insert': open(OUT+key+'.end.html','w').write(tail.strip()+'\n')
+        else: html+=tail
+        open(OUT+key+'.html','w').write(html+'\n')
+        fields={'last_reviewed':'2026-12-24'}
+        if typ=='page': fields={}
+        if 'ex' in meta: fields['post_excerpt']=meta['ex']
+        if 'an' in meta: fields['answer_first']=meta['an']
+        for kv in filter(None,meta.get('f','').split(';')):
+            k,v=kv.split('=',1); fields[FM[k]]=v
+        if dist and mode=='create': fields['destination_district']=dist
+        e=dict(type=typ,slug=slug,label=label,mode=mode,fields=fields)
+        if title: e['title']=title
+        if 'd' in meta:
+            e['desc']=meta['d']
+            if len(meta['d'])>158: print('LONG',key,len(meta['d']))
+        if photo: e['photo']=photo
+        assert key not in man; man[key]=e
+man_extra={
+ 'x-bilaspur':dict(type='district',slug='bilaspur',label='Bilaspur: remove old questions that contradict the new guide',mode='patch',clear=['faq_items','district_faqs','faqs'],fields={}),
+ 'x-camping':dict(type='activity',slug='camping',label='Camping: photo and search description',mode='patch',photo='camping',fields={},desc='Camping in Himachal: where it is allowed, where it is banned, best months, packing list and what to ask an operator.'),
+ 'x-kasol':dict(type='destination',slug='kasol',label='Kasol: search description',mode='patch',fields={},desc='Kasol travel guide: real distances, a 3-day plan, Kheerganga day-trek rules, best months and Parvati Valley safety.'),
+ 'x-safety':dict(type='travel_guide',slug='himachal-travel-safety-tips',label='Travel safety: search description',mode='patch',fields={},desc='Himachal travel safety: emergency numbers, monsoon and snow risks, hill driving, rivers, altitude signs and trek rules.'),
+ 'x-about':dict(type='page',slug='about',label='About: shorter search description',mode='patch',fields={},desc='About Himachal-tourism.com, an independent guide to the districts, destinations, culture and seasons of Himachal Pradesh.'),
+ 'x-contact':dict(type='page',slug='contact',label='Contact: shorter search description',mode='patch',fields={},desc='Contact the Himachal-tourism.com team with corrections, guide feedback, content ideas or partnership enquiries.'),
+ 'x-terms':dict(type='page',slug='terms',label='Terms: shorter search description',mode='patch',fields={},desc='Terms for using Himachal-tourism.com: travel information limits, external links, copyright and corrections.'),
+ 'x-privacy':dict(type='page',slug='privacy-policy',label='Privacy Policy: remove notes meant for the site owner',mode='patch',fields={},swap=[
+  [' This notice must be updated to match the tools actually active on the live website.',' This website loads a Google tag, which helps us measure visits.'],
+  ['The exact cookies depend on the services enabled. Review your browser settings to manage cookies, and update this policy whenever tracking or marketing tools change.','The exact cookies depend on the services in use. You can block or delete cookies in your browser settings.'],
+  ['To understand aggregate website usage if analytics are enabled.','To understand overall website usage.'],
+  [' A production version should add contact and handling procedures appropriate to applicable law.',' If you believe a child has sent us personal information, please contact us.'],
+  ['This policy should be reviewed whenever forms, analytics, advertising, newsletter, booking or other third-party services are added or changed. The website owner should insert a verified effective date before relying on this notice.','We may update this policy when the services used on this website change. The latest version is always on this page.'],
+  [' Do not publish an email address or other contact detail unless it is monitored and approved for public use.',''],
+  ['This is general website copy and is not legal advice. The site owner should verify it against the services actually used and applicable law before publication.','Last updated: 24 December 2026.'],
+ ]),
+ 'y-safety':dict(type='travel_guide',slug='himachal-travel-safety-tips',label='Travel safety: new main photo',mode='photo',photo='p-safety',fields={}),
+ 'y-altitude':dict(type='post',slug='first-high-altitude-trip-himachal',label='First high-altitude trip: new main photo',mode='photo',photo='p-altitude',fields={}),
+ 'y-kinnaur':dict(type='post',slug='planning-kinnaur-shoulder-season',label='Kinnaur shoulder season: new main photo',mode='photo',photo='p-kinnaur',fields={}),
+ 'y-mandi':dict(type='post',slug='why-mandi-deserves-more-than-a-stopover',label='Why Mandi deserves more than a stopover: new main photo',mode='photo',photo='p-mandi',fields={}),
+ 'y-reach':dict(type='travel_guide',slug='how-to-reach-himachal-pradesh',label='How to reach Himachal: new main photo',mode='photo',photo='p-reach',fields={}),
+ 'y-village':dict(type='activity',slug='village-culture-experiences',label='Village culture experiences: new main photo',mode='photo',photo='p-village',fields={}),
+ 'y-respect':dict(type='post',slug='respectful-travel-himachal-villages',label='Respectful travel in villages: new main photo',mode='photo',photo='p-respect',fields={}),
+ 'y-responsible':dict(type='travel_guide',slug='responsible-tourism-in-himachal-pradesh',label='Responsible tourism: new main photo',mode='photo',photo='p-responsible',fields={}),
+ 'y-roadtrip':dict(type='travel_guide',slug='himachal-road-trip-guide',label='Road trip guide: new main photo',mode='photo',photo='p-roadtrip',fields={}),
+ 'y-besttime':dict(type='travel_guide',slug='best-time-to-visit-himachal-pradesh',label='Best time to visit: new main photo',mode='photo',photo='p-besttime',fields={}),
+ 'y-pack':dict(type='post',slug='what-to-pack-himachal-road-trip',label='What to pack for a road trip: new main photo',mode='photo',photo='p-pack',fields={}),
+ 'y-firsttime':dict(type='travel_guide',slug='himachal-travel-guide-for-first-time-visitors',label='First-time visitors: new main photo',mode='photo',photo='p-firsttime',fields={}),
+ 'y-trekking':dict(type='activity',slug='trekking',label='Trekking: new main photo',mode='photo',photo='p-trekking',fields={}),
+ 'y-temples':dict(type='activity',slug='temple-monastery-visits',label='Temple and monastery visits: new main photo',mode='photo',photo='p-temples',fields={}),
+ 'y-paragliding':dict(type='activity',slug='paragliding',label='Paragliding: new main photo',mode='photo',photo='p-paragliding',fields={}),
+ 'y-kangra':dict(type='post',slug='kangra-beyond-dharamshala',label='Kangra beyond Dharamshala: new main photo',mode='photo',photo='p-kangra',fields={}),
+ 'y-slow':dict(type='post',slug='why-slow-travel-works-in-himachal-pradesh',label='Slow travel: new main photo',mode='photo',photo='p-slow',fields={}),
+ 'f-bilaspur-desc':dict(type='district',slug='bilaspur',label='Bilaspur: shorter search description',mode='fix',fields={},swap=[],desc='Bilaspur travel guide: Gobind Sagar Lake, Naina Devi temple, Bhakra Dam, Kandrour Bridge, fairs, best time to visit and travel tips.'),
+ 'y-spiti':dict(type='destination',slug='spiti-valley',label='Spiti Valley: new main photo',mode='photo',photo='p-spiti',fields={}),
+}
+def php(v):
+    if isinstance(v,dict): return 'array('+','.join(php(k)+'=>'+php(x) for k,x in v.items())+')'
+    if isinstance(v,(list,tuple)): return 'array('+','.join(map(php,v))+')'
+    return "'"+str(v).replace('\\','\\\\').replace("'","\\'")+"'"
+old=['bilaspur','kasol','camping','safety']
+for k,v in FACTS['pages'].items(): man_extra['f-'+k]=dict(type=v['type'],slug=v['slug'],label=v['label']+': fact-check corrections',mode='fix',fields={},swap=v['swap'])
+order=list(man_extra.items())+sorted(man.items(),key=lambda kv:['create','replace','insert'].index(kv[1]['mode']))
+with open(OUT+'manifest.php','w') as f:
+    f.write("<?php\n/** Built list of page updates. See inc/content-updates.php. */\nif (!defined('ABSPATH')) exit;\nreturn array(\n'items'=>array(\n"+''.join(f"  {php(k)}=>{php(v)},\n" for k,v in order)+"),\n'photos'=>array(\n"+''.join(f"  {php(k)}=>{php(dict(zip(('file','author','licence','url','alt'),v)))},\n" for k,v in P.items())+"));\n")
+print(len(man),{m:sum(1 for e in man.values() if e['mode']==m) for m in('create','replace','insert')})
+# checks
+import glob
+live={(dict(destinations='destination',districts='district',**{'travel-guides':'travel_guide','things-to-do':'activity'}).get(u.strip('/').split('/')[0]),u.strip('/').split('/')[-1]) if u.count('/')==3 else ('post',u.strip('/')) for u in open(r'C:/Users/suddi/AppData/Local/Temp/claude/s/786185246109/scratchpad/live-urls.txt') if u.strip()} if os.path.exists(r'C:/Users/suddi/AppData/Local/Temp/claude/s/786185246109/scratchpad/live-urls.txt') else set()
+slugs=live|{('post',x) for x in ('contact','about','corrections','editorial-policy','about-the-team','privacy-policy','terms')}|{(e['type'],e['slug']) for e in man.values()}|{('destination','kasol'),('district','bilaspur'),('travel_guide','himachal-travel-safety-tips'),('activity','camping')}
+base={'destinations':'destination','districts':'district','travel-guides':'travel_guide','things-to-do':'activity'}
+for k in man:
+    h=open(OUT+k+'.html').read()
+    if '**' in h or '](' in h or '!!' in h: print('RAW MD',k)
+    for u in re.findall(r'href="(/[^"]*)"',h):
+        p=u.strip('/').split('/')
+        t=(base.get(p[0]),p[1]) if len(p)==2 else ('post',p[0])
+        if t not in slugs: print('BAD LINK',k,u)
+    if '—' in h: print('EMDASH',k)

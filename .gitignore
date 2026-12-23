@@ -1,0 +1,7 @@
+# Build output and local files
+*.zip
+__pycache__/
+*.pyc
+.vscode/
+Thumbs.db
+.DS_Store

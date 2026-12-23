@@ -1,0 +1,43 @@
+# Himachal Tourism: project handoff
+
+Owner's site: https://himachal-tourism.com/ (WordPress on Hostinger, LiteSpeed Cache). This file carries over the context of an earlier Claude chat, last updated 24 December 2026.
+
+## How the owner likes to work
+- One step at a time, with a checkpoint before the next. Hinglish is fine in casual chat.
+- Verify before presenting options. Keep replies short. Give copy-paste-ready blocks.
+
+## Folders
+- `himachal-tourism/`: classic WordPress theme, version 9.2.0. The upload ZIP must contain this folder at its top level.
+- `content-source/`: text of the page updates (`a1.txt` to `a6.txt`) and `build.py`, which writes `himachal-tourism/content-updates/*.html` and `manifest.php`. Run `pip install markdown`, then `python build.py`. Edit the text files, not the built HTML. The exceptions are `bilaspur`, `kasol`, `camping` and `safety`, which are hand-written HTML.
+
+## Theme map
+- `functions.php`: version constant (also bump `style.css` and `README.txt`), district helpers, redirects.
+- `inc/content.php`: FAQs, summaries, related places. `inc/fields.php`: Page extras box. `inc/options.php`: Customizer settings. `inc/seo.php`: AIOSEO filters and schema. `inc/layout.php`: guide layout. `inc/content-updates.php`: the Tools > Himachal content updates screen.
+- Update modes: replace, insert, create, patch. Backups are in post meta `_ht_content_backup` and `_ht_patch_backup`; Undo restores them.
+- Post types `district`, `destination`, `activity`, `travel_guide`, `himachal_news` come from the separate Himachal Tourism Core plugin. Never delete that plugin.
+
+## Status
+- 24 Dec 2026: 9.2.0 is live and Apply all ran. All 11 new destination pages load, with photos, FAQs and schema.
+- 9.2.3 is LIVE (24 Dec 2026): uploaded, the 18 photo updates applied and checked on all 18 pages. It includes 9.2.1 and 9.2.2. 9.2.1 rebuilds the search page (`search.php`, `inc/search.php`: title matches first, then districts, then destinations; filters; pagination) and shows `/destination/`, `/district/` and `/travel-guide/` links in page text with the live plural paths, with no database change. The source text now uses the plural paths too.
+- 9.2.2 design: homepage counts are real (`himachal_site_counts()`), the menu marks the current section, the phone menu is a full panel with search, the footer has a Districts column and Back to top, the district hero is easier to read (`assets/css/district.css`), and the destination hero shows height, time and nearest town.
+- 9.2.3 photos: 18 pages that shared a photo with another page get their own Wikimedia photo through a new update mode `photo` (backup `_ht_photo_backup`, Undo restores the old photo and credit). Listed under "New main photos" in Tools > Himachal content updates.
+- 9.3.0 BUILT, NOT YET UPLOADED (ZIP `D:\himachal-project-vscode\himachal-tourism-9.3.0.zip`, 154 files). Adds: 23 fact-check corrections on 19 live pages (new update mode `fix`, backup `_ht_fix_backup`, exact wording swaps in text, excerpt and ht_fact_* fields; listed first as "Fact-check corrections"); 3 trust pages (editorial-policy, about-the-team for Sumeet, corrections; linked in the footer once they exist); 9 planning guides (a7, a8); 20 new destinations (a9, a10). Create mode now works for page and travel_guide types. Tested locally: all 43 created pages 200 with FAQ schema, sources and photos, no PHP notices, no sideways scroll at 390 px; Undo for `fix` restores text and facts.
+- Content pipeline since 9.3.0: new batches are `aN.txt` plus `sources-aN.json` / `photos-aN.json` (build.py reads any a1..a29). Fact fixes: `python apply_facts.py findings.json` edits the sources and writes `facts.json`, which build.py turns into `fix` updates and the Corrections page log (`@@CORRECTIONS@@` in a11.txt). Run build.py with PYTHONUTF8=1.
+- Consistency choices: Kaza about 3,800 m; Manimahesh Lake about 4,080 m; Kufri about 2,500 to 2,700 m; foreigners need a "protected area permit" (not "inner line permit").
+- Baba Balak Nath page has no photo: Commons has no Deotsidh photo. Owner may add one.
+- Unconfirmed, hedged in text: e-Aagman fee/requirement, Lahaul SADA fee, outside-car entry tax (about ₹100), Kangra winter trek order threshold (2,500 m from one UNI report), HRTC journey times and fares.
+- Commons search often answers "too busy". Category browsing (list=categorymembers) still works.
+- Screenshots: `img{content-visibility:auto}` makes full-page screenshots leave lazy images blank. Capture the element to check.
+- Tested locally on XAMPP PHP 8.2 with MariaDB 10.4 (scratch WordPress, stand-in post types): no PHP notices, results ranked correctly, no sideways scroll at 390 px.
+- Headless Chrome screenshots below 512 px are cropped, not real overflow. Use puppeteer with a mobile viewport.
+
+## Next steps
+1. The homepage welcome text in the Customizer repeats its heading as its first sentence. Suggest the owner edits it.
+2. Plugins: get a screenshot of the Plugins page, recommend removals, and get a clear yes naming each plugin before deleting.
+3. After the owner uploads 9.3.0 and runs Apply all: check the 32 new pages and a few corrected pages live (one at a time).
+
+## Cautions
+- Do not run "11 District Population" or "Kangra Content Population"; they may overwrite the new text.
+- The host returns database errors under many parallel requests. Fetch live pages one at a time.
+- Do not put passwords in this file or in chat.
+- Rules that change: Kangra winter trekking order (from 20 Dec 2026), adventure sports ban 15 Jul to 15 Sep, Rohtang permit days, Kheerganga camping ban.

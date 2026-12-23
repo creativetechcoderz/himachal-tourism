@@ -1,0 +1,892 @@
+@@ d-nako|destination|nako|Nako (new page)|create|Nako|Kinnaur|p10-nako|s10-kinnaur-nako,s10-wiki-nako
+ex: Plan Nako in upper Kinnaur with the lake, the old monastery, distances from Kalpa, altitude advice, permit notes for foreigners and the best months.
+an: A high stone village in upper Kinnaur, above a small lake, with an 11th-century monastery, on the road between Kinnaur and Spiti.
+d: Nako guide: lake, old monastery, distance from Kalpa, altitude tips, permits for foreign visitors, best months and a simple stay plan.
+f: alt=About 3,600 m;time=1 to 2 days;town=Kalpa, about 117 km;rail=Shimla (narrow gauge), about 312 km
+Nako is a village of flat-roofed stone houses in the Hangrang valley of upper Kinnaur. It sits at about 3,600 m, above a small lake lined with willows and poplars, on the slopes of the Reo Purgyil range. A short branch road of about 7 km climbs to it from the national highway that links Kinnaur with Spiti.
+
+Most travellers stop here for one night on the way between [Kalpa](/destinations/kalpa/) and [Tabo](/destinations/tabo/). It suits people who like quiet villages, old temples and slow walks. It does not suit anyone who needs nightlife, shopping or a hospital close by.
+
+!! **Nako is high.** If you arrive straight from the plains or from Shimla, rest on the first afternoon, drink water and avoid alcohol. Read our [first high-altitude trip guide](/first-high-altitude-trip-himachal/) before you go.
+
+## Places to see in and around Nako
+
+| Place | From the village | Why go |
+|---|---|---|
+| **Nako Lake** | Next to the village | A small lake ringed by trees. Boating in summer. It freezes in winter. |
+| **Nako Monastery** | In the upper village | Temple halls linked to the translator Rinchen Zangpo and dated to the 11th century. |
+| **Padmasambhava rock** | Near the village | A rock said to carry the footprint of the saint. |
+| **Village lanes** | In the village | Stone houses, prayer flags and fields of barley and peas. |
+| **Reo Purgyil views** | From the slopes above | The range holds the highest peak in Himachal, about 6,816 m. |
+
+## A simple 2-day plan
+
+### Day 1: Arrive and rest
+
+Drive up from Kalpa or [Sangla](/destinations/sangla-valley/) and arrive by early afternoon. Walk slowly around the lake. Visit the monastery in the late afternoon, when it is calm.
+
+### Day 2: Village walk and onward
+
+Walk the upper lanes after breakfast. Then continue to Tabo and [Kaza](/destinations/kaza/), or return towards Kalpa. If you feel a headache that does not go away, do not go higher.
+
+## Best time to visit
+
+May to June and September to October are the easiest months.
+
+| Months | What to expect |
+|---|---|
+| May to June | Roads open, cool days and cold nights. |
+| July to August | Little rain here, but landslides on the Kinnaur road can stop traffic. |
+| September to October | Clear skies and harvest colours. The best light. |
+| November to April | Very cold. The lake freezes. Many guesthouses close and snow can block the road. |
+
+See our [Himachal weather by month](/travel-guides/himachal-weather-by-month/) guide and [planning Kinnaur in the shoulder season](/planning-kinnaur-shoulder-season/).
+
+## How to reach Nako
+
+- **By road:** Nako is about 117 km beyond Kalpa. Take the road from Shimla through Rampur and Reckong Peo, or come the other way from Manali through Kaza. The road is narrow and exposed in places.
+- **By bus:** HRTC buses run on the Reckong Peo to Kaza route. Ask where to get off for the Nako branch road. See our [bus travel guide](/travel-guides/himachal-bus-travel-guide/).
+- **By rail and air:** The nearest railway and airport are at Shimla, about 312 km away. Most people hire a taxi from Shimla or Reckong Peo.
+
+## Permits
+
+Indian citizens do not need a permit for Nako, but carry photo ID for the check posts. Foreign nationals need a permit for the stretch of road near the border around Nako. Rules on where the permit zone begins have changed over time, so check our [Himachal permits guide](/travel-guides/himachal-permits-guide/) and ask the district office at Reckong Peo before you go.
+
+## Where to stay and eat
+
+Nako has homestays and a few small guesthouses near the lake. Rooms are simple, and hot water may come by bucket. Book ahead in May, June and October. Meals are usually dal, rice, vegetables and local bread. Carry snacks, cash and any medicines you need. ATMs and mobile signal are not reliable.
+
+## Stay safe
+
+- Travel by day. Rockfall is common on the Kinnaur highway, especially after rain.
+- Keep a spare day in your plan in case the road closes.
+- Do not walk on the frozen lake in winter unless locals say it is safe that day.
+- Dress modestly and ask before you photograph people or temple interiors. Read our [respectful travel tips](/respectful-travel-himachal-villages/).
+- In an emergency call **112**. For an ambulance call **108**.
+
+More places in the district are on our [Kinnaur district page](/districts/kinnaur/).
+
+## Frequently asked questions
+
+### How high is Nako?
+
+About 3,600 m. Sources give figures between about 3,625 m and 3,663 m, so expect thin air and cold nights.
+
+### Do Indians need a permit for Nako?
+
+No. Indian citizens only need photo ID. Foreign nationals need a permit for this border area.
+
+### How far is Nako from Kalpa?
+
+About 117 km by road. The drive usually takes most of a morning, depending on road work and landslides.
+
+### Can I visit Nako in winter?
+
+It is possible, but hard. The lake freezes, temperatures fall far below zero and many stays close. Go only with a local driver and flexible dates.
+
+@@ d-kufri|destination|kufri|Kufri (new page)|create|Kufri|Shimla|p10-kufri|s10-incr-kufri,s10-shimla-kufri,s10-ngt-kufri
+ex: Plan a Kufri day trip from Shimla with the nature park, Mahasu Peak horse rides, snow months, traffic tips and the new caps on horses and visitors.
+an: A small hill resort about 20 km from Shimla, known for snow in winter, the Himalayan Nature Park and horse rides to Mahasu Peak.
+d: Kufri guide: distance from Shimla, Himalayan Nature Park, Mahasu Peak rides, snow months, traffic advice and the daily caps on horses.
+f: alt=About 2,500 m;time=Half a day to 1 day;town=Shimla, about 20 km;rail=Shimla;air=Shimla (Jubbarhatti)
+Kufri is a small hill resort at about 2,500 m on the highway east of [Shimla](/destinations/shimla/). It is best known as the nearest place to Shimla where snow is likely in winter. In summer it is a short outing for families, with a nature park, a ridge ride to Mahasu Peak and wide views of the hills.
+
+Most people visit as a half-day trip from Shimla. It suits families with children and first-time visitors who want to see snow. If you want quiet forest walks, [Narkanda](/destinations/narkanda/) or [Chail](/destinations/chail/) may suit you better.
+
+!! **Kufri gets very crowded after snowfall.** On weekends and holidays, traffic from Shimla can stop for hours. Leave early, or take a bus and walk the last stretch.
+
+## Places to see in and around Kufri
+
+| Place | From Kufri | Why go |
+|---|---|---|
+| **Himalayan Nature Park** | On the highway | A zoo and park with Himalayan animals and birds in a forest setting. |
+| **Mahasu Peak** | Short ride uphill | The high point above Kufri, reached on foot or by horse. Views over the hills. |
+| **Kufri Fun World** | In Kufri | An amusement park with rides for children. |
+| **Fagu** | A few kilometres further | A quieter ridge with apple orchards and fields. |
+| **Chini Bangla** | Near Kufri | An old building known for its style. |
+
+## Horse rides and the new limits
+
+Horse rides from Kufri to Mahasu Peak are the main activity. The trail has suffered from too many horses, with damaged forest and polluted water.
+
+- In October 2025 the National Green Tribunal capped the Kufri to Mahasu trail at **293 horses and 2,232 tourists a day**.
+- There is no official rate list we could confirm. Agree the price, the route and the return before you start.
+- Ask for a helmet for children, and walk if the path is icy.
+
+## A simple day plan
+
+### Morning: Nature park
+
+Leave Shimla by 8 am. Visit the Himalayan Nature Park first, while the animals are active and the car parks are not full.
+
+### Midday: Mahasu Peak
+
+Walk or ride up to Mahasu Peak. Eat a simple lunch at the dhabas near the road.
+
+### Afternoon: Fagu or back to Shimla
+
+Drive on to Fagu for a quieter view, or return to Shimla before the evening traffic.
+
+## Best time to visit
+
+| Months | What to expect |
+|---|---|
+| March to June | Pleasant days. Busy in May and June. |
+| July to September | Rain and fog. Paths are muddy. |
+| October to November | Clear views and cold mornings. |
+| December to February | Snow is likely, but not certain. The road can close after heavy snow. |
+
+A winter sports festival has been held here in February in past years. Skiing and snow activities have been stopped in some seasons by order, so check locally. For more snow options see [where to see snow in Himachal](/travel-guides/where-to-see-snow-in-himachal/).
+
+## How to reach Kufri
+
+- **By road:** About 20 km from Shimla on the highway towards Theog and Narkanda.
+- **By bus:** HRTC buses leave often from the Lakkar Bazar bus stand in Shimla. See our [bus travel guide](/travel-guides/himachal-bus-travel-guide/).
+- **By taxi:** Taxis run from the Old Bus Stand and ISBT in Shimla.
+- **By rail and air:** Shimla has the nearest railway station and a small airport with limited flights.
+
+## Where to stay and eat
+
+Kufri has a few hotels and resorts, but most visitors sleep in Shimla. Stay in Kufri only if you want snow outside your window or an early start towards Narkanda. Food stalls sell maggi, tea and corn. Proper meals are easier in Shimla.
+
+## Stay safe
+
+- In snow, hire a local driver with chains. Do not drive on ice without experience.
+- Keep children away from the road edge when parking areas are full.
+- Do not feed animals in the nature park or on the ridge.
+- In an emergency call **112**. For an ambulance call **108**.
+
+See more on our [Shimla district page](/districts/shimla/).
+
+## Frequently asked questions
+
+### How far is Kufri from Shimla?
+
+About 20 km. The drive takes under an hour without traffic, but much longer after snowfall.
+
+### When does it snow in Kufri?
+
+Snow is most likely from late December to February. Some winters bring little snow, so do not plan around one date.
+
+### Is there a limit on horse rides to Mahasu Peak?
+
+Yes. Since October 2025 the trail is capped at 293 horses and 2,232 tourists a day, under a National Green Tribunal order.
+
+### Is Kufri worth a visit in summer?
+
+Yes, for a half day with children. The nature park and the views are the main reasons. Do not expect snow.
+
+@@ d-sarahan|destination|sarahan|Sarahan (new page)|create|Sarahan|Shimla|p10-sarahan|s10-incr-sarahan,s10-wiki-sarahan,s10-inditales-bhimakali
+ex: Plan Sarahan with the Bhimakali temple, its entry rules, the pheasant centre, distance from Shimla, the best months and a simple 2-day plan.
+an: A hill village above the Sutlej, once the summer capital of the Bushahr state, known for the wood and stone Bhimakali temple.
+d: Sarahan guide: Bhimakali temple rules and history, the pheasant breeding centre, distance from Shimla, best months and how to reach.
+f: time=1 to 2 days;town=Shimla, about 170 km;rail=Shimla;air=Shimla (Jubbarhatti)
+Sarahan is a hill village high above the Sutlej valley, in the far east of Shimla district. It was the summer capital of the old Bushahr state. Rampur Bushahr, down by the river, was the winter capital. Today most visitors come for the Bhimakali temple, one of the finest wood and stone temples in Himachal.
+
+Sarahan makes a calm stop on the way to [Kalpa](/destinations/kalpa/) and [Sangla](/destinations/sangla-valley/). It suits travellers interested in temples, architecture and quiet mornings. It is a long drive from Shimla, so plan at least one night.
+
+## Bhimakali temple
+
+The temple is dedicated to Bhimakali, a form of Durga and the family deity of the Bushahr rulers. Many devotees count it among the Shakti peeths. It is built in the kath-kuni style, with layers of stone and timber, carved wooden balconies and slate roofs. There are two temple towers side by side: an older one and a newer one built in the 20th century. The shrine itself is on the top floor.
+
+### Entry rules and etiquette
+
+These rules are reported by visitors and guides. They can change, so follow what the guards tell you at the gate.
+
+- **Head cover:** Men are asked to wear a cap inside the inner courtyard. Caps are provided at the gate.
+- **Leather:** Leather belts, wallets and bags are not allowed inside. Free lockers are provided.
+- **Phones and cameras:** Usually kept in the lockers. Ask before you take any photo.
+- **Shoes:** Remove them where you are told.
+- **Timing:** The temple is open from about sunrise to sunset.
+- Dress modestly, keep your voice low and do not touch carvings or ritual objects.
+
+## Places to see in and around Sarahan
+
+| Place | From the temple | Why go |
+|---|---|---|
+| **Bhimakali temple** | In the village | Carved towers and courtyards from the Bushahr period. |
+| **Pheasant breeding centre** | Short walk | Conservation breeding of the western tragopan, the state bird. |
+| **Village walks** | From the temple | Apple orchards, old houses and views of the Srikhand range. |
+| **Rampur Bushahr** | Down in the valley | The former winter capital of Bushahr, on the way in or out. |
+
+## A simple 2-day plan
+
+### Day 1: Drive and settle in
+
+Leave Shimla early and drive through Narkanda and Rampur. Reach Sarahan by mid-afternoon and see the temple courtyards in the evening light.
+
+### Day 2: Temple and pheasants
+
+Return to the temple early, when it is quiet. Visit the pheasant centre, then drive on towards Kinnaur or back to [Narkanda](/destinations/narkanda/).
+
+## Best time to visit
+
+| Months | What to expect |
+|---|---|
+| March to June | Pleasant weather and good views. |
+| July to September | Monsoon. Landslides on the highway are common. |
+| October to November | Clear skies. The best season for views. |
+| December to February | Cold. Snow is possible and roads can be slippery. |
+
+The temple is busy during Navratri and in October, when the Durga Puja festival brings the former royal family to Sarahan. See our [festivals guide](/travel-guides/himachal-festivals/) for dates.
+
+## How to reach Sarahan
+
+- **By road:** About 170 km from Shimla. Allow 6 to 8 hours. A side road climbs to Sarahan from Jeori on the Shimla to Kinnaur highway.
+- **By bus:** Buses run from Shimla and Rampur. Some go only to Jeori, so check before you board. See our [bus travel guide](/travel-guides/himachal-bus-travel-guide/).
+- **By rail and air:** Shimla has the nearest railway station and airport. Chandigarh has better flight and train links.
+
+## Where to stay and eat
+
+The village has a few hotels and guesthouses, including stays near the temple. Rooms fill up during festivals. Food is simple: dal, rice, rajma and local bread. Carry cash, as card machines and ATMs are not reliable.
+
+## Stay safe
+
+- Drive the Rampur stretch by day. Rockfall and narrow bends are common.
+- Keep a spare day in the monsoon.
+- In winter, ask locally about ice on the Sarahan road.
+- In an emergency call **112**. For an ambulance call **108**.
+
+See more places on our [Shimla district page](/districts/shimla/).
+
+## Frequently asked questions
+
+### How far is Sarahan from Shimla?
+
+About 170 km. The drive usually takes 6 to 8 hours, depending on traffic and road work.
+
+### Do men need to wear a cap in the Bhimakali temple?
+
+Yes. Men are asked to cover their head in the inner courtyard. Caps are provided at the entrance.
+
+### Can I carry leather items into the temple?
+
+No. Leave belts, wallets and bags in the free lockers before you go in.
+
+### Is Sarahan a good stop on the way to Kinnaur?
+
+Yes. It breaks the long drive from Shimla and is quieter than Rampur. Plan one night.
+
+@@ d-jwalamukhi|destination|jwalamukhi|Jwalamukhi (new page)|create|Jwalamukhi|Kangra|p10-jwala|s10-kangra-jwala,s10-hpt-kangra,s10-wiki-jwala
+ex: Plan a visit to Jwalamukhi temple in Kangra with darshan timings, Navratri crowds, dress tips, distances from Kangra and Dharamshala and nearby temples.
+an: A Kangra temple town known for the Jwala Ji shrine, where natural flames from the rock are worshipped as the goddess.
+d: Jwalamukhi temple guide: the eternal flames, aarti and darshan times, Navratri crowds, dress tips, distances and how to reach.
+f: time=Half a day;town=Kangra, about 30 km;rail=Jawalamukhi Road (Ranital), about 20 km;air=Gaggal (Kangra), about 46 to 50 km
+Jwalamukhi is a temple town in the south of Kangra district. Its shrine, Jwala Ji, has no idol. Instead, small natural flames come out of the rock inside the sanctum, and pilgrims worship them as the goddess. Usually seven to nine flames burn at a time.
+
+The temple is one of the best-known Devi shrines in north India. It suits pilgrims, families and anyone touring the temples of the Kangra Valley. Many people combine it with [Chamunda Devi](/destinations/chamunda-devi/), [Kangra Fort](/destinations/kangra-fort/) and [Chintpurni](/destinations/chintpurni/).
+
+## The temple
+
+The temple stands against a wooded hill at the edge of the town. Maharaja Ranjit Singh is said to have gilded its dome. Inside, the flames rise from cracks in the rock. Most accounts link them to natural gas, though surveys have not settled the exact source.
+
+A well-known legend says that the Mughal emperor Akbar tried to put out the flames and failed. He then offered a golden parasol, which pilgrims still see in the complex.
+
+## Darshan timings
+
+These are the timings published by the district. They change with the season, so confirm at the temple.
+
+| Time | What happens |
+|---|---|
+| About 5 am | Temple opens. Mangal aarti (about an hour later in winter). |
+| About 11:30 am to 12:30 pm | Bhog aarti. |
+| About 7 to 8 pm | Evening aarti. |
+| About 10 pm | Shaiyan aarti. Temple closes. |
+
+## Crowd seasons
+
+- **Navratri:** In March to April and September to October. The busiest days of the year. Queues can take hours.
+- **Weekends and holidays:** Busy, especially Sundays.
+- **Quietest:** Weekday mornings outside festivals.
+
+See our [festivals guide](/travel-guides/himachal-festivals/) for the Navratri dates this year.
+
+## Dress and etiquette
+
+- Wear modest clothes that cover shoulders and knees.
+- Remove shoes at the shoe stand before the steps.
+- Keep phones on silent. Ask before you take photos near the sanctum.
+- Pilgrims offer red cloth, flags and prasad. Buy only what you need.
+- The temple is on a hill, so expect steps and a short climb.
+
+Read more on [temple and monastery visits](/things-to-do/temple-monastery-visits/).
+
+## A simple half-day plan
+
+### Morning: Darshan
+
+Reach by 7 am on a weekday. Join the queue, then walk around the complex and see Akbar's parasol.
+
+### Late morning: Onward
+
+Drive to Kangra for the Brajeshwari temple and [Kangra Fort](/destinations/kangra-fort/), or south to Chintpurni. Our [Kangra beyond Dharamshala](/kangra-beyond-dharamshala/) article has more ideas.
+
+## Best time to visit
+
+| Months | What to expect |
+|---|---|
+| March to June | Warm days. Navratri crowds in spring. |
+| July to September | Heavy rain. Hill roads can be slow. |
+| October to November | Pleasant. Navratri crowds in autumn. |
+| December to February | Cool and quieter. Good for calm darshan. |
+
+## How to reach Jwalamukhi
+
+- **By road:** About 30 km from Kangra and about 56 km from Dharamshala. Buses run often from Kangra, Dharamshala and Hamirpur. See our [bus travel guide](/travel-guides/himachal-bus-travel-guide/).
+- **By rail:** Jawalamukhi Road station at Ranital, on the narrow gauge line, is about 20 km away. Pathankot, the nearest broad gauge station, is about 123 to 140 km away.
+- **By air:** Gaggal (Kangra) airport is about 46 to 50 km away.
+
+## Where to stay and eat
+
+Himachal Tourism runs Hotel Jwalaji in the town, and there are many dharamshalas and small hotels near the temple. The temple langar and simple dhabas serve vegetarian food.
+
+## Stay safe
+
+- Watch your bags and phones in the queue.
+- Carry water in summer. Queues can be long and hot.
+- In an emergency call **112**. For an ambulance call **108**.
+
+See more places on our [Kangra district page](/districts/kangra/).
+
+## Frequently asked questions
+
+### What are the timings of Jwalamukhi temple?
+
+Usually about 5 am to 10 pm, with four aartis. Timings shift with the season, so confirm at the temple.
+
+### How far is Jwalamukhi from Dharamshala?
+
+About 56 km by road. Allow about two hours.
+
+### When is Jwalamukhi most crowded?
+
+During Navratri in March to April and September to October, and on weekends. Weekday mornings are quietest.
+
+### Is there an idol in the temple?
+
+No. Pilgrims worship the natural flames that burn from the rock in the sanctum.
+
+@@ d-chamunda|destination|chamunda-devi|Chamunda Devi (new page)|create|Chamunda Devi|Kangra|p10-chamunda|s10-kangra-chamunda,s10-hpt-kangra,s10-uni-kangra-trek
+ex: Plan a visit to Chamunda Devi temple near Dharamshala with timings, Navratri crowds, the Shiva cave, dress tips and the winter rules for the Aadi Himani trek.
+an: A riverside temple about 15 km from Dharamshala, dedicated to Chamunda Devi and to Shiva as Nandikeshwar, with the Dhauladhar behind it.
+d: Chamunda Devi temple guide: timings, the Nandikeshwar cave, Navratri crowds, dress tips, distances, and rules for the Aadi Himani Chamunda trek.
+f: time=2 to 3 hours;town=Dharamshala, about 15 km
+Chamunda Devi, also called Chamunda Nandikeshwar Dham, is a temple on the banks of the Baner river in Kangra district. It is about 15 km from [Dharamshala](/destinations/dharamshala/), below the snow line of the Dhauladhar range. The temple honours the goddess Chamunda and Shiva as Nandikeshwar.
+
+It is an easy visit for families, pilgrims and anyone staying in Dharamshala or [Palampur](/destinations/palampur/). Many people add it to a drive to [Baijnath](/destinations/baijnath/) or the [Kangra tea gardens](/destinations/kangra-valley-tea-gardens/).
+
+## The temple
+
+The main shrine is built in the Himachali style, with carved wood, slate roofs and stone bases. Large figures of Hanuman and Bhairav stand at the entrance to the sanctum. The image of the goddess is usually covered in red cloth.
+
+Behind the temple, a marble staircase leads down to a small cave where Shiva is worshipped as a natural lingam. There is also a sacred tank, and cremations still take place on the riverbank nearby.
+
+Legend says the goddess once lived on a remote hilltop, now called Aadi Himani Chamunda. A king and a priest asked her to move to a place pilgrims could reach, and she showed them this site in a dream.
+
+## Darshan practicalities
+
+- **Timings:** The district gives about 6 am to 7 or 8 pm daily. Some listings show a short midday break. Confirm at the temple.
+- **Crowds:** Navratri in March to April and September to October is the busiest time. Sundays and holidays are also busy.
+- **Quietest:** Weekday mornings.
+- **Dress:** Cover shoulders and knees. Remove shoes at the stand.
+- **Photos:** Ask before you photograph inside the shrine or the cave.
+- **Offerings:** Coconut, red cloth and prasad are sold near the gate.
+
+Read more on [temple and monastery visits](/things-to-do/temple-monastery-visits/).
+
+!! **Aadi Himani Chamunda trek: winter rules.** From 20 December 2026, the Kangra district administration banned trekking at 2,500 m and above for the winter. Treks on the Aadi Himani Chamunda route are allowed only with prior approval from the Superintendent of Police, Kangra. Check the current order before you plan this walk.
+
+## Places to see nearby
+
+| Place | From Chamunda | Why go |
+|---|---|---|
+| **Dharamshala and McLeod Ganj** | About 15 km | Tibetan quarter, monasteries and cafés. |
+| **Palampur** | About 10 to 19 km | Tea gardens and a calmer town. |
+| **Baijnath** | Further east | Stone Shiva temple from the 13th century. |
+| **Aadi Himani Chamunda** | Hilltop above | The original shrine. A steep trek with seasonal rules. |
+
+## A simple half-day plan
+
+### Morning: Darshan
+
+Reach by 8 am. See the main shrine, then walk down to the Shiva cave and the tank.
+
+### Late morning: Onward
+
+Drive to Palampur for lunch and a tea garden walk, or return to Dharamshala. See [Kangra beyond Dharamshala](/kangra-beyond-dharamshala/) for more.
+
+## Best time to visit
+
+| Months | What to expect |
+|---|---|
+| March to June | Pleasant days. Navratri crowds in spring. |
+| July to September | Heavy rain. The river rises. Stay well back from the water. |
+| October to November | Clear views of the Dhauladhar. Navratri crowds in autumn. |
+| December to February | Cold mornings, snow on the peaks behind. Trek limits apply. |
+
+Check our [Himachal weather by month](/travel-guides/himachal-weather-by-month/) before you go.
+
+## How to reach Chamunda Devi
+
+- **By road:** About 15 km from Dharamshala on the road towards Palampur. Taxis and local buses run often. See our [bus travel guide](/travel-guides/himachal-bus-travel-guide/).
+- **By air:** Gaggal (Kangra) airport serves Dharamshala.
+- **By rail:** Pathankot is the nearest broad gauge station. The slow narrow gauge Kangra Valley line also passes through the area.
+
+## Where to stay and eat
+
+Most visitors stay in Dharamshala, McLeod Ganj or Palampur. There are a few simple guesthouses near the shrine. Dhabas near the gate serve vegetarian meals.
+
+## Stay safe
+
+- Keep away from the river in the monsoon. It can rise very fast.
+- Do not start the Aadi Himani trek late in the day or without checking current rules.
+- In an emergency call **112**. For an ambulance call **108**.
+
+See more places on our [Kangra district page](/districts/kangra/).
+
+## Frequently asked questions
+
+### How far is Chamunda Devi from Dharamshala?
+
+About 15 km. The drive takes around half an hour.
+
+### What are the temple timings?
+
+Usually about 6 am to 7 or 8 pm. Some sources mention a short midday break, so confirm on the day.
+
+### Can I trek to Aadi Himani Chamunda in winter?
+
+Only with prior approval from the Superintendent of Police, Kangra, under the district order in force from 20 December 2026. Check the latest rules before you go.
+
+### When is the temple most crowded?
+
+During Navratri in spring and autumn, and on Sundays and holidays.
+
+@@ d-manimahesh|destination|manimahesh|Manimahesh Lake (new page)|create|Manimahesh Lake|Chamba|p10-manimahesh|s10-newsarena-mani,s10-jagran-mani,s10-trib-mani-advisory,s10-chamba-mani
+ex: Plan the Manimahesh Yatra with dates, compulsory registration, the trek from Hadsar, altitude advice, helicopter options and safety lessons from 2025.
+an: A high glacial lake below Manimahesh Kailash in Chamba, reached by a 13 km trek from Hadsar during the yearly pilgrimage.
+d: Manimahesh Lake guide: yatra dates, compulsory registration, the Hadsar trek, altitude, helicopters, daily limits and safety advice.
+f: alt=About 4,080 m;time=3 to 4 days from Chamba;town=Bharmour, about 26 km (13 km on foot from Hadsar);rail=Pathankot
+Manimahesh Lake lies at about 4,080 m (about 13,400 ft) below Manimahesh Kailash, a peak of about 18,564 ft in the Budhil valley of Chamba district. Hindus believe the peak is an abode of Shiva. Every year in August or September, large numbers of pilgrims walk up to the lake for the Manimahesh Yatra and bathe in its cold water.
+
+The trek starts at Hadsar, a village a short drive beyond [Bharmour](/destinations/bharmour/). It suits fit walkers who can handle steep paths, rain and thin air. It is not a casual walk. Children, older people and anyone with heart or lung problems should get medical advice first.
+
+!! **Registration is compulsory.** Register online before you reach Bharmour, and carry a printout. In 2026 the district also used an e-pass, a daily limit of about 5,000 pilgrims and a health check at Hadsar. Unregistered or unfit pilgrims are not allowed to go on.
+
+## Yatra dates and registration
+
+The official yatra runs between Krishna Janmashtami and Radha Ashtami. In 2026 it was first announced from 25 August, with warnings that route damage could delay it. The Chamba district listed the official dates as **4 to 19 September 2026**. The district announces the dates and rules each summer, so check before you book.
+
+- **Registration:** Online, on the official yatra portal (in 2026, manimaheshyatra.hp.gov.in). Register before you reach Bharmour, as mobile signal there is weak. One mobile number can register up to five people. A fee of ₹50 was reported for 2026.
+- **Daily limit:** About 5,000 pilgrims a day in 2026, with changes possible on the main bathing days.
+- **Kugti route:** In 2026 the longer route through Kugti was closed to most pilgrims after deaths on it in 2025.
+- **Helicopter:** Helicopter services fly to Gauri Kund, about 1 to 1.5 km below the lake, during the yatra. In 2026 the one-way fare was reported as ₹3,828 from Bharmour. Book only on the official website.
+
+## The trek from Hadsar
+
+| Stretch | Distance | Notes |
+|---|---|---|
+| Hadsar to Dhancho | About 7 km | Steady climb along the stream. Tents and food stalls at Dhancho. |
+| Dhancho to Gauri Kund | About 5 km | Steeper. The air gets thin. |
+| Gauri Kund to the lake | About 1 to 1.5 km | Gauri Kund is a pool where women bathe. The lake is just above. |
+
+Most people take two days up and one down, sleeping at Dhancho or near the lake. Tent beds were reported at ₹250 to ₹350 a night in 2026.
+
+## Altitude and health
+
+- Spend at least one night in Chamba and one in Bharmour before you start. The district advises this for pilgrims from the plains.
+- Bring a medical certificate. There is a health check at the Hadsar base camp, and anyone found unfit is stopped.
+- In 2026 the district said people over 75 who are unwell, and women more than six weeks pregnant, should not make the trip.
+- Leave Hadsar only between 4 am and 4 pm, as the district advises.
+- Walk slowly. Drink water. Avoid alcohol and smoking.
+- Headache, vomiting, confusion or breathlessness at rest are warning signs. Go down at once.
+
+Read our [first high-altitude trip guide](/first-high-altitude-trip-himachal/).
+
+## What happened in 2025
+
+During the 2025 yatra, continuous heavy rain and flash floods damaged the Chamba to Bharmour road and parts of the route. Thousands of pilgrims were stranded and needed rescue, and close to two dozen deaths were reported during that year's yatra. The new limits are a response to this.
+
+## Monsoon and winter
+
+- The yatra falls inside the monsoon. Rain, landslides and flash floods are real risks. Keep spare days and follow every order to halt.
+- Himachal suspends many adventure activities from **15 July to 15 September** each year. The yatra runs under its own district rules, so follow those, not the general order.
+- Outside the yatra the route has few services. From about November to May it is under snow and should not be attempted.
+
+## How to reach
+
+- **By road:** [Chamba](/destinations/chamba-town/) to Bharmour is about 65 km. Hadsar is a short drive beyond, and the lake is about 26 km from Bharmour in all. Buses and shared jeeps run during the yatra. See our [bus travel guide](/travel-guides/himachal-bus-travel-guide/).
+- **By rail:** Pathankot is the nearest large station.
+- **By air:** Gaggal (Kangra) is the nearest airport in the state.
+
+## What to carry
+
+Warm layers, a rain jacket, an umbrella, a torch, sturdy shoes with grip, basic medicines and ID. Do not carry plastic that you will not bring back down. Alcohol, meat and intoxicants are not allowed on the route. See our [trekking page](/things-to-do/trekking/) for general tips.
+
+More places on our [Chamba district page](/districts/chamba/) and in our [monsoon travel guide](/travel-guides/himachal-monsoon-travel/).
+
+## Frequently asked questions
+
+### When is the Manimahesh Yatra?
+
+Between Krishna Janmashtami and Radha Ashtami, in August or September. In 2026 the official dates were 4 to 19 September, after a delayed start.
+
+### Is registration compulsory for Manimahesh?
+
+Yes. Register online on the official yatra portal before you travel. Unregistered pilgrims are stopped.
+
+### How long is the trek from Hadsar?
+
+About 13 km one way. Most people take two days up and one day down.
+
+### How high is Manimahesh Lake?
+
+About 4,080 m (about 13,400 ft). Altitude sickness is a real risk, so acclimatise in Bharmour first.
+
+### Can I go to Manimahesh outside the yatra?
+
+Some trekkers go in early summer or autumn, but there are few services. Do not go in winter, when the route is under snow.
+
+@@ d-shikari|destination|shikari-devi|Shikari Devi (new page)|create|Shikari Devi|Mandi|p10-shikari|s10-mandi-shikari,s10-trib-shikari,s10-wiki-shikari
+ex: Plan a trip to Shikari Devi, Mandi's highest peak and roofless temple, with the Janjehli road, winter closure dates, trek routes and safety advice.
+an: A roofless hilltop temple at about 3,350 m, the highest point of Mandi district, reached by road and steps from Janjehli.
+d: Shikari Devi guide: the roofless temple, Janjehli road, winter closure, treks to Kamrunag, best months, altitude and safety advice.
+f: alt=About 3,350 m;time=1 to 2 days;town=Janjehli, about 18 km;air=Bhuntar (Kullu), about 118 km
+Shikari Devi is a temple on the highest peak of Mandi district, at about 3,350 m. Locals call the peak the crown of Mandi. The temple has no roof. Tradition says the Pandavas founded it, and that every attempt to build a roof has failed because the goddess prefers the open sky.
+
+A forest road climbs about 18 km from Janjehli to a parking area below the top. From there, a few hundred steps lead to the shrine. The summit has open meadows with sunrise and sunset views. It suits pilgrims, families with a car, and trekkers looking for meadow walks.
+
+!! **Closed in winter.** The area gets very heavy snow. In past years the Thunag administration has banned travel and trekking to the temple from about 20 November, and the road has stayed shut until about March or April. People have died of cold here in winter. Do not try to go up out of season.
+
+## Places to see
+
+| Place | From the temple | Why go |
+|---|---|---|
+| **Shikari Devi temple** | At the top | Roofless shrine with stone images and wide views. |
+| **Summit meadows** | Around the temple | Grassland, sunrise and sunset views. |
+| **Janjehli** | About 18 km by road | A green valley base with stays and orchards. |
+| **Kamrunag** | About 16 km on foot | A lake temple, reached by a day-long ridge trek. |
+| **Karsog side** | Road and trail | Old temples and a quieter valley approach. |
+
+The forests around the peak are part of the Shikari Devi wildlife sanctuary. Stay on paths and do not light fires.
+
+## A simple 2-day plan
+
+### Day 1: Mandi to Janjehli
+
+Drive from Mandi to Janjehli. Settle in and take a short walk in the valley. Read [why Mandi deserves more than a stopover](/why-mandi-deserves-more-than-a-stopover/) for more ideas.
+
+### Day 2: Shikari Devi and back
+
+Leave early for the top. Visit the temple and walk on the meadows. Come down well before dark.
+
+## Treks from Shikari Devi
+
+Trails link the peak with Kamrunag, Chindi, Karsog and Janjehli. Kamrunag is a full day of about 16 km across open ridges. Use a local guide, as fog can hide the path.
+
+**Monsoon rules:** Himachal suspends many adventure activities from **15 July to 15 September** each year. In Mandi district this has covered paragliding, rafting and water sports. Whether trekking is included has varied by year and district, so check with the SDM office at Thunag or the district tourism office before you plan a trek in this period. See our [trekking page](/things-to-do/trekking/).
+
+## Best time to visit
+
+| Months | What to expect |
+|---|---|
+| April to June | Road reopens. Cool days, snow patches early in the season. |
+| July to mid-September | Rain, fog and landslides. Navigation on the ridges is hard. |
+| Mid-September to mid-November | Clear skies. The best views. Navratri crowds in autumn. |
+| Late November to March | Closed. Heavy snow on the road and the peak. |
+
+## How to reach Shikari Devi
+
+- **By road:** Reach Janjehli by the road that leaves the Chandigarh to Manali highway at Nerchowk. From Janjehli a forest road climbs about 18 km to the parking area. The last part is narrow and steep. Karsog is the other approach.
+- **By bus:** Buses run from Mandi towards Janjehli. Check timings at the Mandi bus stand. You will need a taxi for the last stretch. See our [bus travel guide](/travel-guides/himachal-bus-travel-guide/).
+- **By air:** Bhuntar airport in Kullu is about 118 km away.
+
+## Where to stay and eat
+
+Janjehli has guesthouses and homestays. There are few facilities at the top, so carry water and snacks. Some dhabas open near the parking area in season.
+
+## Stay safe
+
+- Drive the forest road only in daylight. Do not drive after rain or frost.
+- Carry warm layers even in summer. The weather on the peak changes fast.
+- Do not trek alone. Tell your guesthouse your route and return time.
+- In an emergency call **112**. For an ambulance call **108**.
+
+See more on our [Mandi district page](/districts/mandi/).
+
+## Frequently asked questions
+
+### Why does Shikari Devi temple have no roof?
+
+Local tradition says the goddess wants the sky as her roof, and that every roof built over the shrine has failed.
+
+### Is Shikari Devi open in winter?
+
+No. In past years travel and trekking have been banned from about 20 November, and the road has stayed closed until spring.
+
+### How far is Shikari Devi from Janjehli?
+
+About 18 km by a narrow forest road, followed by a few hundred steps.
+
+### Can I trek from Shikari Devi to Kamrunag?
+
+Yes, in season. It is a full day of about 16 km. Go with a local guide and check current rules first.
+
+@@ d-churdhar|destination|churdhar|Churdhar (new page)|create|Churdhar|Sirmaur|p10-churdhar|s10-sirmaur-churdhar,s10-trib-churdhar-winter,s10-trib-churdhar-fitness
+ex: Plan the Churdhar trek in Sirmaur with the Nohradhar and Sarain routes, registration and health check, winter closure, monsoon rules and safety.
+an: The highest peak of the outer Himalaya in Sirmaur, at about 3,650 m, with the Shirgul Maharaj temple below the summit.
+d: Churdhar trek guide: Nohradhar and Sarain routes, registration and health check, winter closure dates, altitude, best months and safety.
+f: alt=About 3,650 m;time=2 days;town=Nohradhar, about 17 km on foot
+Churdhar is a high peak in Sirmaur district, at about 3,650 m (11,965 ft). It is the highest point of the outer Himalayan ranges in the region. Just below the top stands the temple of Shirgul (Srigul) Maharaj, the most revered deity of the area, with a lingam worshipped as Chooreshwar Mahadev. Pilgrims and trekkers climb through deodar and oak forest to reach it.
+
+The peak lies inside the Churdhar wildlife sanctuary, with monal, koklass and kalij pheasants, musk deer and black bear. On a clear day you can see the plains to the south and the snow peaks of Garhwal to the north. It suits fit walkers and pilgrims ready for a long day of climbing.
+
+!! **Register before you start.** The Sirmaur administration requires all trekkers on the Nohradhar route to register at Nohradhar, with a health check. Trekking at night from Nohradhar is banned. The route is closed every winter.
+
+## Routes to the top
+
+| Route | Start | What to expect |
+|---|---|---|
+| **Nohradhar** | Nohradhar, Sirmaur | The main pilgrim route. About 17 km uphill through forest. Registration and health check at the start. |
+| **Sarain** | Sarain, near Nerwa (Chopal) | Starts on the Shimla district side. Steeper, with small snow fields early in the season. |
+
+Most people go up on day one, sleep near the temple in a sarai or tent, and come down the next day. Teesri, about 10 km from Nohradhar, is a common rest point.
+
+## Winter closure
+
+The temple and trails close every winter. In 2025 the closure began on **1 December** and was to last until Baisakhi Sankranti in **April 2026**. Some years the administration has closed the route from 30 November. People who went up out of season have had to be rescued by helicopter. Violators face legal action.
+
+## Monsoon rules
+
+Himachal suspends many adventure activities from **15 July to 15 September** each year. The order has covered paragliding, rafting and water sports. Trekking has sometimes been included and sometimes left out, depending on the district and the year. Ask the Sirmaur district administration or the SDM at Sangrah or Chopal before you plan a monsoon climb. Even when open, the trail is slippery and foggy in this season. See our [monsoon travel guide](/travel-guides/himachal-monsoon-travel/).
+
+## A simple 2-day plan
+
+### Day 1: Nohradhar to the temple
+
+Register and finish the health check early. Start walking by 7 am. Rest at Teesri and reach the temple by afternoon.
+
+### Day 2: Summit and down
+
+Climb to the summit for sunrise, visit the temple, and walk down to Nohradhar before dark.
+
+## Best time to visit
+
+| Months | What to expect |
+|---|---|
+| Mid-April to June | Route reopens. Snow patches early on. Busy around Baisakhi and in June. |
+| July to mid-September | Monsoon. Rain, fog and slippery paths. Check current rules. |
+| Mid-September to November | Clear skies and the best views. Cold nights. |
+| December to mid-April | Closed. Deep snow. |
+
+## How to reach
+
+- **To Nohradhar:** By road from Solan or Nahan. Buses and taxis run to Nohradhar. Ask at the bus stand for the day's timings. See our [bus travel guide](/travel-guides/himachal-bus-travel-guide/).
+- **To Sarain:** From Shimla drive through Theog to Chopal, then take the Nerwa road. Sarain is on a link road about 7 km after Nerwa.
+- **By rail and air:** Kalka and Chandigarh are the nearest major stations. Chandigarh and Dehradun are the nearest airports.
+
+## What to carry
+
+Warm layers, a rain jacket, sturdy shoes, a torch, water, snacks, basic medicines and photo ID. Mobile signal is weak on the upper trail. Read our [trekking page](/things-to-do/trekking/) for a full list.
+
+## Stay safe
+
+- Do not leave the main path. People have been lost in the forest near Teesri.
+- Start early and keep to daylight. Night trekking is banned.
+- Turn back if you feel unwell. The air is thin near the top.
+- In an emergency call **112**. For an ambulance call **108**.
+
+Combine the trip with [Renuka Lake](/destinations/renuka-lake/) or [Paonta Sahib](/destinations/paonta-sahib/). More on our [Sirmaur district page](/districts/sirmaur/).
+
+## Frequently asked questions
+
+### How long is the Churdhar trek?
+
+About 17 km one way from Nohradhar. Most people take two days for the round trip.
+
+### Is Churdhar open in winter?
+
+No. The temple and trails close from about 1 December until Baisakhi in April.
+
+### Do I need to register for the Churdhar trek?
+
+Yes. On the Nohradhar route you must register and pass a health check before you start.
+
+### How high is Churdhar?
+
+About 3,650 m (11,965 ft). It is the highest peak in the area.
+
+@@ d-barog|destination|barog|Barog (new page)|create|Barog|Solan|p10-barog|s10-wiki-barog,s10-trib-barog
+ex: Plan Barog in Solan with the toy train, the long Barog tunnel and its legend, forest walks, day trips to Kasauli and Chail, and the best months.
+an: A small pine-forest station on the Kalka to Shimla railway, known for the line's longest tunnel and quiet walks.
+d: Barog guide: the toy train and Barog tunnel, its history, forest walks, day trips to Kasauli and Chail, best months and how to reach.
+f: time=1 to 2 days;town=Solan, about 8 km;rail=Barog (Kalka to Shimla line)
+Barog is a small hill station in Solan district, set among pine forest on the slopes above the old Kalka to Shimla road. It grew around Barog station on the narrow gauge Kalka to Shimla railway, part of a UNESCO World Heritage Site. The station sits just beyond Tunnel No. 33, the longest tunnel on the line.
+
+Barog suits couples, families and rail fans who want a quiet night close to Chandigarh. It works well as a first stop on the way to [Shimla](/destinations/shimla/), or as a base for [Kasauli](/destinations/kasauli/) and [Chail](/destinations/chail/).
+
+## The Barog tunnel
+
+Tunnel No. 33 is about 1,144 m long. It was built between 1900 and 1903. The toy train takes about two and a half minutes to pass through it.
+
+The story behind its name is well known locally. An engineer called Barog had the tunnel dug from both ends at once, but the two sides did not meet. He was fined for the waste and later took his own life. A new tunnel was then built about 1 km away under chief engineer H.S. Harington, helped, the story goes, by Bhalku, a local man with a gift for finding routes through the hills. The old, abandoned tunnel and Barog's grave are near the highway.
+
+## Places to see in and around Barog
+
+| Place | From Barog | Why go |
+|---|---|---|
+| **Barog station** | In the village | A neat hill station on the toy train line. Good for photos and short rides. |
+| **Tunnel No. 33** | At the station | The longest tunnel on the line. Watch a train go in or out. |
+| **Forest walks** | From the village | Easy paths under pine and oak. |
+| **Solan** | Short drive | Market town with simple food and shops. |
+| **Kasauli** | Day trip | Old cantonment town with church, walks and views. |
+| **Chail** | Day trip | Palace grounds, forest and a cricket ground. |
+
+## A simple 2-day plan
+
+### Day 1: Toy train and tunnel
+
+Take the toy train from Kalka in the morning and get off at Barog. Walk around the station and the forest in the afternoon.
+
+### Day 2: Day trip
+
+Drive to Kasauli or Chail for the day, or continue up to Shimla by the next train.
+
+## Best time to visit
+
+| Months | What to expect |
+|---|---|
+| March to June | Pleasant days. Weekends get busy with visitors from Chandigarh. |
+| July to September | Heavy rain. Landslides can delay trains and roads. |
+| October to November | Clear and cool. Good for walks. |
+| December to February | Cold. Snow is possible but not common. |
+
+See our [weather by month](/travel-guides/himachal-weather-by-month/) guide.
+
+## How to reach Barog
+
+- **By rail:** Barog has its own station on the Kalka to Shimla line. The ride up from Kalka takes a few hours. Book early in season.
+- **By road:** About 60 km from Chandigarh. Since 2003 the main highway bypasses Barog from Kumarhatti to Solan, so take the old road through the village. Solan is about 8 km away.
+- **By bus:** Buses on the Chandigarh to Shimla route stop at Kumarhatti or Solan. Take a taxi from there. See our [bus travel guide](/travel-guides/himachal-bus-travel-guide/).
+- **By air:** Chandigarh airport has the most flights. Shimla's small airport has limited flights.
+
+## Where to stay and eat
+
+Barog has a few hotels and resorts in the forest and near the station. Rooms are quieter on weekdays. Restaurants are limited, so many visitors eat at their hotel or drive to Solan.
+
+## Stay safe
+
+- Never walk on the railway line or inside the tunnels. Trains run regularly.
+- Drive slowly on the narrow old road, especially in fog.
+- In an emergency call **112**. For an ambulance call **108**.
+
+See more places on our [Solan district page](/districts/solan/).
+
+## Frequently asked questions
+
+### How long is the Barog tunnel?
+
+About 1,144 m. It is the longest tunnel on the Kalka to Shimla railway.
+
+### Can I reach Barog by toy train?
+
+Yes. Barog station is on the Kalka to Shimla line, just beyond the tunnel.
+
+### Is Barog good for a weekend from Chandigarh?
+
+Yes. It is about 60 km away, quiet, and close to Kasauli, Chail and Solan.
+
+### Is the story of engineer Barog true?
+
+It is widely told and has been reported in the press, but parts of it differ between accounts. Treat the details as local history.
+
+@@ d-balaknath|destination|baba-balak-nath|Baba Balak Nath Temple, Deotsidh (new page)|create|Baba Balak Nath Temple, Deotsidh|Hamirpur||s10-hpt-hamirpur,s10-trib-balak-2016,s10-trib-balak-2016b,s10-trib-balak-fair-2024
+ex: Plan a visit to Baba Balak Nath cave temple at Deotsidh with the Chaitra fair, crowd seasons, rot offerings, rules for women and distances from Hamirpur.
+an: A hilltop cave shrine at Deotsidh in Hamirpur district, dedicated to the boy saint Baba Balak Nath, busiest during the Chaitra fair.
+d: Baba Balak Nath temple guide: Deotsidh cave shrine, Chaitra fair dates, crowds, rot offerings, rules for women, distances and how to reach.
+f: time=Half a day to 1 day;town=Hamirpur, about 44 km
+The Baba Balak Nath temple stands on a hilltop at Deotsidh, in Hamirpur district. Its heart is a natural cave where devotees believe the boy saint Baba Balak Nath meditated. A flame, said to have been lit by him and kept burning for centuries, is part of the worship.
+
+The shrine draws very large crowds from Himachal, Punjab, Haryana and beyond. It suits pilgrims and families. If you are touring the area, combine it with [Sujanpur Tira](/destinations/sujanpur-tira/), [Naina Devi](/destinations/naina-devi/) or [Chintpurni](/destinations/chintpurni/).
+
+## The shrine and rituals
+
+Devotees offer **rot**, a sweet bread made of flour with sugar or jaggery, at the altar as thanks for wishes granted. Rot is sold in the market below the temple.
+
+## Rules for women at the cave
+
+By tradition, Baba Balak Nath is seen as a lifelong celibate, and women did not go into the cave. A platform was built facing the cave, from which women offer prayers and see the shrine.
+
+- In April 2016 the temple trust told staff not to stop anyone, including women, from entering the cave. The trust chairman said there was no official rule against women, only a local custom.
+- In May 2016 a woman and her two daughters entered the cave and offered puja.
+- Later accounts from visitors and some official listings still describe women taking darshan from the platform, and say the custom is widely followed.
+
+In short, the trust has said there is no formal ban, but many women still choose, or are guided, to pray from the platform. Practice on the day may depend on crowds and staff. Ask the temple trust office if this matters to you.
+
+## Darshan practicalities
+
+- **Timings:** The temple is open from early morning to night. During the Chaitra fair the trust has kept it open round the clock.
+- **Queues:** Expect long queues on Sundays, holidays and fair days.
+- **Dress:** Wear modest clothes. Remove shoes at the stand.
+- **Photos:** Ask before you photograph inside the shrine.
+- **Climb:** The shrine is on a hilltop. Ask about the walk and allow time for older family members.
+
+Read more on [temple and monastery visits](/things-to-do/temple-monastery-visits/).
+
+## Crowd seasons
+
+| Period | What to expect |
+|---|---|
+| Chaitra fair, from about 14 March for a month | The busiest time. Lakhs of devotees. Police manage traffic and parking. |
+| April to June | Still busy. Arrivals continue until late June. |
+| July to September | Rain. Fewer visitors, but roads can be slow. |
+| October to February | Quieter. Best for calm darshan. |
+
+See our [festivals guide](/travel-guides/himachal-festivals/) for this year's dates.
+
+## A simple day plan
+
+### Morning: Darshan
+
+Reach Deotsidh by 7 am, before the buses arrive. Buy rot in the market and join the queue.
+
+### Afternoon: Onward
+
+Drive to Hamirpur and on to Sujanpur Tira, about 25 km beyond Hamirpur, for its palace and temples.
+
+## How to reach Deotsidh
+
+- **By road:** About 44 km from Hamirpur, 60 km from Bilaspur and 64 km from Una. During the fair, extra buses run from towns across Himachal and Punjab. See our [bus travel guide](/travel-guides/himachal-bus-travel-guide/).
+- **By rail:** Una has the nearest broad gauge station.
+- **By air:** Gaggal (Kangra) and Chandigarh are the nearest airports. Both are a long drive.
+
+## Where to stay and eat
+
+The temple trust runs sarais near the shrine, and there are small hotels and dharamshalas in Deotsidh. They fill up during the fair. Langar and dhabas serve simple vegetarian meals.
+
+## Stay safe
+
+- Keep children close and agree a meeting point. Crowds are dense on fair days.
+- Watch your bags and phones in the queues.
+- Carry water in summer.
+- In an emergency call **112**. For an ambulance call **108**.
+
+See more places on our [Hamirpur district page](/districts/hamirpur/).
+
+## Frequently asked questions
+
+### Can women enter the Baba Balak Nath cave?
+
+The temple trust said in 2016 that there is no official ban. By custom, many women still take darshan from a platform facing the cave. Ask the trust office for the current practice.
+
+### When is the Baba Balak Nath fair?
+
+The Chaitra fair starts around 14 March and lasts about a month. Crowds stay high until late June.
+
+### What is rot?
+
+A sweet bread of flour with sugar or jaggery. Devotees offer it at the shrine as thanks.
+
+### How far is Deotsidh from Hamirpur?
+
+About 44 km by road. Allow about one and a half hours.

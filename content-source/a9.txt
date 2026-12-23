@@ -1,0 +1,848 @@
+@@ d-solang|destination|solang-valley|Solang Valley (new page)|create|Solang Valley|Kullu|p9-solang|s9-hptmanali,s9-incredible-solang,s9-trib-adventure2025,s9-trib-atal2026
+ex: Plan Solang Valley near Manali: snow months, skiing, the ropeway, paragliding season, the monsoon ban, winter road rules and a simple day plan.
+an: A wide meadow and ski slope about 13 km above Manali, used for snow play in winter and for flying and rides in summer.
+d: Solang Valley guide: distance from Manali, snow months, skiing, ropeway, paragliding season, winter road rules, crowds and safety tips.
+f: alt=About 2,500 m;time=Half a day to 1 day;town=Manali, 13 km;air=Kullu-Manali Airport, Bhuntar, about 63 km
+Solang Valley, also called Solang Nala, is a broad meadow about 13 km from [Manali](/destinations/manali/), on the road to the Atal Tunnel. Snow covers the slopes in winter, and the valley becomes the main place near Manali for skiing and snow play. In summer the snow melts and the meadow is used for paragliding, rides and short walks.
+
+It suits families, first-time snow visitors and anyone with one free day in Manali. Expect crowds, touts and loud music in peak weeks. Go early if you want quiet.
+
+!! **Adventure activities stop in the monsoon.** Paragliding, zip lining and similar activities in Kullu district are normally banned from 15 July to 15 September each year. Check the current order with the Kullu tourism office before you plan a flight.
+
+## Places to see in and around Solang
+
+| Place | From Solang | Why go |
+|---|---|---|
+| **Solang meadow** | In the valley | Snow play in winter, rides and flying in summer. |
+| **Ropeway (gondola)** | At the meadow | Climbs the slope for wider views of the snow peaks. |
+| **Ski slopes** | At the meadow | Lessons and equipment hire when there is enough snow. |
+| **Atal Tunnel south portal** | About 12 km | Start of the tunnel to Lahaul. |
+| **[Sissu](/destinations/sissu/)** | About 27 km | Lahaul village and waterfall across the tunnel. |
+| **Old Manali and Vashisht** | About 13 to 15 km | Cafés, temples and hot baths for the evening. |
+
+## A simple 1-day plan
+
+### Morning: Go early
+
+Leave Manali by 8 am. Traffic on the Solang road is slow after 10 am in December, January, May and June. Ride the ropeway first, before queues build.
+
+### Midday: Snow or flying
+
+In winter, try a ski lesson or simply walk on the snow. In season, book a tandem paragliding flight only with a registered operator. Ask to see the registration and the pilot's licence.
+
+### Afternoon: Tunnel or return
+
+If the road is open and police allow it, cross the [Atal Tunnel](/destinations/rohtang-pass-atal-tunnel/) to Sissu. Otherwise, return to Manali and visit Vashisht for the hot baths.
+
+## Best time to visit
+
+| Months | What to expect |
+|---|---|
+| January to February | Most snow. Skiing is possible. Roads can close after fresh snow. |
+| March to April | Snow melts on lower slopes. Quieter. |
+| May to June | Busy summer season. Flying and rides. |
+| 15 July to 15 September | Monsoon. Most adventure activities are banned. Landslide risk. |
+| October to November | Clear skies, cold mornings and fewer people. |
+| December | Snow is likely after mid-month, but not guaranteed. |
+
+For other snow spots, see [where to see snow in Himachal](/travel-guides/where-to-see-snow-in-himachal/) and the [Himachal weather by month](/travel-guides/himachal-weather-by-month/) guide.
+
+## How to reach Solang
+
+- **By road:** About 13 km from Manali through Palchan. Allow 30 to 45 minutes, and much longer on busy days.
+- **By taxi:** Manali taxi unions run fixed-rate trips to Solang and the tunnel. Agree the route and waiting time first.
+- **In winter:** After snowfall, police may stop ordinary cars near Solang Nala and allow only 4x4 vehicles beyond. Hire a local driver with snow chains.
+- **By air:** Kullu-Manali Airport at Bhuntar is about 50 km from Manali.
+- **By rail:** There is no useful railhead nearby. Use Chandigarh and continue by bus or taxi.
+
+## Where to stay and eat
+
+Most people stay in [Manali](/destinations/manali/) and visit Solang for the day. There are hotels and homestays in and near Solang and Palchan, which are quieter at night and closer to the snow. Food stalls at the meadow sell maggi, tea and momos. Prices are higher than in Manali.
+
+## Stay safe
+
+- Fly, ski or ride only with registered operators. Ask for the registration before you pay.
+- Rent snow boots and jackets from shops that give a written price.
+- Do not walk onto frozen streams or below steep snow slopes.
+- Return before dark in winter. Roads freeze and become black ice.
+- In an emergency call **112**.
+
+## Frequently asked questions
+
+### How far is Solang Valley from Manali?
+
+About 13 km. The drive takes 30 to 45 minutes when traffic is light.
+
+### When is there snow in Solang Valley?
+
+Usually from late December to February, and sometimes into March. Snowfall changes from year to year, so check the forecast before you plan.
+
+### Can I go paragliding in Solang in August?
+
+Usually not. Paragliding and most adventure activities in Kullu district are stopped from 15 July to 15 September for the monsoon.
+
+### Do I need a permit for Solang Valley?
+
+No. A Rohtang permit is needed only for the Rohtang Pass road. Solang and the Atal Tunnel do not need it.
+
+@@ d-rohtang|destination|rohtang-pass-atal-tunnel|Rohtang Pass and Atal Tunnel (new page)|create|Rohtang Pass and Atal Tunnel|Kullu|p9-rohtang|s9-rohtangportal,s9-trib-rohtang-tue,s9-atalwiki,s9-hplahaul,s9-trib-atal2026
+ex: Rohtang Pass and the Atal Tunnel explained: two different roads from Manali, the online Rohtang permit and fee, opening months and winter rules.
+an: Rohtang is a seasonal high pass above Manali that needs a permit. The Atal Tunnel is a 9 km all-weather road under the range to Lahaul.
+d: Rohtang Pass and Atal Tunnel guide: permit portal, ₹550 fee, daily limits, opening months, e-Aagman, winter road rules and which road to take.
+f: alt=Rohtang about 3,980 m, tunnel about 3,000 m;time=Half a day to 1 day;town=Manali, 51 km to Rohtang, 25 km to the tunnel;air=Kullu-Manali Airport, Bhuntar, about 50 km from Manali
+Rohtang Pass and the Atal Tunnel both link the Kullu Valley with Lahaul, but they are different roads. Rohtang is the old pass road over the range, at about 3,980 m. It opens only in summer and needs an online permit. The Atal Tunnel runs under the range at about 3,000 m. It is meant to stay open all year and needs no Rohtang permit.
+
+Choose before you leave [Manali](/destinations/manali/): Rohtang for summer snow and views, or the tunnel for [Sissu](/destinations/sissu/) and Lahaul. The roads split near Palchan.
+
+!! **Rohtang Pass and the Atal Tunnel are different roads.** Typing "Rohtang Pass" into a map app may send you up the permit road. For Sissu, Keylong and Spiti in summer, follow signs for the Atal Tunnel.
+
+## Rohtang Pass and Atal Tunnel at a glance
+
+| | Rohtang Pass | Atal Tunnel |
+|---|---|---|
+| **Height** | About 3,980 m | About 3,000 m |
+| **From Manali** | About 51 km | South portal about 25 km |
+| **Open** | Usually mid-May to mid-November | All year, closed for a few days after heavy snow |
+| **Permit** | Online Rohtang permit needed | No Rohtang permit |
+| **Route** | Kothi, Gulaba, Marhi, then the pass | Palchan, Solang, Dhundi, then the tunnel |
+| **Good for** | Snow and views in summer | Sissu, Lahaul and the road to Spiti |
+
+## The Rohtang permit
+
+You need a permit to drive any petrol or diesel vehicle beyond Gulaba towards the pass.
+
+- **Where to apply:** Only on the official portal, rohtangpermits.hp.gov.in.
+- **Fee:** ₹550 for a car, jeep or MUV in 2026: a ₹500 permit fee and a ₹50 congestion charge. Buses pay ₹500 plus ₹100.
+- **Daily limit:** About 1,200 vehicles a day, set under a National Green Tribunal order: 800 petrol and 400 diesel.
+- **Booking:** Permits open in two windows, at 10:00 and 16:00, and only for the next two days. They often sell out within minutes in May and June.
+- **Rules:** The portal lists a valid ID, a valid PUC certificate and a vehicle not more than 10 years old. Carry a printout. A vehicle may get up to 3 permits a week.
+- **Closed days:** Rohtang used to close on Tuesdays for maintenance. In 2025 the Tuesday closure was lifted. Check the portal for the current schedule.
+
+Rules and fees change. Always check the portal and the [Himachal permits guide](/travel-guides/himachal-permits-guide/) before you travel.
+
+## The Atal Tunnel
+
+The Atal Tunnel is 9.02 km long and opened in October 2020. It cut the Manali to Keylong road from about 116 km to about 71 km. The north portal is near Teling, just before Sissu in Lahaul.
+
+- **No Rohtang permit:** You do not need a Rohtang permit to use the tunnel.
+- **e-Aagman:** Vehicles going into Lahaul may need to register on the state's e-Aagman site. Registration has been free. Check the current rules before you set off.
+- **Lahaul entry fee:** Non-Himachal vehicles may pay a local area development fee at a barrier after the north portal. The amount can change.
+- **No stopping:** Do not stop inside the tunnel. Follow the speed limit shown at the portals.
+- **Winter:** After heavy snow, police may close the tunnel for a few days. In early 2026 it was shut for nearly four days after snow on 23 and 24 January. When it reopens, often only 4x4 vehicles are allowed beyond Solang Nala.
+
+## A simple day plan
+
+### Option 1: Atal Tunnel and Sissu (all year, weather allowing)
+
+Stop at [Solang Valley](/destinations/solang-valley/), cross the tunnel and spend an hour at Sissu. In winter, return before 3 pm.
+
+### Option 2: Rohtang Pass (summer, with a permit)
+
+Leave Manali by 6 am with your printed permit. Storms often build at the top after late morning, so come down by early afternoon.
+
+## Best time to visit
+
+| Months | Rohtang Pass | Atal Tunnel |
+|---|---|---|
+| December to April | Closed for winter | Open between snow spells. Sissu under snow. |
+| Mid-May to June | Opens after snow clearance. Snow walls. Busy. | Open. Busy weekends. |
+| July to mid-September | Rain, fog and landslides | Open, with delays |
+| Mid-September to mid-November | Clear, cold, less snow | Open. Good light. |
+
+The pass usually reopens in mid or late May and closes beyond Gulaba around mid-November. Exact dates depend on snow and on the Kullu administration.
+
+## How to reach
+
+- **By taxi:** Manali taxi unions run Rohtang and Atal Tunnel trips. Rohtang taxi trips also need a permit, which the operator should arrange through the portal.
+- **By bus:** Buses to Keylong and Lahaul use the tunnel. See the [Himachal bus travel guide](/travel-guides/himachal-bus-travel-guide/).
+- **By air:** Kullu-Manali Airport at Bhuntar is about 50 km from Manali.
+
+## Stay safe
+
+- Rohtang is high enough for headaches and breathlessness. Do not run or climb hard at the top. Go down if you feel unwell.
+- Carry warm clothes even in June. The top can be much colder than Manali.
+- In winter, use a 4x4 with snow chains and a local driver.
+- In an emergency call **112**.
+
+## Frequently asked questions
+
+### Do I need a Rohtang permit to go through the Atal Tunnel?
+
+No. The Rohtang permit is only for the old pass road beyond Gulaba. The tunnel needs no Rohtang permit, but Lahaul may require e-Aagman registration.
+
+### How much is the Rohtang permit?
+
+₹550 for a car in 2026: ₹500 for the permit and ₹50 congestion charge. Apply only on rohtangpermits.hp.gov.in.
+
+### When is Rohtang Pass open?
+
+Usually from mid or late May to mid-November, when the road beyond Gulaba closes for winter. Snow can close it earlier or delay the opening.
+
+### Is the Atal Tunnel open in winter?
+
+Yes, most days. Police close it for a few days after heavy snow, and often allow only 4x4 vehicles until the road is clear.
+
+@@ d-manikaran|destination|manikaran|Manikaran (new page)|create|Manikaran|Kullu|p9-manikaran|s9-manikaranwiki,s9-trib-manikaran2025,s9-trib-kullutrek
+ex: Plan Manikaran in the Parvati Valley: the gurdwara and hot springs, Ram temple, distances from Kasol and Bhuntar, seasons and safety tips.
+an: A pilgrimage town in the Parvati Valley, sacred to Sikhs and Hindus, known for its gurdwara, temples and boiling hot springs.
+d: Manikaran travel guide: gurdwara and langar, hot springs, Ram temple, distance from Kasol and Bhuntar, best months, stay options and safety advice.
+f: alt=About 1,760 m;time=Half a day to 1 day;town=Kasol, 4 km;air=Kullu-Manali Airport, Bhuntar, about 35 km
+Manikaran is a pilgrimage town at about 1,760 m in the Parvati Valley, 4 km beyond [Kasol](/destinations/kasol/). Steam rises from hot springs along the Parvati River, right below the town. The Gurdwara Manikaran Sahib and old Hindu temples stand side by side, and visitors of every faith are welcome.
+
+It suits pilgrims, families and anyone staying in Kasol for a few days. Most people come for half a day. Stay the night if you want to see the morning prayers and walk the old lanes when they are quiet.
+
+## Places to see in Manikaran
+
+| Place | From the bus stand | Why go |
+|---|---|---|
+| **Gurdwara Manikaran Sahib** | Across the river bridge | Sikh shrine with a free community kitchen (langar). Rice and lentils are cooked in the hot spring water. |
+| **Hot springs and baths** | Below the gurdwara | Water comes out at about 64 to 80 °C. Bathing pools are separated by gender. |
+| **Ram Temple** | In the old town | Stone temple from the 15th century, built by Raja Jagat Singh of Kullu. |
+| **Shiva Temple** | In the old town | Tilted by the 1905 Kangra earthquake. |
+| **[Kasol](/destinations/kasol/)** | About 4 km | Cafés and riverside walks. |
+| **Tosh and Barshaini** | About 15 to 20 km | Road head for villages and treks further up the valley. |
+
+## A simple 1-day plan
+
+### Morning: Gurdwara and springs
+
+Arrive by 9 am. Cover your head and remove your shoes before you enter the gurdwara. Eat at the langar, and watch food being cooked in the hot springs.
+
+### Afternoon: Old town and temples
+
+Walk up through the bazaar to the Ram Temple and the Shiva Temple. Return to Kasol for the evening, or continue to Barshaini if you have a vehicle.
+
+## Best time to visit
+
+| Months | What to expect |
+|---|---|
+| March to June | Pleasant days. Busy on weekends and in May and June. |
+| July to mid-September | Heavy rain. The Parvati road has landslides. |
+| Mid-September to November | Clear weather and fewer crowds. |
+| December to February | Cold, with snow possible. The hot springs are most welcome. |
+
+See the [monsoon travel guide](/travel-guides/himachal-monsoon-travel/) before going in July or August.
+
+## How to reach Manikaran
+
+- **By road:** About 35 km from Bhuntar and about 45 km from Kullu, through Jari and Kasol. Manali is about 85 km away.
+- **By bus:** Local buses run from Bhuntar and Kullu to Manikaran through Kasol. Overnight buses from Delhi usually stop at Bhuntar.
+- **By air:** Kullu-Manali Airport at Bhuntar is about 35 km away.
+- **By rail:** There is no useful railhead nearby. Take a train to Chandigarh and continue by bus.
+
+## Where to stay and eat
+
+The gurdwara offers basic rooms for pilgrims, and there are guesthouses in the town. [Kasol](/destinations/kasol/) has more choice. Food in Manikaran is vegetarian near the shrines. Alcohol and tobacco are not allowed in the gurdwara area, so respect that in the town too.
+
+## Stay safe
+
+- Do not touch the spring water where it comes out of the ground. It can scald.
+- Use only the marked bathing pools. Keep children close to the edge.
+- Stay out of the Parvati River. It is fast, cold and rises suddenly.
+- In storms and heavy rain, avoid parking below slopes and trees. In March 2025, six people died when a tree fell on vehicles and stalls near the gurdwara parking after a landslide.
+- For treks beyond Barshaini, register on the state trekking portal and go with a local guide. See the [trekking](/things-to-do/trekking/) page.
+- In an emergency call **112**.
+
+## Frequently asked questions
+
+### How far is Manikaran from Kasol?
+
+About 4 km. A taxi or bus takes 10 to 15 minutes, and some people walk along the road.
+
+### Can I bathe in the hot springs at Manikaran?
+
+Yes. There are separate bathing areas for men and women near the gurdwara. Do not stay in the hot water too long, especially if you have heart or blood pressure problems.
+
+### Is there free food at Manikaran?
+
+Yes. The gurdwara runs a langar where everyone can eat for free. Cover your head and sit in line with others.
+
+### Is Manikaran safe to visit in the monsoon?
+
+The town itself is busy all year, but the road from Bhuntar has landslides in July and August. Travel by day and check the weather.
+
+@@ d-naggar|destination|naggar|Naggar (new page)|create|Naggar|Kullu|p9-naggar|s9-naggarwiki,s9-hptmanali
+ex: Plan Naggar in the Kullu Valley: the old castle, the Roerich art gallery, temples, distances from Manali and Kullu, seasons and a 1-day plan.
+an: An old capital of the Kullu kings above the Beas, with a wood and stone castle, the Roerich estate and village temples.
+d: Naggar travel guide: Naggar Castle, Roerich Art Gallery, temples, distance from Manali and Kullu, best months, where to stay and a 1-day plan.
+f: alt=About 1,800 m;time=1 day;town=Manali, 22 km;air=Kullu-Manali Airport, Bhuntar, about 40 km
+Naggar sits at about 1,800 m on the left bank of the Beas, 22 km from [Manali](/destinations/manali/). For centuries it was the capital of the Kullu kings. Its castle, built of wood and stone in the traditional style, survived the 1905 earthquake that flattened much of the valley. A local story says its builders moved stones from an older palace across the Beas by a human chain. Today it is a heritage hotel and museum run by Himachal Tourism.
+
+Naggar is calmer than Manali, with orchards, old temples and wide views down the valley. It suits families, older travellers and anyone interested in art and history. It is also a good choice on rainy or cloudy days, when the high roads are not worth the drive.
+
+## Places to see in and around Naggar
+
+| Place | From Naggar Castle | Why go |
+|---|---|---|
+| **Naggar Castle** | In the village | Wood and stone castle with a small museum, courtyard temple and valley views. |
+| **Nicholas Roerich Art Gallery** | About 1 km uphill | The Russian painter's former home, now showing his Himalayan paintings. |
+| **Urusvati Folk Art Museum** | Near the Roerich house | Folk art and crafts in the same estate. |
+| **Gauri Shankar Temple** | Below the castle | Small, old stone temple. |
+| **Tripura Sundari Temple** | Short walk uphill | Pagoda-style wooden temple. |
+| **Jana waterfall** | Up the hill road from Naggar | A quiet drive through forest and orchards. |
+
+## A simple 1-day plan
+
+### Morning: Castle and temples
+
+Reach Naggar by 10 am. See the castle and its courtyard, then walk down to the Gauri Shankar Temple.
+
+### Afternoon: Roerich estate
+
+Walk or drive up to the Roerich Art Gallery and the folk art museum. The gallery has usually been closed on Mondays, so check before you go. End with tea on the castle terrace as the light falls on the valley.
+
+## Best time to visit
+
+| Months | What to expect |
+|---|---|
+| March to June | Blossom in spring, pleasant days. |
+| July to mid-September | Rain and green hills. Roads can be slippery. |
+| Mid-September to November | Apple harvest, clear views and autumn colour. |
+| December to February | Cold, with light snow some years. Quiet. |
+
+## How to reach Naggar
+
+- **By road:** About 22 km from Manali on the left-bank road through Jagatsukh, or via Patlikuhl on the main highway. Kullu is about 22 to 26 km away.
+- **By bus:** Local buses link Naggar with Patlikuhl, Kullu and Manali. Patlikuhl, on the main highway, has the most buses.
+- **By air:** Kullu-Manali Airport at Bhuntar is about 40 km away.
+- **By rail:** The nearest railhead is Joginder Nagar on the narrow-gauge line, but most people use Chandigarh.
+
+## Where to stay and eat
+
+The castle has rooms run by Himachal Tourism, and there are homestays and small hotels in the village and nearby orchards. Naggar is a good base for visiting [Manali](/destinations/manali/) and Kullu without the crowds. Try local trout and siddu. See the [Kullu district](/districts/kullu/) page for nearby places.
+
+## Stay safe
+
+- The castle has steep wooden stairs and low railings. Watch children.
+- Walk the village lanes in good shoes. They are steep and slippery after rain.
+- Respect temple rules. Some inner shrines do not allow outsiders or leather.
+- In an emergency call **112**.
+
+## Frequently asked questions
+
+### How far is Naggar from Manali?
+
+About 22 km. The drive takes about 45 minutes to 1 hour.
+
+### Can I stay in Naggar Castle?
+
+Yes. Himachal Tourism runs it as a heritage hotel. Book ahead for weekends and holiday seasons.
+
+### Is Naggar worth a visit?
+
+Yes, if you like history, art and quiet villages. Combine it with the Roerich gallery for a relaxed day from Manali.
+
+### Who was Nicholas Roerich?
+
+A Russian painter and explorer who settled in Naggar in the early 20th century. His house is now a museum of his paintings.
+
+@@ d-jibhi|destination|jibhi-jalori-pass|Jibhi and Jalori Pass (new page)|create|Jibhi and Jalori Pass|Kullu|p9-jibhi|s9-jibhi-dheeraj,s9-jalori-vargis,s9-trib-kullutrek,s9-trib-jalori-road
+ex: Plan Jibhi and Jalori Pass in the Banjar Valley: distances, Serolsar Lake and Raghupur Fort walks, winter closure of the pass and a 3-day plan.
+an: Jibhi is a wooden-house village in the Banjar Valley. Jalori Pass, about 12 km above it, links Kullu with Shimla district.
+d: Jibhi and Jalori Pass guide: distances from Aut and Banjar, Serolsar Lake, Raghupur Fort, winter pass closure, buses, stays and a 3-day plan.
+f: alt=Jibhi about 1,600 m, Jalori Pass about 3,130 m;time=2 to 3 days;town=Banjar, 8 km;air=Kullu-Manali Airport, Bhuntar, about 60 km
+Jibhi is a small village in the Banjar Valley of Kullu district, at about 1,600 m. Old wooden houses, apple orchards and a stream run through it. About 12 km above Jibhi, the road climbs through Shoja to Jalori Pass, at about 3,130 m, and crosses into Shimla district towards Ani.
+
+The area suits slow travellers, families and walkers. It is close to [Tirthan Valley](/destinations/tirthan-valley/) and the Great Himalayan National Park. From Jalori, easy forest walks lead to Serolsar Lake and Raghupur Fort.
+
+!! **Jalori Pass usually closes to vehicles in winter.** Heavy snow normally blocks the road over the pass from about mid or late December to March. Jibhi itself stays reachable from Aut on the Mandi side.
+
+## Places to see
+
+| Place | From Jibhi | Why go |
+|---|---|---|
+| **Jibhi waterfall** | About 1 km | Short walk to a small fall in the forest. |
+| **Chehni Kothi** | About 7 km, then a walk | Tall old stone and wood tower in Chehni village. |
+| **Shoja** | On the road to the pass | Quiet village with valley views on the way to the pass. |
+| **Jalori Pass** | About 12 km | Meadow and temple at the top, with snow peaks on clear days. |
+| **Serolsar Lake** | 4 to 5 km walk from the pass | Small lake and temple in oak forest. Mostly level path. |
+| **Raghupur Fort** | Uphill walk from the pass | Ruined fort on a meadow with wide views. Steeper climb. |
+| **[Tirthan Valley](/destinations/tirthan-valley/)** | About 20 km | River, trout and the national park gate. |
+
+## A simple 3-day plan
+
+### Day 1: Arrive and walk
+
+Reach Jibhi by afternoon from Aut. Walk to the waterfall and through the village.
+
+### Day 2: Jalori Pass and Serolsar Lake
+
+Drive to Jalori early. Walk to Serolsar Lake and back, about 3 to 4 hours in total. If you still have energy, climb towards Raghupur Fort for the views.
+
+### Day 3: Chehni Kothi or Tirthan
+
+Walk up to Chehni Kothi, or spend a slow day by the river in Tirthan before leaving.
+
+## Best time to visit
+
+| Months | What to expect |
+|---|---|
+| March to May | Spring flowers. Pass usually opens by April. |
+| June | Busy weekends. Pleasant days. |
+| July to mid-September | Rain, leeches and landslides. Buses over the pass can stop. |
+| Mid-September to November | Clear views and autumn colour. Best for walks. |
+| December to February | Snow at Shoja and Jalori. The pass usually closes. Jibhi gets light snow some years. |
+
+See the [Himachal weather by month](/travel-guides/himachal-weather-by-month/) guide before you plan a winter trip.
+
+## How to reach Jibhi
+
+- **By road:** Turn off the Chandigarh to Manali highway at Aut, then drive about 31 km through Banjar. Jibhi is about 100 km from Manali and about 70 km from Mandi.
+- **From Shimla:** About 150 to 160 km through Narkanda, Ani and Jalori Pass, in summer only.
+- **By bus:** Overnight buses from Delhi towards Manali stop at Aut. Local buses run from Aut to Banjar, and from Banjar to Jibhi.
+- **By air:** Kullu-Manali Airport at Bhuntar is about 60 km away.
+- **Cash and fuel:** Jibhi has no ATM or petrol pump. Use Banjar, about 8 km away.
+
+## Where to stay and eat
+
+Jibhi has many homestays, wooden cottages and small guesthouses, mostly by the stream. Shoja has a few quieter stays higher up. Food is simple: rajma, rice, local trout and tea. Book ahead for long weekends.
+
+## Stay safe
+
+- The road near the pass is narrow, steep and partly broken. Drive slowly and only by day.
+- Do not try the pass after fresh snow. Ask locally before you go up between December and March.
+- For longer treks, register on the state trekking portal and take a local guide. See the [trekking](/things-to-do/trekking/) page.
+- In an emergency call **112**.
+
+## Frequently asked questions
+
+### How far is Jalori Pass from Jibhi?
+
+About 12 km through Shoja. Allow 45 minutes to 1 hour by car.
+
+### Is Jalori Pass open in winter?
+
+Usually not for vehicles. Snow normally closes the pass from about mid or late December until spring. You can often drive to Shoja and walk higher.
+
+### How long is the walk to Serolsar Lake?
+
+About 4 to 5 km one way from Jalori Pass, on a mostly level forest path. Most people take 3 to 4 hours for the return walk.
+
+### Jibhi or Tirthan Valley: which is better?
+
+Jibhi is better for village stays and the walks from Jalori. Tirthan is better for the river and the national park. They are close, so many people see both.
+
+@@ d-kaza|destination|kaza|Kaza (new page)|create|Kaza|Lahaul and Spiti|p9-kaza|s9-hptspiti,s9-kazawiki,s9-nhs-altitude,s9-newswav-kunzum2026,s9-lstrek2026
+ex: Plan Kaza, the main town of Spiti: roads from Manali and Shimla, altitude advice, nearby villages and monasteries, permits and winter tips.
+an: Kaza is the main town and supply base of the Spiti Valley, at about 3,800 m, and the usual base for Key, Kibber, Langza and Hikkim.
+d: Kaza travel guide: roads from Manali and Shimla, altitude sickness advice, Key, Kibber, Langza, permits for foreigners, best months and a 3-day plan.
+f: alt=About 3,800 m;time=3 to 4 days;town=Reckong Peo, about 200 km;air=Kullu-Manali Airport, Bhuntar, about 250 km by the Kunzum road
+Kaza is the largest town and the administrative centre of [Spiti Valley](/destinations/spiti-valley/), on the left bank of the Spiti River at about 3,800 m. It has a bank, ATM, post office, petrol pump, health centre and the main bazaar of the valley. Most travellers use it as a base for 2 to 4 nights to visit monasteries and the high villages around it.
+
+Kaza suits travellers who have time to acclimatise. It is not a weekend trip. Plan at least a week for Spiti, and read the [Spiti circuit route guide](/travel-guides/spiti-circuit-route-guide/) first.
+
+!! **Kaza is high enough for altitude sickness.** Do not drive from the plains to Kaza in one or two days. Arrive slowly through Kinnaur, or spend nights in Manali and Lahaul first. Rest on your first day, drink water and avoid alcohol.
+
+## Places to see around Kaza
+
+| Place | From Kaza | Why go |
+|---|---|---|
+| **Kaza monastery and bazaar** | In town | Sakya monastery, shops and cafés. |
+| **[Key Monastery](/destinations/key-monastery/)** | About 12 km | Hilltop monastery, the best known in Spiti. |
+| **Kibber** | About 18 km | High village at about 4,200 m, near the wildlife sanctuary. |
+| **Langza** | On the high road above Kaza | Village with fossils and a large Buddha statue. |
+| **Hikkim** | On the Langza loop | Known for one of the world's highest post offices. |
+| **Dhankar** | About 30 km | Cliff monastery and old fort. |
+| **[Tabo](/destinations/tabo/)** | About 48 km | Monastery founded in 996 AD. |
+| **Pin Valley** | Turn-off below Dhankar | National park, Mud village and Kungri monastery. |
+
+## A simple 3-day plan
+
+### Day 1: Rest
+
+Walk slowly around the bazaar and the Kaza monastery. Do not climb or go higher on your first day.
+
+### Day 2: Key and Kibber
+
+Visit [Key Monastery](/destinations/key-monastery/) in the morning, then drive to Kibber and the Chicham bridge. Return to Kaza to sleep.
+
+### Day 3: Langza, Hikkim and Komic
+
+Take the high loop through Langza, Hikkim and Komic. These villages are above 4,300 m, so go only if you feel well.
+
+## Best time to visit
+
+| Months | What to expect |
+|---|---|
+| May to June | Kinnaur road open. Kunzum road usually opens in late May or June. Cold nights. |
+| July to September | Main season. Both roads open. Landslides and stream crossings on the Kunzum road. |
+| October | Clear and cold. Kunzum road can close after snow. |
+| November to April | Very cold, down to about minus 20 to minus 30 °C. Only the Kinnaur road is usually open. Many hotels close. |
+
+In 2026 the Kunzum road reopened to light 4x4 vehicles around 20 May. Check the [Himachal weather by month](/travel-guides/himachal-weather-by-month/) guide and local road news before you go.
+
+## How to reach Kaza
+
+- **From Manali:** About 200 km through the Atal Tunnel, Gramphu, Batal, Kunzum Pass and Losar. Allow 8 to 10 hours. Open only in summer.
+- **From Shimla:** About 410 to 470 km through Kinnaur, Reckong Peo, Nako and Tabo. Allow 2 to 3 days. Open most of the year.
+- **By bus:** State buses run from Reckong Peo to Kaza most of the year, and from Manali to Kaza when Kunzum is open. See the [bus travel guide](/travel-guides/himachal-bus-travel-guide/).
+- **By air:** Bhuntar is the nearest airport. Do not fly in and drive to Kaza the same day.
+
+## Permits
+
+- **Indian citizens:** No permit is needed to visit Kaza.
+- **Foreign nationals:** A protected area permit (often called the inner line permit) is needed for the restricted stretch of NH-505 between Kinnaur and Spiti, around Jangi to Sumdo. It is issued in Reckong Peo, Shimla and Kaza. Carry passport copies.
+- **Trekking:** Since June 2026, all treks in Lahaul and Spiti district need prior registration with the district authorities.
+
+See the [Himachal permits guide](/travel-guides/himachal-permits-guide/) for details.
+
+## Where to stay and eat
+
+Kaza has hotels, guesthouses and homestays for most budgets. In winter only a few stay open, so book ahead and confirm heating. Try thukpa, momos, butter tea and local barley dishes. Fill up on fuel and cash in Kaza.
+
+## Stay safe
+
+- Watch for headache, nausea, breathlessness and poor sleep. If symptoms get worse, go down at once.
+- Mobile signal works in Kaza but not in many villages.
+- Do not drive the Kunzum road after dark. Stream crossings grow in the afternoon.
+- In an emergency call **112**.
+
+## Frequently asked questions
+
+### How many days do I need in Kaza?
+
+Three or four nights. One to rest, then day trips to Key, Kibber, Langza and Dhankar.
+
+### Is the road to Kaza open in winter?
+
+Usually only the Kinnaur road from Shimla. The Kunzum road from Manali closes from about November to May or June.
+
+### Do Indians need a permit for Kaza?
+
+No. Foreign nationals need a protected area permit for the Kinnaur to Spiti stretch.
+
+### Is there an ATM and petrol pump in Kaza?
+
+Yes. Kaza has an ATM and a petrol pump, but they can run out in peak season. Carry cash and a full tank.
+
+@@ d-chandratal|destination|chandratal-lake|Chandratal Lake (new page)|create|Chandratal Lake|Lahaul and Spiti|p9-chandratal|s9-chandrawiki,s9-trib-chandratal2019,s9-hplahaul,s9-chandratal-tc,s9-newswav-kunzum2026
+ex: Plan Chandratal Lake: opening months, the Batal road, camping rules near the lake, altitude advice, distances from Manali and Kaza and safety tips.
+an: A crescent-shaped high lake at about 4,300 m near Kunzum Pass in Lahaul and Spiti, reached by a rough summer road from Batal.
+d: Chandratal Lake guide: opening months, Batal road, camping rules, altitude sickness, distances from Manali and Kaza, permits and what to pack.
+f: alt=About 4,300 m;time=1 night;town=Kaza, about 98 km;air=Kullu-Manali Airport, Bhuntar, about 160 km
+Chandratal, the "Moon Lake", is a crescent-shaped lake at about 4,300 m on the Samudra Tapu plateau, north of Kunzum Pass. It is about 1 km long, clear and very cold, with snow peaks around it. The lake is a protected Ramsar wetland and freezes in winter.
+
+It suits travellers on the Manali to Spiti road who are already used to the height. It is not suitable for small children, older people with heart or lung problems, or anyone who came straight up from the plains.
+
+!! **No camping by the lake.** The Koksar panchayat banned camps near the lake in 2019 to protect it. Camps are now in a separate area a few kilometres before the lake. Do not pitch a tent or light a fire on the shore, and carry all your waste out.
+
+## What to see and do
+
+| Place | Distance | Why go |
+|---|---|---|
+| **Chandratal Lake** | About 1 km walk from the parking | Walk around the lake, about 5 km. Best in early morning light. |
+| **Campsites** | About 2 to 5 km before the lake | Night sky and cold mountain silence. |
+| **Batal** | About 14 km | Dhaba and road junction on the Chandra River. |
+| **Kunzum Pass** | About 20 km by road | Pass at about 4,590 m with a temple and stupa. |
+| **Walk from Kunzum** | About 15 km | A long, mostly level summer walk to the lake. |
+
+## A simple 2-day plan
+
+### Day 1: Drive and rest
+
+From Manali, cross the Atal Tunnel, turn at Gramphu and drive to Batal, then up to the camps. Reach by afternoon and rest. Do not walk hard on arrival.
+
+### Day 2: The lake and onwards
+
+Walk to the lake at sunrise, when the water is still and the light is soft. Then continue over Kunzum Pass to [Kaza](/destinations/kaza/), or return to Manali.
+
+## When is Chandratal open?
+
+The lake is usually reachable from about mid-June to early October. Kunzum Pass road opened to light 4x4 vehicles around 20 May in 2026, but the side road from Batal to the lake normally clears a few weeks later. Camps usually close around mid-October. From November to May the lake is under snow and the road is closed.
+
+| Months | What to expect |
+|---|---|
+| June | Opening weeks. Snow patches and big stream crossings. Check before you go. |
+| July to August | Wildflowers. Rain on the Manali side and swollen streams. |
+| September | Clear skies, stable weather. Best month for most people. |
+| October | Very cold nights. Camps start closing. |
+
+## How to reach Chandratal
+
+- **From Manali:** About 110 to 120 km through the Atal Tunnel, Gramphu, Chhatru and Batal. Allow 5 to 6 hours.
+- **From Kaza:** About 80 to 98 km over Kunzum Pass and down to Batal.
+- **Batal to the lake:** A narrow, unpaved road of about 14 km. Use a high-clearance vehicle or 4x4. The last 1 km is on foot.
+- **By bus:** Buses between Manali and Kaza stop at Batal. From there you need a taxi or a long walk.
+- **Paperwork:** Vehicles entering Lahaul from Manali may need e-Aagman registration. Local fees may be collected near Batal. See the [permits guide](/travel-guides/himachal-permits-guide/).
+
+## Where to stay
+
+Stay in the tent camps before the lake, which offer beds, blankets and simple meals from about June to early October. Toilets are basic and there is usually no mobile signal or power. Batal has a dhaba with very basic rooms. Kaza and Manali have proper hotels.
+
+## Stay safe
+
+- Chandratal is about 4,300 m. Spend at least one night at a lower height first, such as Manali, Sissu or Kaza.
+- Headache, vomiting, breathlessness at rest or confusion mean you must go down at once. Do not wait for morning.
+- Cross streams early in the day, when water is lowest.
+- Drones are not allowed at the lake. Do not swim or wash in it.
+- In an emergency call **112**. There is often no signal, so tell someone your plan.
+
+## Frequently asked questions
+
+### Can I camp next to Chandratal Lake?
+
+No. Camping on the shore is banned. Stay at the camps a few kilometres before the lake and walk in.
+
+### When does the Chandratal road open?
+
+Usually in June, a few weeks after Kunzum Pass opens. It closes with the first heavy snow, around October.
+
+### Can I do Chandratal as a day trip from Manali?
+
+It is possible but hard: 10 to 12 hours of driving and a quick rise to 4,300 m. An overnight stay at the camps or in Kaza is safer.
+
+### Do I need a 4x4 for Chandratal?
+
+A high-clearance vehicle is strongly advised for the Batal to Chandratal road. Small cars often struggle on stream crossings.
+
+@@ d-sissu|destination|sissu|Sissu (new page)|create|Sissu|Lahaul and Spiti|p9-sissu|s9-hplahaul,s9-atalwiki,s9-trib-atal2026,s9-sissu-tc
+ex: Plan Sissu in Lahaul: the Atal Tunnel drive from Manali, the waterfall, winter snow, road rules, entry registration and a simple day plan.
+an: A village at about 3,130 m on the Chandra River in Lahaul, the first stop after the Atal Tunnel from Manali.
+d: Sissu travel guide: distance from Manali through the Atal Tunnel, waterfall, winter snow, e-Aagman and Lahaul fee, best months and safety tips.
+f: alt=About 3,130 m;time=Half a day to 1 night;town=Manali, about 40 km;air=Kullu-Manali Airport, Bhuntar, about 90 km
+Sissu is a village on broad flat ground on the right bank of the Chandra River in Lahaul, at about 3,130 m. A waterfall drops from the cliffs above it, and willow and poplar trees line the road. Since the Atal Tunnel opened in 2020, Sissu is about 40 km and often 1.5 hours from [Manali](/destinations/manali/).
+
+Most people come for a few hours of snow in winter or green fields in summer. Sissu also makes a good first night for travellers going on to Keylong, Leh or [Chandratal](/destinations/chandratal-lake/).
+
+!! **Sissu is reached through the Atal Tunnel, not over Rohtang Pass.** You do not need a Rohtang permit. Vehicles may need e-Aagman registration, and non-Himachal vehicles may pay a Lahaul fee after the tunnel. See [Rohtang Pass and Atal Tunnel](/destinations/rohtang-pass-atal-tunnel/).
+
+## Places to see in and around Sissu
+
+| Place | From Sissu | Why go |
+|---|---|---|
+| **Sissu waterfall** | Short walk | Falls above the village, reached across a suspension bridge. |
+| **Chandra River bank** | In the village | Wide river flats. Migrating ducks and geese stop at the marshy edge. |
+| **Sissu lake** | About 3 km | Small lake, often frozen in winter. |
+| **Atal Tunnel north portal** | About 6 to 10 km | End of the tunnel on the Lahaul side. |
+| **Koksar** | About 15 km east | First village of Lahaul on the old Rohtang road. |
+| **Keylong** | About 30 km west | District headquarters with nearby monasteries. |
+
+## A simple day plan
+
+### Morning: Through the tunnel
+
+Leave Manali by 8 am. Stop at [Solang Valley](/destinations/solang-valley/) on the way if you like. Cross the tunnel and drive to Sissu.
+
+### Midday: Waterfall and river
+
+Walk towards the waterfall and along the river. In winter, stay on trodden snow and avoid the frozen river.
+
+### Afternoon: Return early
+
+Start back by 2 or 3 pm in winter, before the road freezes. In summer you can continue to Keylong or stay the night.
+
+## Best time to visit
+
+| Months | What to expect |
+|---|---|
+| December to March | Deep snow. Road open between storms, often for 4x4 vehicles only. |
+| April to June | Snow melts, fields are sown. Busy in May and June. |
+| July to September | Green and cooler than Manali. Lahaul gets less rain, but the Manali side has landslides. |
+| October to November | Clear, cold and quiet. Autumn colour on the poplars. |
+
+See [where to see snow in Himachal](/travel-guides/where-to-see-snow-in-himachal/) for winter planning.
+
+## How to reach Sissu
+
+- **By road:** About 40 km from Manali through Palchan, Solang, the Atal Tunnel and the Teling side of Lahaul.
+- **By taxi:** Manali taxis run Atal Tunnel and Sissu trips. In winter, ask for a 4x4 with chains.
+- **By bus:** Buses from Manali to Keylong pass through Sissu.
+- **By air:** Kullu-Manali Airport at Bhuntar is about 90 km away.
+
+## Where to stay and eat
+
+Sissu has homestays, guesthouses and camps, mostly open from April to October, with a few open in winter. Dhabas by the road serve tea, maggi, rajma and rice. Many day visitors stay in Manali instead.
+
+## Stay safe
+
+- After fresh snow, police may stop cars at Solang Nala and allow only 4x4 vehicles. Follow their orders.
+- Do not stop near the north portal or on narrow road edges to take photos. It blocks traffic.
+- Black ice forms after mid-afternoon in winter. Do not drive after dark.
+- Sissu is above 3,000 m. Walk slowly and drink water.
+- In an emergency call **112**.
+
+## Frequently asked questions
+
+### How far is Sissu from Manali?
+
+About 40 km through the Atal Tunnel. Allow 1.5 hours in good conditions, and much longer in winter traffic.
+
+### Do I need a permit for Sissu?
+
+You do not need a Rohtang permit. Lahaul may require free e-Aagman registration, and outside vehicles may pay a local fee.
+
+### Is there snow in Sissu in winter?
+
+Yes. Sissu is usually under snow from December to March, and often longer than Manali.
+
+### Can I stay overnight in Sissu in winter?
+
+A few homestays stay open. Confirm heating and water before you book, and keep a spare day in case the road closes.
+
+@@ d-tabo|destination|tabo|Tabo (new page)|create|Tabo|Lahaul and Spiti|p9-tabo|s9-tabowiki,s9-hptspiti,s9-lsforeigner,s9-nhs-altitude
+ex: Plan Tabo in Spiti: the thousand-year-old monastery, cave shrines, distance from Kaza and Nako, permits for foreigners, seasons and a 1-day plan.
+an: A Spiti village known for a monastery founded in 996 AD, with some of the oldest Buddhist wall paintings in the Himalaya.
+d: Tabo travel guide: Tabo Monastery and caves, distance from Kaza and Nako, permits for foreigners, altitude advice, best months and where to stay.
+f: alt=About 3,050 m;time=1 day;town=Kaza, about 48 km
+Tabo is a small village in the lower [Spiti Valley](/destinations/spiti-valley/), on the left bank of the Spiti River. It is known for Tabo Monastery, founded in 996 AD by the translator Rinchen Zangpo. Its mud-brick halls hold wall paintings and clay figures from the 10th and 11th centuries. The Archaeological Survey of India protects the site.
+
+Tabo is a natural stop between Kinnaur and [Kaza](/destinations/kaza/) on the Spiti circuit. At about 3,050 m it is lower than Kaza, so it is a good place to sleep on the way up and adjust to the height.
+
+## Places to see in and around Tabo
+
+| Place | From Tabo | Why go |
+|---|---|---|
+| **Tabo Monastery** | In the village | Nine temples and 23 chortens inside an old mud wall. Murals from about 1,000 years ago. |
+| **Cave shrines** | On the cliff above the village | Caves once used by monks for meditation, with faded paintings. |
+| **New monastery** | Next to the old complex | Active prayer hall where monks live and study. |
+| **Dhankar** | About 30 km towards Kaza | Monastery and fort on a cliff, with a lake walk above. |
+| **Nako** | On the road towards Kinnaur | Village and lake on the way from Shimla. See [Nako](/destinations/nako/). |
+
+## A simple 1-day plan
+
+### Morning: The old monastery
+
+Visit the old temples when they open. The halls are dark, so give your eyes time. Photography is not allowed inside the old temples. Follow the monk on duty.
+
+### Afternoon: Caves and village
+
+Walk up to the caves above the village in the afternoon light. Return through the fields and rest. Continue to Kaza the next day.
+
+## Best time to visit
+
+| Months | What to expect |
+|---|---|
+| April to June | Clear days, cold nights. The Kinnaur road is open. |
+| July to September | Main season. Little rain in Spiti, but landslides in Kinnaur. |
+| October | Harvest, clear skies and fewer visitors. |
+| November to March | Very cold. Road from Kinnaur usually open but can close after snow. Few places open. |
+
+## How to reach Tabo
+
+- **From Kaza:** About 48 km down the Spiti River on NH-505. Allow 1.5 to 2 hours.
+- **From Shimla:** About 360 km through Reckong Peo, Nako and Sumdo. Break the journey at Sarahan, Kalpa or Nako.
+- **From Manali:** Over Kunzum Pass to Kaza in summer, then down to Tabo.
+- **By bus:** State buses between Reckong Peo and Kaza stop at Tabo.
+- **By air:** No nearby airport. Shimla and Bhuntar are both a long day or more away.
+
+Read the [Spiti circuit route guide](/travel-guides/spiti-circuit-route-guide/) to plan the full loop.
+
+## Permits
+
+- **Indian citizens:** No permit is needed.
+- **Foreign nationals:** You need a protected area permit for the restricted belt between Kinnaur and Spiti. It is checked at the Jangi and Sumdo posts. Get it in Reckong Peo, Shimla or Kaza before you travel this stretch.
+
+See the [Himachal permits guide](/travel-guides/himachal-permits-guide/) for details.
+
+## Where to stay and eat
+
+Tabo has guesthouses, homestays and a monastery guesthouse. Food is simple: dal, rice, thukpa and momos. There is a primary health centre in the village. Cash is safer than cards.
+
+## Stay safe
+
+- Tabo is about 3,050 m. Walk slowly on the first day, drink water and avoid alcohol.
+- Do not touch the wall paintings or use flash near them.
+- Ask before photographing monks or villagers.
+- In an emergency call **112**.
+
+## Frequently asked questions
+
+### How old is Tabo Monastery?
+
+It was founded in 996 AD. Some of its wall paintings date from the 10th and 11th centuries.
+
+### How far is Tabo from Kaza?
+
+About 48 km. The drive takes 1.5 to 2 hours, depending on the road.
+
+### Can I take photos inside Tabo Monastery?
+
+Not inside the old temples. You can photograph the outside of the complex and the newer buildings where allowed.
+
+### Do foreigners need a permit for Tabo?
+
+Foreign nationals need a protected area permit for the Kinnaur to Spiti stretch near Tabo. Get it before reaching the Jangi or Sumdo check posts.
+
+@@ d-key|destination|key-monastery|Key Monastery (new page)|create|Key Monastery|Lahaul and Spiti|p9-key|s9-keywiki,s9-hptspiti,s9-nhs-altitude
+ex: Plan Key Monastery near Kaza: history, visiting tips, distance, altitude advice, nearby Kibber and Chicham, best months and how to get there.
+an: A large Gelugpa Buddhist monastery on a hilltop about 12 km above Kaza, at about 4,170 m, and the best known sight in Spiti.
+d: Key Monastery guide: history, visiting tips, distance from Kaza, altitude sickness advice, Kibber and Chicham bridge, best months and how to reach.
+f: alt=About 4,170 m;time=Half a day;town=Kaza, 12 km
+Key Monastery, also spelled Kee, Ki or Kye Gompa, stands on a cone-shaped hill above the Spiti River, about 12 km from [Kaza](/destinations/kaza/). At about 4,170 m, its white buildings stack up the slope like a small fortress. It belongs to the Gelugpa school of Tibetan Buddhism and is home to monks of all ages.
+
+The monastery is said to date from the 11th century. It was raided and damaged several times in the 17th to 19th centuries and was hit by an earthquake in 1975, so most of what you see was rebuilt over time. It holds murals, thangka paintings, old instruments and a library of manuscripts.
+
+!! **Key is above 4,000 m.** Visit only after at least one night in Kaza or lower. Walk up the steps slowly. If you get a strong headache or feel breathless at rest, go down to Kaza.
+
+## Places to see in and around Key
+
+| Place | From Key Monastery | Why go |
+|---|---|---|
+| **Key Monastery** | On the hill | Prayer halls, murals, thangkas and views over the Spiti River. |
+| **Key village** | Below the monastery | Small farming village. |
+| **Kibber** | About 6 km | High village at about 4,200 m and base for wildlife treks. |
+| **Chicham bridge** | Short drive beyond Kibber | High bridge over a deep gorge. |
+| **Kaza** | About 12 km | Main town with hotels, cash and fuel. |
+
+## A simple half-day plan
+
+### Morning: The monastery
+
+Drive up from Kaza after breakfast. Climb the last steps slowly. Visit the prayer halls, and accept tea if the monks offer it.
+
+### Late morning: Kibber and Chicham
+
+Continue to Kibber and the Chicham bridge. Return to Kaza for lunch and rest in the afternoon.
+
+## Best time to visit
+
+| Months | What to expect |
+|---|---|
+| May to June | Clear, cold mornings. Roads into Spiti reopening. |
+| July to September | Main season. Festivals at some monasteries in summer. Busy. |
+| October | Clear skies and fewer visitors. Very cold nights. |
+| November to April | Deep cold. Reachable from Kaza after snow is cleared. Few visitors. |
+
+Check the [Himachal festivals](/travel-guides/himachal-festivals/) guide for monastery festival dates.
+
+## How to reach Key Monastery
+
+- **From Kaza:** About 12 km on a paved road. Allow 30 minutes by taxi.
+- **By bus:** A local bus runs from Kaza to Kibber via Key in summer. Check times at the Kaza bus stand.
+- **To Kaza:** About 200 km from Manali over Kunzum Pass in summer, or through Kinnaur from Shimla. See the [Spiti circuit route guide](/travel-guides/spiti-circuit-route-guide/).
+
+## Visiting tips
+
+- Dress modestly. Remove shoes before entering prayer halls.
+- Walk around stupas and prayer wheels clockwise.
+- Ask before you photograph inside halls or take pictures of monks.
+- Do not fly drones without permission.
+- Keep voices low during prayers.
+
+## Where to stay and eat
+
+Most visitors stay in [Kaza](/destinations/kaza/) or Kibber. Foreign visitors arriving from Kinnaur need a protected area permit for that stretch. See the [permits guide](/travel-guides/himachal-permits-guide/).
+
+## Stay safe
+
+- Key is about 4,170 m. Do not visit on the day you arrive in Spiti.
+- Carry warm layers, sun cream and water. The sun is strong at this height.
+- In an emergency call **112**.
+
+## Frequently asked questions
+
+### How far is Key Monastery from Kaza?
+
+About 12 km. A taxi takes about 30 minutes.
+
+### How high is Key Monastery?
+
+About 4,170 m above sea level. That is high enough for altitude sickness, so acclimatise in Kaza first.
+
+### Can I stay at Key Monastery?
+
+The monastery has sometimes offered basic rooms to visitors. Ask on arrival. Most people stay in Kaza or Kibber.
+
+### What is the best time to visit Key Monastery?
+
+June to October, when both roads into Spiti are usually open and the weather is settled.

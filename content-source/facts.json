@@ -1,0 +1,458 @@
+{
+ "pages": {
+  "manali": {
+   "type": "destination",
+   "slug": "manali",
+   "label": "Manali",
+   "path": "/destinations/manali/",
+   "swap": [
+    [
+     "Some seasons have a weekly closed day, often Tuesday.",
+     "The old Tuesday closing day was dropped in May 2025."
+    ]
+   ]
+  },
+  "shimla": {
+   "type": "destination",
+   "slug": "shimla",
+   "label": "Shimla",
+   "path": "/destinations/shimla/",
+   "swap": [
+    [
+     "2,445 m",
+     "2,455 m"
+    ],
+    [
+     "Snow in winter, at about 2,800 m.",
+     "Snow in winter, at roughly 2,500 to 2,700 m."
+    ]
+   ]
+  },
+  "spiti": {
+   "type": "destination",
+   "slug": "spiti-valley",
+   "label": "Spiti Valley",
+   "path": "/destinations/spiti-valley/",
+   "swap": [
+    [
+     "You need an inner line permit for the Shimla and Kinnaur route. The office is in Reckong Peo.",
+     "You need a protected area permit for the Shimla and Kinnaur route. Get it in Shimla or Reckong Peo."
+    ]
+   ]
+  },
+  "sangla": {
+   "type": "destination",
+   "slug": "sangla-valley",
+   "label": "Sangla Valley",
+   "path": "/destinations/sangla-valley/",
+   "swap": [
+    [
+     "but need an inner line permit to continue towards Nako and Spiti",
+     "but need a protected area permit to continue towards Nako and Spiti"
+    ]
+   ]
+  },
+  "kangra-fort": {
+   "type": "destination",
+   "slug": "kangra-fort",
+   "label": "Kangra Fort",
+   "path": "/destinations/kangra-fort/",
+   "swap": [
+    [
+     "10 km from Kangra town",
+     "about 8 km from Kangra town"
+    ]
+   ]
+  },
+  "kalpa": {
+   "type": "destination",
+   "slug": "kalpa",
+   "label": "Kalpa",
+   "path": "/destinations/kalpa/",
+   "swap": [
+    [
+     "apply for the inner line permit in Reckong Peo",
+     "apply for the protected area permit in Reckong Peo or Shimla"
+    ]
+   ]
+  },
+  "trekking": {
+   "type": "activity",
+   "slug": "trekking",
+   "label": "Trekking",
+   "path": "/things-to-do/trekking/",
+   "swap": [
+    [
+     "Some routes near the border need an inner line permit.",
+     "Some routes near the border need a protected area permit."
+    ],
+    [
+     "Trekkers who ignore it can be charged for rescue.",
+     "Trekkers who ignore it can face legal action under the Disaster Management Act."
+    ]
+   ]
+  },
+  "d-spiti": {
+   "type": "district",
+   "slug": "lahaul-and-spiti",
+   "label": "Lahaul and Spiti district: distances",
+   "path": "/districts/lahaul-and-spiti/",
+   "swap": [
+    [
+     "Foreign visitors need an inner line permit for the road through Kinnaur.",
+     "Foreign visitors need a protected area permit for the road through Kinnaur."
+    ]
+   ]
+  },
+  "triund": {
+   "type": "destination",
+   "slug": "triund",
+   "label": "Triund trek",
+   "path": "/destinations/triund/",
+   "swap": [
+    [
+     "Trekkers who ignore the order can be charged for their rescue.",
+     "Police can take action against trekkers and operators who ignore the order."
+    ]
+   ]
+  },
+  "d-chamba": {
+   "type": "district",
+   "slug": "chamba",
+   "label": "Chamba district: distances",
+   "path": "/districts/chamba/",
+   "swap": [
+    [
+     "Manimahesh Lake is at about 4,190 m",
+     "Manimahesh Lake is at about 4,080 m"
+    ]
+   ]
+  },
+  "prashar": {
+   "type": "destination",
+   "slug": "prashar-lake",
+   "label": "Prashar Lake",
+   "path": "/destinations/prashar-lake/",
+   "swap": [
+    [
+     "traditionally dated to the 13th century",
+     "traditionally dated to the 13th or 14th century"
+    ]
+   ]
+  },
+  "d-kinnaur": {
+   "type": "district",
+   "slug": "kinnaur",
+   "label": "Kinnaur district: distances",
+   "path": "/districts/kinnaur/",
+   "swap": [
+    [
+     "Foreign visitors need an inner line permit beyond the Kalpa and Sangla area.",
+     "Foreign visitors need a protected area permit beyond Jangi, on the road towards Spiti."
+    ]
+   ]
+  },
+  "safety": {
+   "type": "travel_guide",
+   "slug": "himachal-travel-safety-tips",
+   "label": "Himachal travel safety tips",
+   "path": "/travel-guides/himachal-travel-safety-tips/",
+   "swap": [
+    [
+     "Rescue can be charged to trekkers who go without permission.",
+     "Police can take action against trekkers and operators who go without permission."
+    ]
+   ]
+  },
+  "sujanpur": {
+   "type": "destination",
+   "slug": "sujanpur-tira",
+   "label": "Sujanpur Tira",
+   "path": "/destinations/sujanpur-tira/",
+   "swap": [
+    [
+     "Una is 66 km from Hamirpur.",
+     "Una is about 80 km from Hamirpur."
+    ],
+    [
+     "About 560 m",
+     "About 520 m"
+    ]
+   ]
+  },
+  "bharmour": {
+   "type": "destination",
+   "slug": "bharmour",
+   "label": "Bharmour",
+   "path": "/destinations/bharmour/",
+   "swap": [
+    [
+     "The lake lies at about 4,190 m",
+     "The lake lies at about 4,080 m"
+    ]
+   ]
+  },
+  "skiing": {
+   "type": "activity",
+   "slug": "skiing",
+   "label": "Skiing",
+   "path": "/things-to-do/skiing/",
+   "swap": [
+    [
+     "About 2,800 m",
+     "About 2,500 to 2,700 m"
+    ]
+   ]
+  },
+  "p-mandi": {
+   "type": "post",
+   "slug": "why-mandi-deserves-more-than-a-stopover",
+   "label": "Blog: Why Mandi deserves more",
+   "path": "/why-mandi-deserves-more-than-a-stopover/",
+   "swap": [
+    [
+     "55 km, then 5 km on foot",
+     "About 47 km, then about 6 km on foot"
+    ]
+   ]
+  },
+  "besttime": {
+   "type": "travel_guide",
+   "slug": "best-time-to-visit-himachal-pradesh",
+   "label": "Best time to visit",
+   "path": "/travel-guides/best-time-to-visit-himachal-pradesh/",
+   "swap": [
+    [
+     "Usually open from June to about early October.",
+     "Usually open from June. Chandratal camps close around early October, and Kunzum often by November."
+    ]
+   ]
+  },
+  "howto": {
+   "type": "travel_guide",
+   "slug": "how-to-reach-himachal-pradesh",
+   "label": "How to reach",
+   "path": "/travel-guides/how-to-reach-himachal-pradesh/",
+   "swap": [
+    [
+     "260 km",
+     "About 210 km"
+    ],
+    [
+     "495 km",
+     "About 460 km"
+    ]
+   ]
+  }
+ },
+ "items": [
+  {
+   "key": "manali",
+   "title": "Manali",
+   "path": "/destinations/manali/",
+   "old": "Some seasons have a weekly closed day, often Tuesday.",
+   "new": "The old Tuesday closing day was dropped in May 2025.",
+   "why": "Authorities allowed Rohtang traffic on Tuesdays from May 2025, so the weekly Tuesday closure is outdated.",
+   "source": "https://www.tribuneindia.com/news/himachal/now-rohtang-pass-to-remain-open-for-tourists-on-tuesdays/amp"
+  },
+  {
+   "key": "shimla",
+   "title": "Shimla",
+   "path": "/destinations/shimla/",
+   "old": "2,445 m",
+   "new": "2,455 m",
+   "why": "Jakhoo Hill and temple stand at 2,455 m (8,054 ft), not 2,445 m.",
+   "source": "https://www.mapsofindia.com/shimla/jakhu-temple.html"
+  },
+  {
+   "key": "shimla",
+   "title": "Shimla",
+   "path": "/destinations/shimla/",
+   "old": "Snow in winter, at about 2,800 m.",
+   "new": "Snow in winter, at roughly 2,500 to 2,700 m.",
+   "why": "Kufri is given as 2,290 to 2,720 m by sources and about 2,510 m by Incredible India. None gives 2,800 m.",
+   "source": "https://www.incredibleindia.gov.in/en/himachal-pradesh/shimla/kufri"
+  },
+  {
+   "key": "spiti",
+   "title": "Spiti Valley",
+   "path": "/destinations/spiti-valley/",
+   "old": "You need an inner line permit for the Shimla and Kinnaur route. The office is in Reckong Peo.",
+   "new": "You need a protected area permit for the Shimla and Kinnaur route. Get it in Shimla or Reckong Peo.",
+   "why": "Foreigners need a Protected Area Permit (not an inner line permit), and Shimla also issues it. Travellers from Shimla are turned back at Jangi without one.",
+   "source": "https://hplahaulspiti.nic.in/foreigner-section/"
+  },
+  {
+   "key": "sangla",
+   "title": "Sangla Valley",
+   "path": "/destinations/sangla-valley/",
+   "old": "but need an inner line permit to continue towards Nako and Spiti",
+   "new": "but need a protected area permit to continue towards Nako and Spiti",
+   "why": "The permit foreigners need is a Protected Area Permit.",
+   "source": "https://hpkinnaur.nic.in/tourism-guide/"
+  },
+  {
+   "key": "kangra-fort",
+   "title": "Kangra Fort",
+   "path": "/destinations/kangra-fort/",
+   "old": "10 km from Kangra town",
+   "new": "about 8 km from Kangra town",
+   "why": "Gaggal airport is about 8 km from Kangra town.",
+   "source": "https://en.wikipedia.org/wiki/Gaggal_Airport"
+  },
+  {
+   "key": "kalpa",
+   "title": "Kalpa",
+   "path": "/destinations/kalpa/",
+   "old": "apply for the inner line permit in Reckong Peo",
+   "new": "apply for the protected area permit in Reckong Peo or Shimla",
+   "why": "The permit foreign visitors need is a protected area permit, not an inner line permit",
+   "source": "https://hplahaulspiti.nic.in/"
+  },
+  {
+   "key": "trekking",
+   "title": "Trekking",
+   "path": "/things-to-do/trekking/",
+   "old": "Some routes near the border need an inner line permit.",
+   "new": "Some routes near the border need a protected area permit.",
+   "why": "The permit foreign visitors need is a protected area permit, not an inner line permit",
+   "source": "https://hplahaulspiti.nic.in/"
+  },
+  {
+   "key": "d-spiti",
+   "title": "Lahaul and Spiti district: distances",
+   "path": "/districts/lahaul-and-spiti/",
+   "old": "Foreign visitors need an inner line permit for the road through Kinnaur.",
+   "new": "Foreign visitors need a protected area permit for the road through Kinnaur.",
+   "why": "The permit foreign visitors need is a protected area permit, not an inner line permit",
+   "source": "https://hplahaulspiti.nic.in/"
+  },
+  {
+   "key": "triund",
+   "title": "Triund trek",
+   "path": "/destinations/triund/",
+   "old": "Trekkers who ignore the order can be charged for their rescue.",
+   "new": "Police can take action against trekkers and operators who ignore the order.",
+   "why": "No report of the Kangra order mentions charging trekkers for rescue; it says violators face police action",
+   "source": "https://www.uniindia.com/north-india/himachal-kangra-trekking-ban/273362"
+  },
+  {
+   "key": "d-chamba",
+   "title": "Chamba district: distances",
+   "path": "/districts/chamba/",
+   "old": "Manimahesh Lake is at about 4,190 m",
+   "new": "Manimahesh Lake is at about 4,080 m",
+   "why": "Manimahesh Lake was given as about 4,190 m; most sources give about 4,080 m",
+   "source": "https://en.wikipedia.org/wiki/Manimahesh_Lake"
+  },
+  {
+   "key": "prashar",
+   "title": "Prashar Lake",
+   "path": "/destinations/prashar-lake/",
+   "old": "traditionally dated to the 13th century",
+   "new": "traditionally dated to the 13th or 14th century",
+   "why": "Official HP tourism page gives 13th to 14th century; Wikipedia says 14th century (King Ban Sen). Sources disagree, so give the range.",
+   "source": "https://hptdc.hp.gov.in/attraction-detail/10"
+  },
+  {
+   "key": "d-kinnaur",
+   "title": "Kinnaur district: distances",
+   "path": "/districts/kinnaur/",
+   "old": "Foreign visitors need an inner line permit beyond the Kalpa and Sangla area.",
+   "new": "Foreign visitors need a protected area permit beyond Jangi, on the road towards Spiti.",
+   "why": "The protected belt for foreigners runs from Jangi to Sumdo; Kalpa, Sangla and Chitkul need no permit. Naming Jangi is clearer than 'beyond the Kalpa and Sangla area'.",
+   "source": "https://hpkinnaur.nic.in/tourism-guide/"
+  },
+  {
+   "key": "safety",
+   "title": "Himachal travel safety tips",
+   "path": "/travel-guides/himachal-travel-safety-tips/",
+   "old": "Rescue can be charged to trekkers who go without permission.",
+   "new": "Police can take action against trekkers and operators who go without permission.",
+   "why": "No report of the December 2026 Kangra order mentions charging rescue costs; reports do say tour operators were booked for taking tourists to Triund during a ban.",
+   "source": "https://www.tribuneindia.com/news/himachal/tiff-among-hoteliers-admin-over-ban-on-trekking-to-triund"
+  },
+  {
+   "key": "sujanpur",
+   "title": "Sujanpur Tira",
+   "path": "/destinations/sujanpur-tira/",
+   "old": "Una is 66 km from Hamirpur.",
+   "new": "Una is about 80 km from Hamirpur.",
+   "why": "Hamirpur district site gives Una railway station as about 80 km from Hamirpur; Amb is about 70 km.",
+   "source": "https://hphamirpur.nic.in/how-to-reach/"
+  },
+  {
+   "key": "sujanpur",
+   "title": "Sujanpur Tira",
+   "path": "/destinations/sujanpur-tira/",
+   "old": "About 560 m",
+   "new": "About 520 m",
+   "why": "Official district page gives Sujanpur's altitude as about 515 m.",
+   "source": "https://hphamirpur.nic.in/tourist-place/sujanpur/"
+  },
+  {
+   "key": "bharmour",
+   "title": "Bharmour",
+   "path": "/destinations/bharmour/",
+   "old": "The lake lies at about 4,190 m",
+   "new": "The lake lies at about 4,080 m",
+   "why": "Most sources, including the HPTDC and Wikipedia figures, put Manimahesh Lake at about 4,080 m. 4,190 m is an outlier.",
+   "source": "https://en.wikipedia.org/wiki/Manimahesh_Lake"
+  },
+  {
+   "key": "skiing",
+   "title": "Skiing",
+   "path": "/things-to-do/skiing/",
+   "old": "About 2,800 m",
+   "new": "About 2,500 to 2,700 m",
+   "why": "Kufri was given as about 2,800 m; sources give about 2,510 to 2,720 m",
+   "source": "https://en.wikipedia.org/wiki/Kufri"
+  },
+  {
+   "key": "trekking",
+   "title": "Trekking",
+   "path": "/things-to-do/trekking/",
+   "old": "Trekkers who ignore it can be charged for rescue.",
+   "new": "Trekkers who ignore it can face legal action under the Disaster Management Act.",
+   "why": "Kangra orders provide for prosecution under the DM Act; no report found of rescue costs being charged to trekkers.",
+   "source": "https://www.tribuneindia.com/news/himachal/trekking-activities-above-3000m-banned-in-kangra"
+  },
+  {
+   "key": "p-mandi",
+   "title": "Blog: Why Mandi deserves more",
+   "path": "/why-mandi-deserves-more-than-a-stopover/",
+   "old": "55 km, then 5 km on foot",
+   "new": "About 47 km, then about 6 km on foot",
+   "why": "Mandi district site gives Mandi to Rohanda as 47 km and the walk from Rohanda to Kamru Nag as about 6 km.",
+   "source": "https://hpmandi.nic.in/tourist-place/kamrunag-lake/"
+  },
+  {
+   "key": "besttime",
+   "title": "Best time to visit",
+   "path": "/travel-guides/best-time-to-visit-himachal-pradesh/",
+   "old": "Usually open from June to about early October.",
+   "new": "Usually open from June. Chandratal camps close around early October, and Kunzum often by November.",
+   "why": "The Gramphu to Losar road over Kunzum is usually closed for winter in November, not early October.",
+   "source": "https://www.tribuneindia.com/news/himachal/gramphu-losar-stretch-shut-for-winter-as-spiti-braces-for-isolation"
+  },
+  {
+   "key": "howto",
+   "title": "How to reach",
+   "path": "/travel-guides/how-to-reach-himachal-pradesh/",
+   "old": "260 km",
+   "new": "About 210 km",
+   "why": "Since the Kiratpur to Nerchowk four-lane opened, Chandigarh to Kullu is about 200 to 220 km by road.",
+   "source": "https://www.thestatesman.com/travel/delhi-manali-journey-to-reduce-by-4-hrs-as-kiratpur-ner-chowk-new-road-gets-functional-1503182128.html"
+  },
+  {
+   "key": "howto",
+   "title": "How to reach",
+   "path": "/travel-guides/how-to-reach-himachal-pradesh/",
+   "old": "495 km",
+   "new": "About 460 km",
+   "why": "The new four-lane route shortened the Delhi to Kullu drive; 495 km reflects the old road.",
+   "source": "https://www.thestatesman.com/travel/delhi-manali-journey-to-reduce-by-4-hrs-as-kiratpur-ner-chowk-new-road-gets-functional-1503182128.html"
+  }
+ ],
+ "log": "## Corrections made in December 2026\n\nIn December 2026 we checked every guide on the site again against official and reliable sources. These facts were corrected on 24 December 2026.\n\n### [Best Time to Visit Himachal Pradesh](/travel-guides/best-time-to-visit-himachal-pradesh/)\n\n- We said \"Usually open from June to about early October.\" It now says \"Usually open from June. Chandratal camps close around early October, and Kunzum often by November.\" ([source](https://www.tribuneindia.com/news/himachal/gramphu-losar-stretch-shut-for-winter-as-spiti-braces-for-isolation))\n\n### [Bharmour](/destinations/bharmour/)\n\n- We said \"The lake lies at about 4,190 m.\" It now says \"The lake lies at about 4,080 m.\" ([source](https://en.wikipedia.org/wiki/Manimahesh_Lake))\n\n### [Chamba](/districts/chamba/)\n\n- We said \"Manimahesh Lake is at about 4,190 m.\" It now says \"Manimahesh Lake is at about 4,080 m.\" ([source](https://en.wikipedia.org/wiki/Manimahesh_Lake))\n\n### [Himachal Travel Safety Tips](/travel-guides/himachal-travel-safety-tips/)\n\n- We said \"Rescue can be charged to trekkers who go without permission.\" It now says \"Police can take action against trekkers and operators who go without permission.\" ([source](https://www.tribuneindia.com/news/himachal/tiff-among-hoteliers-admin-over-ban-on-trekking-to-triund))\n\n### [How to Reach Himachal Pradesh](/travel-guides/how-to-reach-himachal-pradesh/)\n\n- We said \"260 km.\" It now says \"About 210 km.\" ([source](https://www.thestatesman.com/travel/delhi-manali-journey-to-reduce-by-4-hrs-as-kiratpur-ner-chowk-new-road-gets-functional-1503182128.html))\n- We said \"495 km.\" It now says \"About 460 km.\" ([source](https://www.thestatesman.com/travel/delhi-manali-journey-to-reduce-by-4-hrs-as-kiratpur-ner-chowk-new-road-gets-functional-1503182128.html))\n\n### [Kalpa](/destinations/kalpa/)\n\n- We said \"apply for the inner line permit in Reckong Peo.\" It now says \"apply for the protected area permit in Reckong Peo or Shimla.\" ([source](https://hplahaulspiti.nic.in/))\n\n### [Kangra Fort](/destinations/kangra-fort/)\n\n- We said \"10 km from Kangra town.\" It now says \"about 8 km from Kangra town.\" ([source](https://en.wikipedia.org/wiki/Gaggal_Airport))\n\n### [Kinnaur](/districts/kinnaur/)\n\n- We said \"Foreign visitors need an inner line permit beyond the Kalpa and Sangla area.\" It now says \"Foreign visitors need a protected area permit beyond Jangi, on the road towards Spiti.\" ([source](https://hpkinnaur.nic.in/tourism-guide/))\n\n### [Lahaul and Spiti](/districts/lahaul-and-spiti/)\n\n- We said \"Foreign visitors need an inner line permit for the road through Kinnaur.\" It now says \"Foreign visitors need a protected area permit for the road through Kinnaur.\" ([source](https://hplahaulspiti.nic.in/))\n\n### [Manali](/destinations/manali/)\n\n- We said \"Some seasons have a weekly closed day, often Tuesday.\" It now says \"The old Tuesday closing day was dropped in May 2025.\" ([source](https://www.tribuneindia.com/news/himachal/now-rohtang-pass-to-remain-open-for-tourists-on-tuesdays/amp))\n\n### [Mandi Travel Guide: Temples, Rewalsar Lake and Prashar Lake](/why-mandi-deserves-more-than-a-stopover/)\n\n- We said \"55 km, then 5 km on foot.\" It now says \"About 47 km, then about 6 km on foot.\" ([source](https://hpmandi.nic.in/tourist-place/kamrunag-lake/))\n\n### [Prashar Lake](/destinations/prashar-lake/)\n\n- We said \"traditionally dated to the 13th century.\" It now says \"traditionally dated to the 13th or 14th century.\" ([source](https://hptdc.hp.gov.in/attraction-detail/10))\n\n### [Sangla Valley](/destinations/sangla-valley/)\n\n- We said \"but need an inner line permit to continue towards Nako and Spiti.\" It now says \"but need a protected area permit to continue towards Nako and Spiti.\" ([source](https://hpkinnaur.nic.in/tourism-guide/))\n\n### [Shimla](/destinations/shimla/)\n\n- We said \"2,445 m.\" It now says \"2,455 m.\" ([source](https://www.mapsofindia.com/shimla/jakhu-temple.html))\n- We said \"Snow in winter, at about 2,800 m.\" It now says \"Snow in winter, at roughly 2,500 to 2,700 m.\" ([source](https://www.incredibleindia.gov.in/en/himachal-pradesh/shimla/kufri))\n\n### [Skiing](/things-to-do/skiing/)\n\n- We said \"About 2,800 m.\" It now says \"About 2,500 to 2,700 m.\" ([source](https://en.wikipedia.org/wiki/Kufri))\n\n### [Spiti Valley](/destinations/spiti-valley/)\n\n- We said \"You need an inner line permit for the Shimla and Kinnaur route. The office is in Reckong Peo.\" It now says \"You need a protected area permit for the Shimla and Kinnaur route. Get it in Shimla or Reckong Peo.\" ([source](https://hplahaulspiti.nic.in/foreigner-section/))\n\n### [Sujanpur Tira](/destinations/sujanpur-tira/)\n\n- We said \"Una is 66 km from Hamirpur.\" It now says \"Una is about 80 km from Hamirpur.\" ([source](https://hphamirpur.nic.in/how-to-reach/))\n- We said \"About 560 m.\" It now says \"About 520 m.\" ([source](https://hphamirpur.nic.in/tourist-place/sujanpur/))\n\n### [Trekking](/things-to-do/trekking/)\n\n- We said \"Some routes near the border need an inner line permit.\" It now says \"Some routes near the border need a protected area permit.\" ([source](https://hplahaulspiti.nic.in/))\n- We said \"Trekkers who ignore it can be charged for rescue.\" It now says \"Trekkers who ignore it can face legal action under the Disaster Management Act.\" ([source](https://www.tribuneindia.com/news/himachal/trekking-activities-above-3000m-banned-in-kangra))\n\n### [Triund](/destinations/triund/)\n\n- We said \"Trekkers who ignore the order can be charged for their rescue.\" It now says \"Police can take action against trekkers and operators who ignore the order.\" ([source](https://www.uniindia.com/north-india/himachal-kangra-trekking-ban/273362))\n"
+}

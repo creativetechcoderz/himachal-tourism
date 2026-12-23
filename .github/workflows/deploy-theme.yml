@@ -1,0 +1,44 @@
+# Deploys the WordPress theme folder to Hostinger by FTP when the theme changes on main.
+# Setup (once), in GitHub: Settings > Secrets and variables > Actions
+#   Secrets:   FTP_SERVER, FTP_USERNAME, FTP_PASSWORD   (from Hostinger hPanel > Files > FTP Accounts)
+#   Variables: THEME_DIR  e.g. /public_html/wp-content/themes/himachal-tourism/  (must end with /)
+#              DEPLOY_ENABLED = true   (deploys are skipped until this is set)
+#              FTP_PROTOCOL   optional: ftps (default) or ftp
+# After a deploy: WordPress > Tools > Himachal content updates > Apply, then LiteSpeed Cache > Purge All.
+name: Deploy theme
+
+on:
+  push:
+    branches: [main]
+    paths: ['himachal-tourism/**']
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-theme
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: vars.DEPLOY_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the theme before upload
+        run: |
+          test -f himachal-tourism/style.css
+          test -f himachal-tourism/functions.php
+          find himachal-tourism -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null
+          grep -m1 '^Version:' himachal-tourism/style.css
+
+      - name: Upload theme by FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }}
+          local-dir: ./himachal-tourism/
+          server-dir: ${{ vars.THEME_DIR }}
+          dangerous-clean-slate: false

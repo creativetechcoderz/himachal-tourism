@@ -1,0 +1,29 @@
+# Manual check: can GitHub log in to the FTP account, and where is the theme folder?
+# Prints only which known path holds the theme's style.css, nothing else from the server.
+name: FTP check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Find the theme folder
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          found=""
+          for proto in ftps ftp; do
+            opt=""; [ "$proto" = ftps ] && opt="--ssl-reqd"
+            for dir in /public_html/wp-content/themes/himachal-tourism/ /wp-content/themes/himachal-tourism/ /domains/himachal-tourism.com/public_html/wp-content/themes/himachal-tourism/; do
+              if curl -s $opt --max-time 25 -u "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER$dir" --list-only 2>/dev/null | grep -qx 'style.css'; then
+                echo "FOUND protocol=$proto THEME_DIR=$dir"; found=1; break 2
+              fi
+            done
+            if curl -s $opt --max-time 25 -u "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER/" --list-only > /dev/null 2>&1; then echo "LOGIN OK with $proto"; else echo "LOGIN FAILED with $proto"; fi
+          done
+          [ -n "$found" ] || { echo "Theme folder not found in the usual places."; exit 1; }

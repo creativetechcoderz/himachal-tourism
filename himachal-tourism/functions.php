@@ -1,7 +1,7 @@
 <?php
 if (!defined('ABSPATH')) exit;
 
-define('HIMACHAL_THEME_VERSION','9.3.0');
+define('HIMACHAL_THEME_VERSION','9.3.1');
 
 foreach(array('content','options','fields','seo','layout','content-updates','search') as $himachal_file) require_once get_template_directory().'/inc/'.$himachal_file.'.php';
 

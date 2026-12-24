@@ -146,6 +146,22 @@ def php(v):
     if isinstance(v,(list,tuple)): return 'array('+','.join(map(php,v))+')'
     return "'"+str(v).replace('\\','\\\\').replace("'","\\'")+"'"
 old=['bilaspur','kasol','camping','safety']
+# 9.3.1: free Wikimedia photos replace old photos with no known source. Only keys present in photos-r*.json are used.
+REPHOTO={'r-manali':('destination','manali','Manali'),'r-shimla':('destination','shimla','Shimla'),'r-dharamshala':('destination','dharamshala','Dharamshala'),
+ 'r-dalhousie':('destination','dalhousie','Dalhousie'),'r-khajjiar':('destination','khajjiar','Khajjiar'),'r-kasol':('destination','kasol','Kasol'),
+ 'r-triund':('destination','triund','Triund'),'r-bir':('destination','bir-billing','Bir Billing'),'r-palampur':('destination','palampur','Palampur'),
+ 'r-teagardens':('destination','kangra-valley-tea-gardens','Kangra tea gardens'),'r-kasauli':('destination','kasauli','Kasauli'),
+ 'r-chintpurni':('destination','chintpurni','Chintpurni'),'r-renuka':('destination','renuka-lake','Renuka Lake'),'r-nainadevi':('destination','naina-devi','Naina Devi'),
+ 'r-chamba':('destination','chamba-town','Chamba town'),'r-baijnath':('destination','baijnath','Baijnath'),'r-sangla':('destination','sangla-valley','Sangla Valley'),
+ 'r-kangrafort':('destination','kangra-fort','Kangra Fort'),'r-masroor':('destination','masroor-rock-cut-temples','Masroor temples'),'r-prashar':('destination','prashar-lake','Prashar Lake'),
+ 'r-d-kangra':('district','kangra','Kangra district'),'r-d-kullu':('district','kullu','Kullu district'),'r-d-shimla':('district','shimla','Shimla district'),
+ 'r-d-mandi':('district','mandi','Mandi district'),'r-d-chamba':('district','chamba','Chamba district'),'r-d-kinnaur':('district','kinnaur','Kinnaur district'),
+ 'r-d-lahaulspiti':('district','lahaul-and-spiti','Lahaul and Spiti district'),'r-d-solan':('district','solan','Solan district'),'r-d-sirmaur':('district','sirmaur','Sirmaur district'),
+ 'r-d-una':('district','una','Una district'),'r-d-hamirpur':('district','hamirpur','Hamirpur district'),'r-d-bilaspur':('district','bilaspur','Bilaspur district'),
+ 'r-home':('page','home','Homepage')}
+for k,(t,slug,name) in REPHOTO.items():
+    pk=k if k in P else {'r-d-una':'r-chintpurni'}.get(k)  # Una: no good free district photo, so it shares the Chintpurni temple photo
+    if pk in P: man_extra['z-'+k[2:]]=dict(type=t,slug=slug,label=name+': free main photo',mode='photo',photo=pk,fields={})
 for k,v in FACTS['pages'].items(): man_extra['f-'+k]=dict(type=v['type'],slug=v['slug'],label=v['label']+': fact-check corrections',mode='fix',fields={},swap=v['swap'])
 order=list(man_extra.items())+sorted(man.items(),key=lambda kv:['create','replace','insert'].index(kv[1]['mode']))
 with open(OUT+'manifest.php','w') as f:

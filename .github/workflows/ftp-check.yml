@@ -1,6 +1,5 @@
-# Manual check: where is the LIVE WordPress install in this FTP account?
-# The live site is recognised by a photo that only it has (uploaded by the content updates in December 2026).
-# Prints only which known path matches, nothing else from the server.
+# Manual check: does lftp see the same live theme folder as curl?
+# Prints only the theme README's first line (the theme version) and lftp's starting folder.
 name: FTP check
 
 on:
@@ -11,20 +10,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - name: Find the live theme folder
+      - name: Compare curl and lftp
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
         run: |
-          marker='wp-content/uploads/2026/12/'
-          found=""
-          for base in / /public_html/ /domains/himachal-tourism.com/public_html/ /himachal-tourism.com/ /himachal-tourism.com/public_html/ /htdocs/ /www/; do
-            list=$(curl -s --max-time 25 -u "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER${base}${marker}" --list-only 2>/dev/null || true)
-            if echo "$list" | grep -q 'key-monastery-above-the-spiti-valley-at-sunset'; then
-              echo "LIVE SITE FOUND: THEME_DIR=${base}wp-content/themes/himachal-tourism/"; found=1; break
-            else
-              echo "not here: ${base}"
-            fi
-          done
-          [ -n "$found" ] || { echo "Live site not found in the usual places."; exit 1; }
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp > /dev/null
+          echo "curl sees: $(curl -s --max-time 25 -u "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER/wp-content/themes/himachal-tourism/README.txt" | head -1)"
+          echo "curl sees (from server root): $(curl -s --max-time 25 -u "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER//wp-content/themes/himachal-tourism/README.txt" | head -1)"
+          lftp --env-password -u "$FTP_USERNAME" "$FTP_SERVER" -e "
+            set ftp:ssl-allow no; set ftp:passive-mode yes; set ftp:prefer-epsv no; set net:timeout 40; set net:max-retries 2;
+            echo lftp starts in:; pwd; echo lftp theme folder has:; cls -1 wp-content/themes/himachal-tourism/ | head -8;
+            echo lftp README says:; cat wp-content/themes/himachal-tourism/README.txt | head -1; bye" 2>&1 | sed -E 's#ftp://[^@]*@#ftp://#'

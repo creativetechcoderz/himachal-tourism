@@ -32,22 +32,29 @@ jobs:
           find himachal-tourism -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null
           grep -m1 '^Version:' himachal-tourism/style.css
 
-      - name: Install lftp
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp > /dev/null
-
-      # Uploads new and changed files; never deletes anything on the server.
+      # Uploads every theme file (curl paths start in the FTP login folder, which is the live site).
+      # Never deletes anything on the server. Writes style.css last, so the new version number only
+      # appears once everything else is in place.
       - name: Upload theme by FTP
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
-          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
           THEME_DIR: ${{ vars.THEME_DIR }}
           FTP_PROTOCOL: ${{ vars.FTP_PROTOCOL || 'ftps' }}
         run: |
-          ssl=yes; [ "$FTP_PROTOCOL" = ftp ] && ssl=no
-          # Relative to the FTP account's home folder (lftp reads a leading / as the server root).
-          dir="${THEME_DIR#/}"
-          lftp --env-password -u "$FTP_USERNAME" "$FTP_SERVER" -e "
-            set ftp:ssl-allow $ssl; set ftp:passive-mode yes; set ftp:prefer-epsv no; set net:timeout 40; set net:max-retries 4; set net:reconnect-interval-base 5;
-            mirror --reverse --parallel=1 --verbose=1 --exclude-glob .git* ./himachal-tourism/ \"$dir\";
-            bye"
+          opt=""; [ "$FTP_PROTOCOL" = ftp ] || opt="--ssl-reqd"
+          dir="${THEME_DIR#/}"; dir="${dir%/}"
+          cd himachal-tourism
+          files=$( (find . -type f ! -name 'style.css' ! -path './.git*' | sort; echo ./style.css) | sed 's#^\./##')
+          n=0; failed=0
+          for f in $files; do
+            ok=""
+            for try in 1 2 3; do
+              if curl -s $opt --ftp-pasv --ftp-create-dirs --retry 2 --max-time 60 -u "$FTP_USERNAME:$FTP_PASSWORD" -T "$f" "ftp://$FTP_SERVER/$dir/$f"; then ok=1; break; fi
+              sleep 3
+            done
+            if [ -n "$ok" ]; then n=$((n+1)); else echo "FAILED: $f"; failed=$((failed+1)); fi
+          done
+          echo "Uploaded $n files, $failed failed."
+          [ "$failed" -eq 0 ]

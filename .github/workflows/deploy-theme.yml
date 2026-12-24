@@ -45,7 +45,9 @@ jobs:
           FTP_PROTOCOL: ${{ vars.FTP_PROTOCOL || 'ftps' }}
         run: |
           ssl=yes; [ "$FTP_PROTOCOL" = ftp ] && ssl=no
+          # Relative to the FTP account's home folder (lftp reads a leading / as the server root).
+          dir="${THEME_DIR#/}"
           lftp --env-password -u "$FTP_USERNAME" "$FTP_SERVER" -e "
             set ftp:ssl-allow $ssl; set ftp:passive-mode yes; set ftp:prefer-epsv no; set net:timeout 40; set net:max-retries 4; set net:reconnect-interval-base 5;
-            mirror --reverse --parallel=1 --verbose=1 --exclude-glob .git* ./himachal-tourism/ $THEME_DIR;
+            mirror --reverse --parallel=1 --verbose=1 --exclude-glob .git* ./himachal-tourism/ \"$dir\";
             bye"

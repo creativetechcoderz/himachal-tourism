@@ -32,13 +32,20 @@ jobs:
           find himachal-tourism -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null
           grep -m1 '^Version:' himachal-tourism/style.css
 
+      - name: Install lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp > /dev/null
+
+      # Uploads new and changed files; never deletes anything on the server.
       - name: Upload theme by FTP
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }}
-          local-dir: ./himachal-tourism/
-          server-dir: ${{ vars.THEME_DIR }}
-          dangerous-clean-slate: false
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          THEME_DIR: ${{ vars.THEME_DIR }}
+          FTP_PROTOCOL: ${{ vars.FTP_PROTOCOL || 'ftps' }}
+        run: |
+          ssl=yes; [ "$FTP_PROTOCOL" = ftp ] && ssl=no
+          lftp --env-password -u "$FTP_USERNAME" "$FTP_SERVER" -e "
+            set ftp:ssl-allow $ssl; set ftp:passive-mode yes; set net:timeout 30; set net:max-retries 4; set net:reconnect-interval-base 5;
+            mirror --reverse --parallel=2 --verbose=1 --exclude-glob .git* ./himachal-tourism/ $THEME_DIR;
+            bye"

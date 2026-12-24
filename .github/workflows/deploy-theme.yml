@@ -46,6 +46,6 @@ jobs:
         run: |
           ssl=yes; [ "$FTP_PROTOCOL" = ftp ] && ssl=no
           lftp --env-password -u "$FTP_USERNAME" "$FTP_SERVER" -e "
-            set ftp:ssl-allow $ssl; set ftp:passive-mode yes; set net:timeout 30; set net:max-retries 4; set net:reconnect-interval-base 5;
-            mirror --reverse --parallel=2 --verbose=1 --exclude-glob .git* ./himachal-tourism/ $THEME_DIR;
+            set ftp:ssl-allow $ssl; set ftp:passive-mode yes; set ftp:prefer-epsv no; set net:timeout 40; set net:max-retries 4; set net:reconnect-interval-base 5;
+            mirror --reverse --parallel=1 --verbose=1 --exclude-glob .git* ./himachal-tourism/ $THEME_DIR;
             bye"

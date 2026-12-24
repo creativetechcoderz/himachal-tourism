@@ -1,5 +1,6 @@
-# Manual check: can GitHub log in to the FTP account, and where is the theme folder?
-# Prints only which known path holds the theme's style.css, nothing else from the server.
+# Manual check: where is the LIVE WordPress install in this FTP account?
+# The live site is recognised by a photo that only it has (uploaded by the content updates in December 2026).
+# Prints only which known path matches, nothing else from the server.
 name: FTP check
 
 on:
@@ -8,22 +9,22 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
-      - name: Find the theme folder
+      - name: Find the live theme folder
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
         run: |
+          marker='wp-content/uploads/2026/12/'
           found=""
-          for proto in ftps ftp; do
-            opt=""; [ "$proto" = ftps ] && opt="--ssl-reqd"
-            for dir in /public_html/wp-content/themes/himachal-tourism/ /wp-content/themes/himachal-tourism/ /domains/himachal-tourism.com/public_html/wp-content/themes/himachal-tourism/; do
-              if curl -s $opt --max-time 25 -u "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER$dir" --list-only 2>/dev/null | grep -qx 'style.css'; then
-                echo "FOUND protocol=$proto THEME_DIR=$dir"; found=1; break 2
-              fi
-            done
-            if curl -s $opt --max-time 25 -u "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER/" --list-only > /dev/null 2>&1; then echo "LOGIN OK with $proto"; else echo "LOGIN FAILED with $proto"; fi
+          for base in / /public_html/ /domains/himachal-tourism.com/public_html/ /himachal-tourism.com/ /himachal-tourism.com/public_html/ /htdocs/ /www/; do
+            list=$(curl -s --max-time 25 -u "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER${base}${marker}" --list-only 2>/dev/null || true)
+            if echo "$list" | grep -q 'key-monastery-above-the-spiti-valley-at-sunset'; then
+              echo "LIVE SITE FOUND: THEME_DIR=${base}wp-content/themes/himachal-tourism/"; found=1; break
+            else
+              echo "not here: ${base}"
+            fi
           done
-          [ -n "$found" ] || { echo "Theme folder not found in the usual places."; exit 1; }
+          [ -n "$found" ] || { echo "Live site not found in the usual places."; exit 1; }

@@ -138,7 +138,13 @@ man_extra={
  'y-paragliding':dict(type='activity',slug='paragliding',label='Paragliding: new main photo',mode='photo',photo='p-paragliding',fields={}),
  'y-kangra':dict(type='post',slug='kangra-beyond-dharamshala',label='Kangra beyond Dharamshala: new main photo',mode='photo',photo='p-kangra',fields={}),
  'y-slow':dict(type='post',slug='why-slow-travel-works-in-himachal-pradesh',label='Slow travel: new main photo',mode='photo',photo='p-slow',fields={}),
- 'f-bilaspur-desc':dict(type='district',slug='bilaspur',label='Bilaspur: shorter search description',mode='fix',fields={},swap=[],desc='Bilaspur travel guide: Gobind Sagar Lake, Naina Devi temple, Bhakra Dam, Kandrour Bridge, fairs, best time to visit and travel tips.'),
+ 'f-bilaspur-desc':dict(type='district',slug='bilaspur',label='Bilaspur: shorter description in AIOSEO',mode='fix',fields={},swap=[],desc='Bilaspur travel guide: Gobind Sagar Lake, Naina Devi temple, Bhakra Dam, Kandrour Bridge, fairs, best time to visit and travel tips.'),
+ # District pages read search text from their own SEO fields, so the AIOSEO-only change above did not show.
+ 's-bilaspur':dict(type='district',slug='bilaspur',label='Bilaspur: shorter search description',mode='seo',fields={},desc='Bilaspur travel guide: Gobind Sagar Lake, Naina Devi temple, Bhakra Dam, Kandrour Bridge, fairs, best time to visit and travel tips.'),
+ 's-hamirpur':dict(type='district',slug='hamirpur',label='Hamirpur: shorter search title',mode='seo',fields={},seo_title='Hamirpur, Himachal Pradesh: Places to Visit & Travel Guide'),
+ 's-balak-nath':dict(type='destination',slug='baba-balak-nath',label='Baba Balak Nath: shorter search title',mode='seo',fields={},seo_title='Baba Balak Nath Temple, Deotsidh: Best Time & How to Reach'),
+ 's-rohtang':dict(type='destination',slug='rohtang-pass-atal-tunnel',label='Rohtang and Atal Tunnel: shorter search title',mode='seo',fields={},seo_title='Rohtang Pass and Atal Tunnel Guide: Best Time, How to Reach'),
+ 's-jibhi':dict(type='destination',slug='jibhi-jalori-pass',label='Jibhi and Jalori Pass: shorter search title',mode='seo',fields={},seo_title='Jibhi and Jalori Pass Guide: Places, Best Time, How to Reach'),
  'y-spiti':dict(type='destination',slug='spiti-valley',label='Spiti Valley: new main photo',mode='photo',photo='p-spiti',fields={}),
 }
 def php(v):

@@ -165,7 +165,7 @@ REPHOTO={'r-manali':('destination','manali','Manali'),'r-shimla':('destination',
  'r-d-mandi':('district','mandi','Mandi district'),'r-d-chamba':('district','chamba','Chamba district'),'r-d-kinnaur':('district','kinnaur','Kinnaur district'),
  'r-d-lahaulspiti':('district','lahaul-and-spiti','Lahaul and Spiti district'),'r-d-solan':('district','solan','Solan district'),'r-d-sirmaur':('district','sirmaur','Sirmaur district'),
  'r-d-una':('district','una','Una district'),'r-d-hamirpur':('district','hamirpur','Hamirpur district'),'r-d-bilaspur':('district','bilaspur','Bilaspur district'),
- 'r-home':('page','home','Homepage')}
+ 'r-home':('page','home','Homepage'),'r-balaknath':('destination','baba-balak-nath','Baba Balak Nath')}
 for k,(t,slug,name) in REPHOTO.items():
     pk=k if k in P else {'r-d-una':'r-chintpurni'}.get(k)  # Una: no good free district photo, so it shares the Chintpurni temple photo
     if pk in P: man_extra['z-'+k[2:]]=dict(type=t,slug=slug,label=name+': free main photo',mode='photo',photo=pk,fields={})

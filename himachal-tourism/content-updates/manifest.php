@@ -70,6 +70,7 @@ return array(
   'z-d-hamirpur'=>array('type'=>'district','slug'=>'hamirpur','label'=>'Hamirpur district: free main photo','mode'=>'photo','photo'=>'r-d-hamirpur','fields'=>array()),
   'z-d-bilaspur'=>array('type'=>'district','slug'=>'bilaspur','label'=>'Bilaspur district: free main photo','mode'=>'photo','photo'=>'r-d-bilaspur','fields'=>array()),
   'z-home'=>array('type'=>'page','slug'=>'home','label'=>'Homepage: free main photo','mode'=>'photo','photo'=>'r-home','fields'=>array()),
+  'z-balaknath'=>array('type'=>'destination','slug'=>'baba-balak-nath','label'=>'Baba Balak Nath: free main photo','mode'=>'photo','photo'=>'r-balaknath','fields'=>array()),
   'f-manali'=>array('type'=>'destination','slug'=>'manali','label'=>'Manali: fact-check corrections','mode'=>'fix','fields'=>array(),'swap'=>array(array('Some seasons have a weekly closed day, often Tuesday.','The old Tuesday closing day was dropped in May 2025.'))),
   'f-shimla'=>array('type'=>'destination','slug'=>'shimla','label'=>'Shimla: fact-check corrections','mode'=>'fix','fields'=>array(),'swap'=>array(array('2,445 m','2,455 m'),array('Snow in winter, at about 2,800 m.','Snow in winter, at roughly 2,500 to 2,700 m.'))),
   'f-spiti'=>array('type'=>'destination','slug'=>'spiti-valley','label'=>'Spiti Valley: fact-check corrections','mode'=>'fix','fields'=>array(),'swap'=>array(array('You need an inner line permit for the Shimla and Kinnaur route. The office is in Reckong Peo.','You need a protected area permit for the Shimla and Kinnaur route. Get it in Shimla or Reckong Peo.'))),
@@ -279,4 +280,5 @@ return array(
   'r-d-hamirpur'=>array('file'=>'Dhirar village in Hamirpur District .jpg','author'=>'Rajneesh28','licence'=>'CC BY-SA 4.0','url'=>'https://creativecommons.org/licenses/by-sa/4.0/','alt'=>'Fields and houses of Dhirar village in a green valley of Hamirpur district, under a cloudy sky'),
   'r-d-bilaspur'=>array('file'=>'VIEW OF BILASPUR FROM RISHIKESH.jpg','author'=>'Rohit223958','licence'=>'CC BY-SA 4.0','url'=>'https://creativecommons.org/licenses/by-sa/4.0/','alt'=>'Bandla hills glowing at sunset above Bilaspur town and the waters of Gobind Sagar'),
   'r-home'=>array('file'=>'Hanuman Timba.jpg','author'=>'Tanmeetbutani','licence'=>'CC BY-SA 4.0','url'=>'https://creativecommons.org/licenses/by-sa/4.0/','alt'=>'Snow-streaked secondary peaks of Hanuman Tibba in the Pir Panjal range above the upper Kullu valley, under a blue sky with clouds'),
+  'r-balaknath'=>array('file'=>'Baba Balak Nath temple.jpg','author'=>'Rajthakurdxb','licence'=>'CC BY-SA 4.0','url'=>'https://creativecommons.org/licenses/by-sa/4.0/','alt'=>'Red-roofed buildings of the Baba Balak Nath temple complex on the forested hillside at Deotsidh, Hamirpur district'),
 ));

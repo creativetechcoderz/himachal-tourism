@@ -171,8 +171,10 @@ for k,(t,slug,name) in REPHOTO.items():
     if pk in P: man_extra['z-'+k[2:]]=dict(type=t,slug=slug,label=name+': free main photo',mode='photo',photo=pk,fields={})
 # Blog review (blog-review.json): clearer FAQ answers, more internal links, latest rules. Each becomes a b-* fix item.
 if os.path.exists('blog-review.json'):
+    # A page with an earlier fact-check fix already uses the fix backup slot, so its review edit gets its own ('review').
+    _fixed={v['slug'] for v in FACTS['pages'].values()}
     for k,v in json.load(open('blog-review.json',encoding='utf-8'))['pages'].items():
-        man_extra['b-'+k]=dict(type='post',slug=v['slug'],label=v['label']+': clearer answers and more links (Dec 2026 review)',mode='fix',fields={'last_reviewed':'2026-12-27'},swap=v['swap'])
+        man_extra['b-'+k]=dict(type='post',slug=v['slug'],label=v['label']+': clearer answers and more links (Dec 2026 review)',mode='review' if v['slug'] in _fixed else 'fix',fields={'last_reviewed':'2026-12-27'},swap=v['swap'])
 for k,slug,t in [('winter','winter-road-trip-safety-himachal','Himachal Winter Road Trip Safety: Snow Driving Guide'),
                  ('newyear','new-year-in-himachal','New Year in Himachal 2027: Best Places, Snow and Tips'),
                  ('january','himachal-in-january','Himachal in January 2027: Snow, Weather and Events')]:

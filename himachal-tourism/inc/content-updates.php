@@ -45,7 +45,7 @@ add_action('admin_menu',function(){
 
 function himachal_content_update_find($u){ return get_page_by_path($u['slug'],OBJECT,$u['type']); }
 /** Small fixes keep their own backup, so they can sit on top of an earlier text update. */
-function himachal_update_backup_key($u){ $m=$u['mode'] ?? 'replace'; return $m==='patch' ? '_ht_patch_backup' : ($m==='photo' ? '_ht_photo_backup' : ($m==='fix' ? '_ht_fix_backup' : ($m==='seo' ? '_ht_seo_backup' : ($m==='rule' ? '_ht_rule_backup' : '_ht_content_backup')))); }
+function himachal_update_backup_key($u){ $m=$u['mode'] ?? 'replace'; return $m==='patch' ? '_ht_patch_backup' : ($m==='photo' ? '_ht_photo_backup' : ($m==='fix' ? '_ht_fix_backup' : ($m==='seo' ? '_ht_seo_backup' : ($m==='rule' ? '_ht_rule_backup' : ($m==='review' ? '_ht_review_backup' : '_ht_content_backup'))))); }
 /** Fields that a fact-check correction may also touch, besides the page text. */
 function himachal_fix_meta_keys(){ return array('answer_first','ht_fact_altitude','ht_fact_time_needed','ht_fact_nearest_town','ht_fact_nearest_rail','ht_fact_nearest_air','best_time'); }
 
@@ -193,7 +193,7 @@ function himachal_update_apply_photo($u,$p){
 function himachal_update_apply($key,$u){
   $mode=$u['mode'] ?? 'replace'; $p=himachal_content_update_find($u);
   if($mode==='photo') return himachal_update_apply_photo($u,$p);
-  if($mode==='fix' || $mode==='rule') return himachal_update_apply_fix($u,$p);
+  if($mode==='fix' || $mode==='rule' || $mode==='review') return himachal_update_apply_fix($u,$p);
   if($mode==='seo') return himachal_update_apply_seo($u,$p);
   $read=function($name){
     $f=get_template_directory().'/content-updates/'.$name.'.html';
@@ -267,7 +267,7 @@ function himachal_update_undo($u,$p){
 
 function himachal_content_updates_page(){
   $labels=array('ready'=>'Not applied','applied'=>'Applied','photo'=>'Applied, but the photo did not download','exists'=>'A page with this address already exists','missing'=>'Page not found');
-  $groups=array('rule'=>'Rule changes','seo'=>'Search titles and descriptions','fix'=>'Fact-check corrections','create'=>'New pages','photo'=>'New main photos','replace'=>'Rewritten guides','insert'=>'Facts added to your existing text','patch'=>'Small fixes');
+  $groups=array('review'=>'Blog review','rule'=>'Rule changes','seo'=>'Search titles and descriptions','fix'=>'Fact-check corrections','create'=>'New pages','photo'=>'New main photos','replace'=>'Rewritten guides','insert'=>'Facts added to your existing text','patch'=>'Small fixes');
   $rows=array(); $ready=0;
   foreach(himachal_content_updates() as $key=>$u){ $st=himachal_update_status($u); $rows[$u['mode'] ?? 'replace'][$key]=array($u,$st); if($st['state']==='ready') $ready++; }
   echo '<div class="wrap"><h1>Himachal content updates</h1><p>Your current version of each page is saved first, and Undo restores it. After applying, edit the pages as usual.</p>';
@@ -324,7 +324,10 @@ add_action('admin_post_himachal_content',function(){
   if($do==='undo'){
     // A small fix sits on top of the page text, so it has to come off first.
     $m=$u['mode'] ?? 'replace';
-    if($p && $m!=='rule' && get_post_meta($p->ID,'_ht_rule_backup',true)) $r=new WP_Error('order','Undo the rule change for this page first (Rule changes table), then undo this one.');
+    // A blog review edit is always the newest layer on its page, so it comes off first and nothing blocks it.
+    if($p && $m==='review') himachal_update_undo($u,$p);
+    elseif($p && get_post_meta($p->ID,'_ht_review_backup',true)) $r=new WP_Error('order','Undo the blog review edit for this page first (Blog review table), then undo this one.');
+    elseif($p && $m!=='rule' && get_post_meta($p->ID,'_ht_rule_backup',true)) $r=new WP_Error('order','Undo the rule change for this page first (Rule changes table), then undo this one.');
     elseif($p && $m!=='seo' && get_post_meta($p->ID,'_ht_seo_backup',true)) $r=new WP_Error('order','Undo the search title update for this page first (Search titles and descriptions table), then undo this one.');
     elseif($p && !in_array($m,array('fix','seo','rule'),true) && get_post_meta($p->ID,'_ht_fix_backup',true)) $r=new WP_Error('order','Undo the fact-check correction for this page first (Fact-check corrections table), then undo this one.');
     elseif($p && !in_array($m,array('patch','fix','seo','rule'),true) && get_post_meta($p->ID,'_ht_patch_backup',true)) $r=new WP_Error('order','Undo the small fix for this page first (last table), then undo this one.');

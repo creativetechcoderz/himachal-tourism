@@ -47,13 +47,15 @@ The site is run and edited by Sumeet. You can read more on [Our team](/about-the
 
 @@ t-team|page|about-the-team|About the team (new page)|create|About the Team|||
 ex: Who runs Himachal-tourism.com, who edits and checks the guides, and how to reach the team with corrections or ideas.
-an: Himachal-tourism.com is run and edited by Sumeet, who reviews every guide before it goes live.
+an: Himachal-tourism.com is run and edited by Sumeet Kaura, who reviews every guide before it goes live.
 d: About the team behind Himachal-tourism.com: who runs the site, who edits and checks each guide, and how to send corrections or ideas.
 Himachal-tourism.com is a small, independent project. It is not run by the Himachal Pradesh government or by a travel company.
 
-## Sumeet, founder and editor
+## Sumeet Kaura, founder and editor
 
-Sumeet started Himachal-tourism.com and runs it day to day. Sumeet decides which places and topics the site covers, reviews every guide before it is published, and makes the final call on corrections.
+Sumeet Kaura started Himachal-tourism.com and runs it day to day. Sumeet decides which places and topics the site covers, reviews every guide before it is published, and makes the final call on corrections.
+
+Sumeet set up the site to give travellers one clear, honest place to plan a trip to Himachal Pradesh, district by district. Each guide is written to answer what Sumeet would want to know before setting out: how to get there, when to go, what it costs and what to check first. You can reach Sumeet directly through the [Contact](/contact/) page.
 
 The goal is simple: a guide you can trust on a phone, before a trip, that tells you what to expect and what to check, without sales talk.
 

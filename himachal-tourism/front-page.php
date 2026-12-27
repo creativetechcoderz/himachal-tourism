@@ -72,7 +72,7 @@ $district_colors = ['blue','gold','orange','green'];
 
 <main id="main" class="site-main">
 <section class="hero-v2 <?php echo $hero ? 'hero-v2-image' : ''; ?>">
-    <?php if ($hero_attachment_id) : echo wp_get_attachment_image($hero_attachment_id,'large',false,['class'=>'hero-v2-media','fetchpriority'=>'high','decoding'=>'async','alt'=>$hero_alt]); else : ?><img class="hero-v2-media" src="<?php echo esc_url($hero); ?>" width="2200" height="1200" fetchpriority="high" decoding="async" alt="<?php echo esc_attr($hero_alt); ?>"><?php endif; ?>
+    <?php if ($hero_attachment_id) : echo wp_get_attachment_image($hero_attachment_id,'full',false,['class'=>'hero-v2-media','sizes'=>'100vw','fetchpriority'=>'high','decoding'=>'async','alt'=>$hero_alt]); else : ?><img class="hero-v2-media" src="<?php echo esc_url($hero); ?>" width="2200" height="1200" fetchpriority="high" decoding="async" alt="<?php echo esc_attr($hero_alt); ?>"><?php endif; ?>
     <div class="hero-v2-overlay"></div>
     <?php $hero_credit = $hero_attachment_id ? trim((string) wp_get_attachment_caption($hero_attachment_id)) : ''; if ($hero_credit) : ?><p class="hero-v2-credit"><?php echo esc_html($hero_credit); ?></p><?php endif; ?>
     <div class="container hero-v2-inner">

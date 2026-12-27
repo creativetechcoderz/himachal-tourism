@@ -229,7 +229,18 @@ function himachal_map_url($post_id){
 /** Extra place cards on a district page, for places without their own guide. */
 function himachal_extra_places($district_id){
   $rows=get_post_meta($district_id,'ht_extra_places',true);
-  return is_array($rows) ? $rows : array();
+  if(!is_array($rows)) return array();
+  // A card photo with no credit that is not a free (Commons) photo: use the district's free main photo instead.
+  foreach($rows as &$r){
+    if(empty($r['image']) || !empty($r['credit'])) continue;
+    $path=preg_replace('#-\d+x\d+(?=\.\w+$)#','',preg_replace('#^https?:#','',$r['image']));
+    $aid=attachment_url_to_postid(set_url_scheme($path,'https')) ?: attachment_url_to_postid(set_url_scheme($path,'http'));
+    if($aid && himachal_free_image_id($aid)){ $r['credit']=esc_html(wp_get_attachment_caption($aid)); continue; }
+    $free=himachal_free_image_id((int)get_post_thumbnail_id($district_id));
+    $r['image']=$free ? (string)wp_get_attachment_image_url($free,'large') : '';
+    $r['credit']=$free ? esc_html(wp_get_attachment_caption($free)) : '';
+  }
+  return $rows;
 }
 
 function himachal_updated_line(){

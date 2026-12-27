@@ -28,12 +28,14 @@ jobs:
         run: |
           set -u
           sudo apt-get update -qq && sudo apt-get install -y -qq lftp > /dev/null
-          c() { curl -s --max-time 30 -u "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER/$1"; }
-          live_site=$(curl -s --max-time 30 "https://himachal-tourism.com/wp-content/themes/himachal-tourism/README.txt?nocache=$RANDOM" | head -1)
+          c() { curl -s --ftp-pasv --retry 2 --max-time 40 -u "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER/$1"; }
+          curl -s -o /dev/null --max-time 30 -A "Mozilla/5.0" "https://himachal-tourism.com/"; echo "Website reachable (curl exit code): $?"
+          curl -s -o /dev/null --ftp-pasv --max-time 40 -u "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER/wp-content/themes/himachal-tourism/README.txt"; echo "FTP reachable (curl exit code): $?"
+          live_site=$(curl -s --max-time 30 -A "Mozilla/5.0" "https://himachal-tourism.com/wp-content/themes/himachal-tourism/README.txt?nocache=$RANDOM" | head -1)
           login_copy=$(c "wp-content/themes/himachal-tourism/README.txt" | head -1)
           root_copy=$(c "/wp-content/themes/himachal-tourism/README.txt" | head -1)
           root_wpconfig=$(c "/wp-config.php" | head -c 5 | wc -c)
-          root_wpc=$(curl -s --max-time 30 --list-only -u "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER//wp-content/" | tr -d '\r' | grep -v '^\.\.\?$' | sort | tr '\n' ' ')
+          root_wpc=$(curl -s --ftp-pasv --max-time 40 --list-only -u "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER//wp-content/" | tr -d '\r' | grep -v '^\.\.\?$' | sort | tr '\n' ' ')
           echo "Live site theme:              $live_site"
           echo "Theme in FTP login folder:    $login_copy"
           echo "Theme at FTP server root:     ${root_copy:-none}"
@@ -48,4 +50,4 @@ jobs:
             set ftp:ssl-allow no; set ftp:passive-mode yes; set ftp:prefer-epsv no; set net:timeout 40; set net:max-retries 2;
             rm -r -f /wp-content/themes/himachal-tourism; rmdir /wp-content/themes; rmdir /wp-content; bye" > /dev/null 2>&1 || true
           [ -z "$(c "/wp-content/themes/himachal-tourism/README.txt" | head -1)" ] && echo "Stray copy deleted." || { echo "Stray copy still there."; exit 1; }
-          [ "$(curl -s --max-time 30 "https://himachal-tourism.com/wp-content/themes/himachal-tourism/README.txt?nocache=$RANDOM" | head -1)" = "$live_site" ] && echo "Live site theme unchanged: yes" || { echo "LIVE SITE CHECK FAILED"; exit 1; }
+          [ "$(curl -s --max-time 30 -A "Mozilla/5.0" "https://himachal-tourism.com/wp-content/themes/himachal-tourism/README.txt?nocache=$RANDOM" | head -1)" = "$live_site" ] && echo "Live site theme unchanged: yes" || { echo "LIVE SITE CHECK FAILED"; exit 1; }

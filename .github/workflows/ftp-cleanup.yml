@@ -1,0 +1,51 @@
+# One-off: remove the stray theme copy that lftp uploaded to the FTP server root
+# (/wp-content/themes/himachal-tourism), which is outside the live site.
+# Run with "check" first. "delete" only runs when every safety check passes.
+# Logs print yes/no answers only, never folder listings (public repo).
+name: FTP cleanup
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'check or delete'
+        type: choice
+        options: [check, delete]
+        default: check
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check, then delete the stray copy if safe
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          ACTION: ${{ inputs.action }}
+        run: |
+          set -u
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp > /dev/null
+          c() { curl -s --max-time 30 -u "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER/$1"; }
+          live_site=$(curl -s --max-time 30 "https://himachal-tourism.com/wp-content/themes/himachal-tourism/README.txt?nocache=$RANDOM" | head -1)
+          login_copy=$(c "wp-content/themes/himachal-tourism/README.txt" | head -1)
+          root_copy=$(c "/wp-content/themes/himachal-tourism/README.txt" | head -1)
+          root_wpconfig=$(c "/wp-config.php" | head -c 5 | wc -c)
+          root_wpc=$(curl -s --max-time 30 --list-only -u "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER//wp-content/" | tr -d '\r' | grep -v '^\.\.\?$' | sort | tr '\n' ' ')
+          echo "Live site theme:              $live_site"
+          echo "Theme in FTP login folder:    $login_copy"
+          echo "Theme at FTP server root:     ${root_copy:-none}"
+          ok=yes
+          [ -n "$live_site" ] && [ "$live_site" = "$login_copy" ] && echo "1. Login folder is the live site: yes" || { echo "1. Login folder is the live site: NO"; ok=no; }
+          [ "$root_wpconfig" -eq 0 ] && echo "2. No WordPress at server root: yes" || { echo "2. No WordPress at server root: NO"; ok=no; }
+          [ "$root_wpc" = "themes " ] && echo "3. Server-root wp-content holds only themes: yes" || { echo "3. Server-root wp-content holds only themes: NO"; ok=no; }
+          [ -n "$root_copy" ] && echo "4. Stray copy exists: yes" || { echo "4. Stray copy exists: no, nothing to delete"; ok=no; }
+          if [ "$ACTION" != delete ]; then echo "Check only. Safe to delete: $ok"; exit 0; fi
+          [ "$ok" = yes ] || { echo "Not deleting: a check failed."; exit 1; }
+          lftp --env-password -u "$FTP_USERNAME" "$FTP_SERVER" -e "
+            set ftp:ssl-allow no; set ftp:passive-mode yes; set ftp:prefer-epsv no; set net:timeout 40; set net:max-retries 2;
+            rm -r -f /wp-content/themes/himachal-tourism; rmdir /wp-content/themes; rmdir /wp-content; bye" > /dev/null 2>&1 || true
+          [ -z "$(c "/wp-content/themes/himachal-tourism/README.txt" | head -1)" ] && echo "Stray copy deleted." || { echo "Stray copy still there."; exit 1; }
+          [ "$(curl -s --max-time 30 "https://himachal-tourism.com/wp-content/themes/himachal-tourism/README.txt?nocache=$RANDOM" | head -1)" = "$live_site" ] && echo "Live site theme unchanged: yes" || { echo "LIVE SITE CHECK FAILED"; exit 1; }

@@ -73,12 +73,7 @@ add_action('wp_head',function(){
 
 add_filter('aioseo_schema_output',function($graphs){ return array_merge((array)$graphs,himachal_schema_nodes()); });
 
-/** The region pages redirect to the district guides, so they do not belong in the sitemap. */
-add_filter('aioseo_sitemap_exclude_terms',function($ids){
-  $terms=taxonomy_exists('district_region') ? get_terms(array('taxonomy'=>'district_region','fields'=>'ids','hide_empty'=>false)) : array();
-  if(!$terms || is_wp_error($terms)) return $ids;
-  return is_array($ids) ? array_merge($ids,$terms) : implode(',',array_filter(array_merge(array($ids),$terms)));
-});
+/** The region pages redirect to the district guides. Do not exclude their terms from the AIOSEO sitemap: AIOSEO then also drops every page tagged with them (this hid Bilaspur and Naina Devi). */
 add_action('template_redirect',function(){
   if(is_tax('district_region') && ($url=himachal_district_url(single_term_title('',false)))){ wp_safe_redirect($url,301); exit; }
 },0);

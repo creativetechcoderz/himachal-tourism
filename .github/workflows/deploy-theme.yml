@@ -51,10 +51,12 @@ jobs:
           for f in $files; do
             ok=""
             for try in 1 2 3; do
-              if curl -s $opt --ftp-pasv --ftp-create-dirs --retry 2 --max-time 60 -u "$FTP_USERNAME:$FTP_PASSWORD" -T "$f" "ftp://$FTP_SERVER/$dir/$f"; then ok=1; break; fi
+              if curl -s $opt --ftp-pasv --ftp-create-dirs --connect-timeout 20 --max-time 60 -u "$FTP_USERNAME:$FTP_PASSWORD" -T "$f" "ftp://$FTP_SERVER/$dir/$f"; then ok=1; break; fi
               sleep 3
             done
             if [ -n "$ok" ]; then n=$((n+1)); else echo "FAILED: $f"; failed=$((failed+1)); fi
+            # Server not answering at all: stop early instead of waiting on every file. Nothing is half-done, style.css goes last.
+            if [ "$n" -eq 0 ] && [ "$failed" -ge 3 ]; then echo "The FTP server is not answering. Stopping; nothing was uploaded."; exit 1; fi
           done
           echo "Uploaded $n files, $failed failed."
           [ "$failed" -eq 0 ]

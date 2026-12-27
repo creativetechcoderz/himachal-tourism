@@ -8,7 +8,7 @@ WordPress REST API. Posts nothing when there is nothing new.
 Environment: GITHUB_TOKEN (models: read), WP_URL, WP_USER, WP_APP_PASSWORD.
 Run with --dry-run to print the post instead of publishing it.
 """
-import base64, datetime as dt, email.utils, html, json, os, re, sys, urllib.parse, urllib.request
+import base64, datetime as dt, email.utils, html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
 WP_URL = os.environ.get('WP_URL', 'https://himachal-tourism.com').rstrip('/')
@@ -94,9 +94,17 @@ Headlines:
 """ + '\n'.join(f"{i['n']}. [{i['source']}, {i['time']}] {i['title']}" for i in items)
     body = json.dumps({'model': MODEL, 'temperature': 0.2, 'response_format': {'type': 'json_object'},
                        'messages': [{'role': 'user', 'content': prompt}]}).encode()
-    r = json.loads(get('https://models.github.ai/inference/chat/completions', body,
-                       {'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'], 'Content-Type': 'application/json'}))
-    return json.loads(r['choices'][0]['message']['content'])
+    head = {'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'], 'Content-Type': 'application/json', 'Accept': 'application/json'}
+    for url in ('https://models.github.ai/inference/chat/completions', 'https://models.inference.ai.azure.com/chat/completions'):
+        try:
+            raw = get(url, body, head)
+            r = json.loads(raw)
+            return json.loads(r['choices'][0]['message']['content'])
+        except urllib.error.HTTPError as ex:
+            print('AI service', url, 'answered', ex.code, ex.read()[:300])
+        except (ValueError, KeyError) as ex:
+            print('AI service', url, 'gave an unexpected answer:', repr(raw[:300]))
+    sys.exit('No AI service answered. Nothing posted.')
 
 
 def build_html(out, items):

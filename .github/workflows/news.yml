@@ -1,4 +1,4 @@
-# Daily Himachal travel update for the News section. Free: GitHub Actions + GitHub Models.
+# Daily Himachal travel update for the News section. Free: GitHub Actions, no AI, no paid service.
 name: Daily news
 
 on:
@@ -13,7 +13,6 @@ on:
 
 permissions:
   contents: read
-  models: read
 
 concurrency: daily-news
 
@@ -29,7 +28,6 @@ jobs:
           python-version: '3.12'
       - name: Write and publish today's update
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           WP_URL: https://himachal-tourism.com
           WP_USER: ${{ vars.WP_USER }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}

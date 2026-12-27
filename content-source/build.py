@@ -169,6 +169,14 @@ REPHOTO={'r-manali':('destination','manali','Manali'),'r-shimla':('destination',
 for k,(t,slug,name) in REPHOTO.items():
     pk=k if k in P else {'r-d-una':'r-chintpurni'}.get(k)  # Una: no good free district photo, so it shares the Chintpurni temple photo
     if pk in P: man_extra['z-'+k[2:]]=dict(type=t,slug=slug,label=name+': free main photo',mode='photo',photo=pk,fields={})
+# Blog review (blog-review.json): clearer FAQ answers, more internal links, latest rules. Each becomes a b-* fix item.
+if os.path.exists('blog-review.json'):
+    for k,v in json.load(open('blog-review.json',encoding='utf-8'))['pages'].items():
+        man_extra['b-'+k]=dict(type='post',slug=v['slug'],label=v['label']+': clearer answers and more links (Dec 2026 review)',mode='fix',fields={'last_reviewed':'2026-12-27'},swap=v['swap'])
+for k,slug,t in [('winter','winter-road-trip-safety-himachal','Himachal Winter Road Trip Safety: Snow Driving Guide'),
+                 ('newyear','new-year-in-himachal','New Year in Himachal 2027: Best Places, Snow and Tips'),
+                 ('january','himachal-in-january','Himachal in January 2027: Snow, Weather and Events')]:
+    man_extra['s-blog-'+k]=dict(type='post',slug=slug,label='Blog: '+t.split(':')[0]+': shorter search title',mode='seo',fields={},seo_title=t)
 # Rule changes (rules-*.json, see apply_rules.py): the same swaps, applied to the live pages.
 for _rf in sorted(_g.glob('rules-*.json')):
     for k,v in json.load(open(_rf,encoding='utf-8'))['pages'].items():

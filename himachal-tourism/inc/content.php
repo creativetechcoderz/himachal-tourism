@@ -243,6 +243,16 @@ function himachal_extra_places($district_id){
   return $rows;
 }
 
+/** Who reviews the guides. The site's editorial policy says Sumeet Kaura reviews every page before it goes live. */
+function himachal_reviewer(){ return trim((string)get_post_meta(get_the_ID(),'content_reviewer',true)) ?: 'Sumeet Kaura'; }
+function himachal_team_url(){ return home_url('/about-the-team/'); }
+
+/** Byline: writer, reviewer (linked to the team page) and review date, the same names the schema uses. */
+function himachal_byline(){
+  $author=himachal_meta('content_author') ?: 'Himachal Tourism Editorial Team';
+  return esc_html($author).' · Reviewed by <a href="'.esc_url(himachal_team_url()).'">'.esc_html(himachal_reviewer()).'</a> · '.esc_html(himachal_updated_line());
+}
+
 function himachal_updated_line(){
   $reviewed=get_post_meta(get_the_ID(),'last_reviewed',true);
   $date=($reviewed && strtotime($reviewed)) ? date_i18n(get_option('date_format'),strtotime($reviewed)) : get_the_modified_date();

@@ -71,7 +71,55 @@ add_action('wp_head',function(){
   foreach($tags as $k=>$v) if($v && !is_wp_error($v)) echo '<meta property="'.esc_attr($k).'" content="'.esc_attr($v).'">'."\n";
 },3);
 
-add_filter('aioseo_schema_output',function($graphs){ return array_merge((array)$graphs,himachal_schema_nodes()); });
+add_filter('aioseo_schema_output',function($graphs){ return himachal_schema_people(array_merge((array)$graphs,himachal_schema_nodes())); });
+
+/**
+ * AIOSEO names the WordPress login as the author. Use the names visitors see instead:
+ * the editorial team as author and Sumeet Kaura, from the team page, as reviewer. Sources become citations.
+ */
+function himachal_schema_people($nodes){
+  if(!is_singular() || is_front_page()) return $nodes;
+  $home=home_url('/'); $id=get_queried_object_id(); $team_url=home_url('/about-the-team/');
+  $team=array('@type'=>'Organization','name'=>trim((string)get_post_meta($id,'content_author',true)) ?: 'Himachal Tourism Editorial Team','url'=>$team_url,'parentOrganization'=>array('@id'=>$home.'#organization'));
+  $reviewer=trim((string)get_post_meta($id,'content_reviewer',true)) ?: 'Sumeet Kaura';
+  $person=array('@type'=>'Person','@id'=>$team_url.'#'.sanitize_title($reviewer),'name'=>$reviewer,'url'=>$team_url,'worksFor'=>array('@id'=>$home.'#organization'));
+  if($reviewer==='Sumeet Kaura') $person['jobTitle']='Founder and editor';
+  $login=array(); $out=array();
+  foreach($nodes as $n){
+    if(is_array($n) && ($n['@type'] ?? '')==='Person' && strpos((string)($n['@id'] ?? ''),'/author/')!==false){ $login[]=$n['@id']; continue; }
+    $out[]=$n;
+  }
+  $cites=array();
+  $content=(string)get_post_field('post_content',$id);
+  if(preg_match('#<h2[^>]*>\s*Sources\s*</h2>\s*<ul>(.*?)</ul>#is',$content,$m) && preg_match_all('#<a\s[^>]*href="(https?://[^"]+)"[^>]*>(.*?)</a>#is',$m[1],$links,PREG_SET_ORDER)){
+    foreach(array_slice($links,0,12) as $l) $cites[]=array('@type'=>'CreativeWork','name'=>himachal_text($l[2]),'url'=>$l[1]);
+  }
+  $reviewed=get_post_meta($id,'last_reviewed',true);
+  foreach($out as &$n){
+    if(!is_array($n)) continue;
+    foreach(array('author','creator') as $k) if(isset($n[$k]['@id']) && in_array($n[$k]['@id'],$login,true)) $n[$k]=$team;
+    $t=$n['@type'] ?? '';
+    if(in_array($t,array('BlogPosting','Article','NewsArticle'),true)){
+      if(empty($n['author'])) $n['author']=$team;
+      if($cites && empty($n['citation'])) $n['citation']=$cites;
+    }
+    if($t==='WebPage' || (is_array($t) && in_array('WebPage',$t,true))){
+      $n['reviewedBy']=array('@id'=>$person['@id']);
+      if($reviewed && strtotime($reviewed)) $n['lastReviewed']=gmdate('Y-m-d',strtotime($reviewed));
+    }
+  }
+  unset($n);
+  $out[]=$person;
+  return $out;
+}
+
+/** The single author archive shows the login name in its address. Send it to the team page instead. */
+add_action('template_redirect',function(){
+  if(is_author()){ wp_safe_redirect(home_url('/about-the-team/'),301); exit; }
+},0);
+
+/** AIOSEO prints the login name in the author meta tag; show the team name visitors see. */
+add_filter('get_the_author_display_name',function($name){ return is_admin() || wp_doing_ajax() || (defined('REST_REQUEST') && REST_REQUEST) ? $name : 'Himachal Tourism Editorial Team'; });
 
 /** The region pages redirect to the district guides. Do not exclude their terms from the AIOSEO sitemap: AIOSEO then also drops every page tagged with them (this hid Bilaspur and Naina Devi). */
 add_action('template_redirect',function(){

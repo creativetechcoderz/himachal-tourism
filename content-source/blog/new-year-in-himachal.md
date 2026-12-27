@@ -40,7 +40,7 @@ Police run checks for drunk driving over the holidays. Do not drink and drive on
 
 ## Treks and outdoor plans
 
-If you want a New Year hike near Dharamshala, check the current rules first. In Kangra, routes above 2,500 m are closed in winter. Lower routes such as [Triund](/destinations/triund/) need a licensed guide and are allowed only between sunrise and sunset. Do not plan a night camp in the snow without a guide.
+If you want a New Year hike near Dharamshala, check the current rules first. In Kangra, routes above 2,500 m are closed in winter. Lower routes such as [Triund](/destinations/triund/) stay open only with a licensed guide, in daylight, after you file a form and affidavit at the local police station. Do not plan a night camp in the snow without a guide.
 
 ## Respect the hills
 
@@ -70,4 +70,4 @@ Yes, if you plan for snow and traffic. Carry chains, drive in daylight, arrive a
 
 ### Can I trek to Triund on New Year's Eve?
 
-Only in daylight and with a licensed guide, under the current Kangra rules. Night treks and camps are not allowed in winter.
+Only in daylight, with a licensed guide and after filing a form and affidavit at the local police station, under the current Kangra rules. Night treks and camps are not allowed in winter.

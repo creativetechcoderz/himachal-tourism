@@ -35,7 +35,7 @@ Some weeks are bare even in January, so plan other things to do as well. See our
 
 - **Rohtang Pass:** Closed for the winter. Use the Atal Tunnel to reach Lahaul.
 - **Jalori Pass and Kunzum Pass:** Closed by snow.
-- **High treks:** In Kangra, routes above 2,500 m are closed in winter. Lower routes such as [Triund](/destinations/triund/) need a licensed guide and are allowed only in daylight.
+- **High treks:** In Kangra, routes above 2,500 m are closed in winter. Lower routes such as [Triund](/destinations/triund/) stay open only with a licensed guide, in daylight, after you file a form and affidavit at the local police station.
 - **Spiti:** Reachable only by the Kinnaur road, in extreme cold. Some homestays and cafes close for the season.
 
 ## Driving in January

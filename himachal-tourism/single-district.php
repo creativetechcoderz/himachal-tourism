@@ -92,7 +92,7 @@ while (have_posts()) : the_post();
 <section class="st-section" id="plan"><div class="st-wrap ht-layout">
     <?php himachal_guide_aside($guide_html, array(), himachal_map_url($id)); ?>
     <article class="ht-content"><?php echo $guide_html; ?>
-        <p class="ht-updated"><?php echo esc_html((himachal_meta('content_author') ?: 'Himachal Tourism Editorial Team') . ' · ' . himachal_updated_line()); ?></p>
+        <p class="ht-updated"><?php echo himachal_byline(); ?></p>
         <?php himachal_the_faqs('Questions about ' . $title); ?>
     </article>
 </div></section>

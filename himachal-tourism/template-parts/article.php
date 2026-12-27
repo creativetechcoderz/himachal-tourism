@@ -27,7 +27,7 @@ foreach ($extra as $label => $value) {
             <span class="eyebrow-pill"><span></span><?php echo esc_html($eyebrow); ?></span>
             <h1><?php the_title(); ?></h1>
             <?php if ($lead) : ?><p><?php echo esc_html($lead); ?></p><?php endif; ?>
-            <p class="ht-updated"><?php echo esc_html((himachal_meta('content_author') ?: 'Himachal Tourism Editorial Team') . ' · ' . himachal_updated_line()); ?></p>
+            <p class="ht-updated"><?php echo himachal_byline(); ?></p>
         </div>
         <?php if (has_post_thumbnail()) : ?><div class="destination-hero-image"><?php the_post_thumbnail('large', array('loading' => 'eager', 'fetchpriority' => 'high', 'sizes' => '(max-width:900px) 92vw, 560px')); ?></div><?php endif; ?>
     </div></section>

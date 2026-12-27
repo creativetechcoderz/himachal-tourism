@@ -169,6 +169,11 @@ REPHOTO={'r-manali':('destination','manali','Manali'),'r-shimla':('destination',
 for k,(t,slug,name) in REPHOTO.items():
     pk=k if k in P else {'r-d-una':'r-chintpurni'}.get(k)  # Una: no good free district photo, so it shares the Chintpurni temple photo
     if pk in P: man_extra['z-'+k[2:]]=dict(type=t,slug=slug,label=name+': free main photo',mode='photo',photo=pk,fields={})
+# Rule changes (rules-*.json, see apply_rules.py): the same swaps, applied to the live pages.
+for _rf in sorted(_g.glob('rules-*.json')):
+    for k,v in json.load(open(_rf,encoding='utf-8'))['pages'].items():
+        man_extra['k-'+k]=dict(type=v['type'],slug=v['slug'],label=v['label']+': winter trekking rule update',mode='rule',fields={},
+            swap=[[o,re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)',r'<a href="\2">\1</a>',n)] for o,n in v['swap']])
 for k,v in FACTS['pages'].items(): man_extra['f-'+k]=dict(type=v['type'],slug=v['slug'],label=v['label']+': fact-check corrections',mode='fix',fields={},swap=v['swap'])
 order=list(man_extra.items())+sorted(man.items(),key=lambda kv:['create','replace','insert'].index(kv[1]['mode']))
 with open(OUT+'manifest.php','w') as f:

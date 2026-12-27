@@ -67,7 +67,7 @@ Stop at the [tea gardens](/destinations/kangra-valley-tea-gardens/) in [Palampur
 
 Fly a tandem paraglider in the morning if the weather allows, then return to Gaggal or Pathankot.
 
-**Season notes:** July and August bring very heavy rain to Dharamshala. In winter, Kangra district ordered a ban on trekking at 2,500 m and above from 20 December 2026. The [Triund](/destinations/triund/) route needs prior approval from the Kangra police while the order is in force. Ask locally before any walk above McLeod Ganj.
+**Season notes:** July and August bring very heavy rain to Dharamshala. In winter, Kangra district ordered a ban on trekking at 2,500 m and above from 20 December 2026. The [Triund](/destinations/triund/) route stays open only with a licensed guide, in daylight, after you file a form and affidavit at the local police station. Ask locally before any walk above McLeod Ganj.
 
 ## 7 days: Manali, Kullu and Kasol
 
@@ -296,7 +296,7 @@ Rules here change often, sometimes in the middle of a season. This page says wha
 | Atal Tunnel | Nobody needs a Rohtang permit | No toll | Not needed |
 | e-Aagman registration | Vehicles entering Lahaul, as reported | Free | eaagman.hp.gov.in |
 | Protected area permit | Foreign visitors in upper Kinnaur and Spiti | About ₹200 a person in Kinnaur | Shimla, Reckong Peo, Kaza |
-| Kangra winter trek permission | Trekkers on Triund, Kareri and Adi Himani Chamunda | Check locally | Superintendent of Police, Kangra |
+| Kangra winter trek permission | Trekkers on Triund, Kareri and Adi Himani Chamunda | Check locally | Local police station (form and affidavit) |
 | National park entry | Visitors to GHNP and other parks | Varies | Park range offices |
 | Trek registration | Trekkers, mandatory in some districts | Free | trekking.hp.gov.in or district check posts |
 | Entry tax | Vehicles registered outside Himachal | About ₹100 a car | Paid at the border barrier |
@@ -340,7 +340,7 @@ Kalpa, Sangla and [Chitkul](/destinations/chitkul/) are outside the protected be
 
 The Kangra district administration banned trekking at 2,500 m and above for the winter, from **20 December 2026** until further orders. The order was issued under the Disaster Management Act.
 
-- Trekking on the Kareri, Triund and Adi Himani Chamunda routes is allowed only with prior approval from the Superintendent of Police, Kangra.
+- Police permission is no longer needed for the Kareri, Triund and Adi Himani Chamunda routes. Trekkers must go with a licensed guide, move only between sunrise and sunset, file a trekker form and signed affidavit at the local police station before setting out, and report back on return ([The Tribune](https://www.tribuneindia.com/news/himachal/winter-tourism-push-kangra-admn-relaxes-trekking-ban-on-3-key-routes/)).
 - A separate advisory makes registration at disaster management check posts compulsory for all winter trekkers, with reports saying it runs until 28 February.
 - In past seasons, weather warnings from the Shimla weather office cancelled permissions already given.
 
@@ -390,7 +390,7 @@ No. Only foreign visitors need a permit, called a protected area permit, for the
 
 ### Can I trek to Triund in winter 2026 to 2027?
 
-Only with prior approval from the Kangra police while the December 2026 order is in force. Check locally, because weather warnings can cancel permission.
+Yes, with conditions: a licensed guide, daylight hours only, and a form and affidavit filed at the local police station before you start. Check locally, because weather warnings can cancel permission.
 
 @@ g-weather|travel_guide|himachal-weather-by-month|Weather by month guide (new page)|create|Himachal Weather by Month||p7-weather|s7-imd,s7-climate,s7-kunzum24,s7-dheeraj
 ex: Himachal weather month by month for the low hills, mid hills and high valleys, with snow, rain and road access, so you can pick the right time to travel.

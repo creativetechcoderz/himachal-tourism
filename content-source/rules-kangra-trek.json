@@ -1,0 +1,47 @@
+{
+ "about": "Kangra winter trekking rule change, late December 2026: SP Kangra prior approval for Triund, Kareri and Adi Himani Chamunda withdrawn. Now: licensed guide, sunrise to sunset, trekker form and signed affidavit at the local police station before setting out, report on return; 2,500 m and above still banned; suspended during weather alerts. Source: The Tribune, https://www.tribuneindia.com/news/himachal/winter-tourism-push-kangra-admn-relaxes-trekking-ban-on-3-key-routes/",
+ "pages": {
+  "dharamshala": {"type": "destination", "slug": "dharamshala", "label": "Dharamshala", "swap": [
+   ["Trekking needs permission this winter.", "Winter trekking rules apply."],
+   ["Triund and Kareri need permission from the district police.", "Triund and Kareri stay open only with a licensed guide, in daylight, after you file a form and affidavit at the local police station."],
+   ["You need permission from the Kangra police under the December 2026 order.", "Under the December 2026 order, go with a licensed guide, trek in daylight and file a form and affidavit at the local police station first."]
+  ]},
+  "mcleod-ganj": {"type": "destination", "slug": "mcleod-ganj", "label": "McLeod Ganj", "swap": [
+   ["Trekking needs permission this winter.", "Winter trekking rules apply."]
+  ]},
+  "triund": {"type": "destination", "slug": "triund", "label": "Triund", "swap": [
+   ["Triund needs permission from the Superintendent of Police, Kangra.", "Triund stays open with conditions: go with a licensed guide, trek between sunrise and sunset, and file a trekker form and signed affidavit at the local police station before you start. Report back when you return ([The Tribune](https://www.tribuneindia.com/news/himachal/winter-tourism-push-kangra-admn-relaxes-trekking-ban-on-3-key-routes/))."],
+   ["It is restricted. From 20 December 2026 you need permission from the Kangra police. Ask at the McLeod Ganj police station or your guesthouse.", "Yes, with conditions. Under the order in force from 20 December 2026, go with a licensed guide, trek in daylight and file a form and affidavit at the McLeod Ganj police station before you set out."],
+   ["Do not continue to the snowline without a guide and permission.", "Do not continue towards the snowline: higher ground stays closed under the winter order."]
+  ]},
+  "d-chamunda": {"type": "destination", "slug": "chamunda-devi", "label": "Chamunda Devi", "swap": [
+   ["Treks on the Aadi Himani Chamunda route are allowed only with prior approval from the Superintendent of Police, Kangra.", "Treks on the Aadi Himani Chamunda route are allowed with conditions: a licensed guide, daylight hours only, and a form and affidavit filed at the local police station before you set out."],
+   ["Only with prior approval from the Superintendent of Police, Kangra, under the district order in force from 20 December 2026.", "Yes, with conditions under the district order in force from 20 December 2026: go with a licensed guide, trek in daylight and file a form and affidavit at the local police station first."],
+   ["Kareri, Triund and Adi Himani Chamunda routes only with SP Kangra approval (December 2026)", "Kareri, Triund and Adi Himani Chamunda routes later opened with conditions (December 2026)"]
+  ]},
+  "trekking": {"type": "activity", "slug": "trekking", "label": "Trekking guide", "swap": [
+   ["Triund, Kareri and Adi Himani Chamunda need permission from the district police.", "Triund, Kareri and Adi Himani Chamunda stay open only with a licensed guide, in daylight, after you file a form at the local police station."]
+  ]},
+  "d-kangra": {"type": "district", "slug": "kangra", "label": "Kangra district", "swap": [
+   [" and Kareri need police permission.", " and Kareri stay open only with a licensed guide, in daylight, after you file a form at the local police station."]
+  ]},
+  "g-itineraries": {"type": "travel_guide", "slug": "himachal-itineraries", "label": "Itineraries guide", "swap": [
+   ["route needs prior approval from the Kangra police while the order is in force.", "route stays open only with a licensed guide, in daylight, after you file a form and affidavit at the local police station."],
+   ["Kareri, Triund and Adi Himani Chamunda need SP Kangra approval; December 2026", "Kareri, Triund and Adi Himani Chamunda later opened with conditions; December 2026"]
+  ]},
+  "g-permits": {"type": "travel_guide", "slug": "himachal-permits-guide", "label": "Permits guide", "swap": [
+   ["Trekking on the Kareri, Triund and Adi Himani Chamunda routes is allowed only with prior approval from the Superintendent of Police, Kangra.", "Police permission is no longer needed for the Kareri, Triund and Adi Himani Chamunda routes. Trekkers must go with a licensed guide, move only between sunrise and sunset, file a trekker form and signed affidavit at the local police station before setting out, and report back on return ([The Tribune](https://www.tribuneindia.com/news/himachal/winter-tourism-push-kangra-admn-relaxes-trekking-ban-on-3-key-routes/))."],
+   ["Only with prior approval from the Kangra police while the December 2026 order is in force.", "Yes, with conditions: a licensed guide, daylight hours only, and a form and affidavit filed at the local police station before you start."],
+   ["Superintendent of Police, Kangra", "Local police station (form and affidavit)"],
+   ["Kareri, Triund and Adi Himani Chamunda need SP Kangra approval; December 2026", "Kareri, Triund and Adi Himani Chamunda later opened with conditions; December 2026"]
+  ]},
+  "camping": {"type": "activity", "slug": "camping", "label": "Camping", "live_only": true, "swap": [
+   ["Triund, Kareri and Adi Himani Chamunda need prior permission from the Superintendent of Police, Kangra. Ask that office whether overnight stays are allowed.", "Triund, Kareri and Adi Himani Chamunda stay open only with a licensed guide and only between sunrise and sunset, so do not plan an overnight stay on these routes while the order is in force."],
+   ["In winter you also need police permission, and permits can be cancelled when a weather alert is issued.", "In winter you also need a licensed guide and a form filed at the local police station, treks are allowed only in daylight, and they are suspended when a weather alert is issued."]
+  ]},
+  "safety": {"type": "travel_guide", "slug": "himachal-travel-safety-tips", "label": "Safety guide", "live_only": true, "swap": [
+   ["Triund, Kareri and Adi Himani Chamunda need permission from the Superintendent of Police, Kangra.", "Triund, Kareri and Adi Himani Chamunda stay open only with a licensed guide, in daylight, after you file a form and affidavit at the local police station."],
+   ["In Kangra, winter treks to Triund, Kareri and Adi Himani Chamunda need police permission.", "In Kangra, winter treks to Triund, Kareri and Adi Himani Chamunda need a licensed guide and a form filed at the local police station."]
+  ]}
+ }
+}

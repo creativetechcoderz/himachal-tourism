@@ -1,4 +1,4 @@
-Himachal Tourism theme 9.3.4
+Himachal Tourism theme 9.3.5
 ============================
 
 WHERE TO EDIT THINGS

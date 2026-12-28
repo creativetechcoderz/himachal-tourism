@@ -244,6 +244,39 @@ function himachal_extra_places($district_id){
 }
 
 /** Who reviews the guides. The site's editorial policy says Sumeet Kaura reviews every page before it goes live. */
+/**
+ * What the homepage features in each season (India time): the travel guides first, and in winter a row of blog posts.
+ * Slugs that are missing or not yet published are skipped, so a scheduled post shows only once it is live.
+ */
+function himachal_home_season($now=null){
+  $now = $now ?: new DateTime('now', new DateTimeZone('Asia/Kolkata'));
+  $m=(int)$now->format('n'); $md=(int)$now->format('nd');
+  if (in_array($m,[11,12,1,2],true)) {
+    if ($md>=1201 || $md<=110) $posts=['new-year-in-himachal','himachal-in-january','winter-road-trip-safety-himachal'];
+    elseif ($m===1) $posts=['himachal-in-january','winter-road-trip-safety-himachal','what-to-pack-himachal-road-trip'];
+    else $posts=['winter-road-trip-safety-himachal','what-to-pack-himachal-road-trip','first-high-altitude-trip-himachal'];
+    return ['key'=>'winter','guides'=>['where-to-see-snow-in-himachal','himachal-weather-by-month','himachal-road-trip-guide'],
+      'posts'=>$posts,'kicker'=>'Winter in Himachal','heading'=>'Plan a safe, snowy winter trip.','fill'=>['what-to-pack-himachal-road-trip','first-high-altitude-trip-himachal']];
+  }
+  if (in_array($m,[7,8,9],true)) return ['key'=>'monsoon','guides'=>['himachal-monsoon-travel','himachal-weather-by-month','himachal-travel-safety-tips'],'posts'=>[]];
+  if ($m===10) return ['key'=>'autumn','guides'=>['himachal-festivals','spiti-circuit-route-guide','himachal-itineraries'],'posts'=>[]];
+  return ['key'=>'summer','guides'=>['himachal-itineraries','spiti-circuit-route-guide','best-time-to-visit-himachal-pradesh'],'posts'=>[]];
+}
+
+/** Published posts of a type by slug, in the order given, topped up to $count from $fill slugs and then the newest (except $skip slugs). */
+function himachal_pick_posts($type,$slugs,$count,$skip=[],$fill=[],$newest=true){
+  $found=get_posts(['post_type'=>$type,'post_status'=>'publish','post_name__in'=>array_merge($slugs,$fill)?:['-'],'posts_per_page'=>20,'no_found_rows'=>true]);
+  $by=[]; foreach($found as $p) $by[$p->post_name]=$p;
+  $out=[]; foreach(array_merge($slugs,$fill) as $s){ if(isset($by[$s]) && count($out)<$count) $out[$s]=$by[$s]; }
+  if($newest && count($out)<$count){
+    foreach(get_posts(['post_type'=>$type,'post_status'=>'publish','posts_per_page'=>20,'no_found_rows'=>true]) as $p){
+      if(count($out)>=$count) break;
+      if(!isset($out[$p->post_name]) && !in_array($p->post_name,$skip,true)) $out[$p->post_name]=$p;
+    }
+  }
+  return array_values($out);
+}
+
 function himachal_reviewer(){ return trim((string)get_post_meta(get_the_ID(),'content_reviewer',true)) ?: 'Sumeet Kaura'; }
 function himachal_team_url(){ return home_url('/about-the-team/'); }
 

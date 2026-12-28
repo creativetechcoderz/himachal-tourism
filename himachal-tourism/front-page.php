@@ -60,13 +60,11 @@ $destinations = new WP_Query([
     'posts_per_page' => 6,
     'no_found_rows' => true,
 ]);
-$guides = new WP_Query([
-    'post_type' => 'travel_guide',
-    'posts_per_page' => 3,
-    'orderby' => 'date',
-    'order' => 'DESC',
-    'no_found_rows' => true,
-]);
+// Seasonal picks: guides that fit the time of year (no monsoon guide in winter) and, in winter, a row of blog posts.
+$season = himachal_home_season();
+$off_season = $season['key']==='monsoon' ? [] : ['himachal-monsoon-travel'];
+$guide_posts = himachal_pick_posts('travel_guide',$season['guides'],3,$off_season);
+$season_posts = $season['posts'] ? himachal_pick_posts('post',$season['posts'],3,[],$season['fill'] ?? [],false) : [];
 $district_colors = ['blue','gold','orange','green'];
 ?>
 
@@ -182,14 +180,27 @@ $district_colors = ['blue','gold','orange','green'];
     <div class="container">
         <div class="section-heading-v2 compact"><div><span class="kicker-v2"><?php echo esc_html($hc('guides_kicker')); ?></span><h2><?php echo esc_html($hc('guides_heading')); ?></h2></div><a class="inline-arrow" href="<?php echo esc_url(get_post_type_archive_link('travel_guide')); ?>">View all guides <span>→</span></a></div>
         <div class="guide-v2-grid">
-            <?php if ($guides->have_posts()) : while ($guides->have_posts()) : $guides->the_post(); ?>
+            <?php if ($guide_posts) : foreach ($guide_posts as $post) : setup_postdata($post); ?>
                 <article class="guide-v2-card"><a class="guide-image" href="<?php the_permalink(); ?>"><?php if (has_post_thumbnail()) : the_post_thumbnail('large',['loading'=>'lazy']); else : ?><span>TRAVEL GUIDE</span><?php endif; ?></a><div class="guide-copy"><span class="small-label">Travel guide</span><h3><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h3><p><?php echo esc_html(himachal_excerpt(20)); ?></p><a class="inline-arrow" href="<?php the_permalink(); ?>">Read guide <span>→</span></a></div></article>
-            <?php endwhile; wp_reset_postdata(); else : ?>
+            <?php endforeach; wp_reset_postdata(); else : ?>
                 <div class="empty-state">Travel guides are on the way.</div>
             <?php endif; ?>
         </div>
     </div>
 </section>
+
+<?php if ($season_posts) : ?>
+<section class="section-v2 season-v2">
+    <div class="container">
+        <div class="section-heading-v2 compact"><div><span class="kicker-v2"><?php echo esc_html($season['kicker']); ?></span><h2><?php echo esc_html($season['heading']); ?></h2></div><a class="inline-arrow" href="<?php echo esc_url((get_option('page_for_posts') ? get_permalink((int) get_option('page_for_posts')) : home_url('/blog/'))); ?>">All blog posts <span>→</span></a></div>
+        <div class="guide-v2-grid">
+            <?php foreach ($season_posts as $post) : setup_postdata($post); ?>
+                <article class="guide-v2-card"><a class="guide-image" href="<?php the_permalink(); ?>"><?php if (has_post_thumbnail()) : the_post_thumbnail('large',['loading'=>'lazy']); else : ?><span>BLOG</span><?php endif; ?></a><div class="guide-copy"><span class="small-label">Blog · <?php echo esc_html(get_the_date('j M Y')); ?></span><h3><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h3><p><?php echo esc_html(himachal_excerpt(20)); ?></p><a class="inline-arrow" href="<?php the_permalink(); ?>">Read post <span>→</span></a></div></article>
+            <?php endforeach; wp_reset_postdata(); ?>
+        </div>
+    </div>
+</section>
+<?php endif; ?>
 
 <section class="section-v2 gallery-v2">
     <div class="container">

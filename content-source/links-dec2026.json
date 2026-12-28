@@ -1,0 +1,50 @@
+{
+ "about": "29 December 2026: links from older pages to the new trek, route and road status pages. Each swap is also made in the source text.",
+ "pages": {
+  "trekking": {
+   "type": "activity",
+   "slug": "trekking",
+   "label": "Trekking",
+   "swap": [
+    [
+     "<td><strong>Kheerganga</strong>, Kullu</td>",
+     "<td><strong><a href=\"/destinations/kheerganga/\">Kheerganga</a></strong>, Kullu</td>"
+    ],
+    [
+     "<td><strong>Beas Kund</strong>, Manali</td>",
+     "<td><strong><a href=\"/destinations/beas-kund/\">Beas Kund</a></strong>, Manali</td>"
+    ],
+    [
+     "<td><strong>Hampta Pass</strong>, Manali to Lahaul</td>",
+     "<td><strong><a href=\"/destinations/hampta-pass/\">Hampta Pass</a></strong>, Manali to Lahaul</td>"
+    ],
+    [
+     "<td><strong>Pin Parvati Pass</strong></td>",
+     "<td><strong><a href=\"/destinations/bhrigu-lake/\">Bhrigu Lake</a></strong>, Manali</td><td>2 to 3 days</td><td>Moderate</td></tr><tr><td><strong><a href=\"/destinations/kareri-lake/\">Kareri Lake</a></strong>, Kangra</td><td>2 to 3 days</td><td>Moderate</td></tr><tr><td><strong>Pin Parvati Pass</strong></td>"
+    ]
+   ]
+  },
+  "howto": {
+   "type": "travel_guide",
+   "slug": "how-to-reach-himachal-pradesh",
+   "label": "How to reach Himachal",
+   "swap": [
+    [
+     "<li>Read our <a href=\"/travel-guides/himachal-road-trip-guide/\">road trip guide</a> if you are driving yourself.</li>",
+     "<li>Read our <a href=\"/travel-guides/himachal-road-trip-guide/\">road trip guide</a> if you are driving yourself.</li><li>Route guides: <a href=\"/travel-guides/delhi-to-manali/\">Delhi to Manali</a>, <a href=\"/travel-guides/delhi-to-shimla/\">Delhi to Shimla</a>, <a href=\"/travel-guides/chandigarh-to-dharamshala/\">Chandigarh to Dharamshala</a> and <a href=\"/travel-guides/delhi-to-spiti/\">Delhi to Spiti</a>.</li><li>In winter, check our <a href=\"/travel-guides/himachal-road-status/\">road and pass status page</a> before you drive.</li>"
+    ]
+   ]
+  },
+  "kasol": {
+   "type": "destination",
+   "slug": "kasol",
+   "label": "Kasol",
+   "swap": [
+    [
+     "use it as a base for Manikaran, Tosh and the Kheerganga day trek.",
+     "use it as a base for Manikaran, Tosh and the <a href=\"/destinations/kheerganga/\">Kheerganga day trek</a>."
+    ]
+   ]
+  }
+ }
+}

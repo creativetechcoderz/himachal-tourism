@@ -140,11 +140,15 @@ function himachal_update_apply_fix($u,$p){
   foreach(himachal_fix_meta_keys() as $k){ $v=get_post_meta($p->ID,$k,true); if(is_string($v) && $v!=='') $meta[$k]=$v; }
   foreach($swap as $s){
     $hit=false;
-    foreach(array($s[0],esc_html($s[0])) as $i=>$old){
-      $new=$i ? esc_html($s[1]) : $s[1];
+    // Pages store links in full (see the file loader below), so a swap written with short links is tried that way too.
+    $abs=function($t){ return str_replace('href="/','href="'.home_url('/'),$t); };
+    $pairs=array(array($s[0],$s[1]),array(esc_html($s[0]),esc_html($s[1])));
+    if($abs($s[0])!==$s[0] || $abs($s[1])!==$s[1]) array_unshift($pairs,array($abs($s[0]),$abs($s[1])));
+    foreach($pairs as list($old,$new)){
       if(strpos($text,$old)!==false){ $text=str_replace($old,$new,$text); $hit=true; }
       if(strpos($excerpt,$old)!==false){ $excerpt=str_replace($old,$new,$excerpt); $hit=true; }
       foreach($meta as $k=>$v) if(strpos($v,$old)!==false){ $meta[$k]=str_replace($old,$new,$v); $hit=true; }
+      if($hit) break; // the new text can contain the old one, so one form per swap
     }
     if($hit) $found++;
   }
@@ -267,7 +271,7 @@ function himachal_update_undo($u,$p){
 
 function himachal_content_updates_page(){
   $labels=array('ready'=>'Not applied','applied'=>'Applied','photo'=>'Applied, but the photo did not download','exists'=>'A page with this address already exists','missing'=>'Page not found');
-  $groups=array('review'=>'Blog review','rule'=>'Rule changes','seo'=>'Search titles and descriptions','fix'=>'Fact-check corrections','create'=>'New pages','photo'=>'New main photos','replace'=>'Rewritten guides','insert'=>'Facts added to your existing text','patch'=>'Small fixes');
+  $groups=array('review'=>'Blog review and new links','rule'=>'Rule changes','seo'=>'Search titles and descriptions','fix'=>'Fact-check corrections','create'=>'New pages','photo'=>'New main photos','replace'=>'Rewritten guides','insert'=>'Facts added to your existing text','patch'=>'Small fixes');
   $rows=array(); $ready=0;
   foreach(himachal_content_updates() as $key=>$u){ $st=himachal_update_status($u); $rows[$u['mode'] ?? 'replace'][$key]=array($u,$st); if($st['state']==='ready') $ready++; }
   echo '<div class="wrap"><h1>Himachal content updates</h1><p>Your current version of each page is saved first, and Undo restores it. After applying, edit the pages as usual.</p>';

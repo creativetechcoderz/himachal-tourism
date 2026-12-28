@@ -1,0 +1,420 @@
+@@ t-hampta|destination|hampta-pass|Hampta Pass trek (new page)|create|Hampta Pass Trek|Kullu|p13-hampta|s13-wiki-hampta,s13-trib-hampta-2025
+ex: Plan the Hampta Pass trek from Manali to Lahaul: route and stages, height, days, best months, river crossings, permits and safety.
+an: A 4,270 m pass crossing from the green Kullu side near Manali to the bare valleys of Lahaul, usually walked in 4 to 5 days from June to early October.
+d: Hampta Pass trek guide: route from Jobra to Chhatru, 4,270 m height, days, best months, river crossings, Chandratal add-on and safety tips.
+f: alt=About 4,270 m;time=4 to 5 days;town=Manali, about 1 hour by road to Jobra
+Hampta Pass is a crossing of the Pir Panjal range at about 4,270 m, east of Manali. In a few days you walk from forest and meadows on the Kullu side over the pass and down into the dry, rocky valley of Lahaul. That sudden change is why it is one of the best-known first high treks in Himachal.
+
+The trek usually starts at Jobra, a short drive above Manali, and ends at Chhatru on the road to Spiti. Many groups add a drive to [Chandratal Lake](/destinations/chandratal-lake/) on the last day.
+
+!! **This is a high-altitude trek with river crossings.** The route goes over snow and past glacier streams, and the weather can turn within an hour. Go with a registered operator or an experienced local guide, and read our [first high-altitude trip guide](/first-high-altitude-trip-himachal/) before you book.
+
+## The trek at a glance
+
+| Detail | What to expect |
+|---|---|
+| Start | Jobra, about an hour by road above Manali |
+| End | Chhatru, on the Gramphu to Kaza road in Lahaul |
+| Highest point | Hampta Pass, about 4,270 m |
+| Time | 4 to 5 days; add a day for Chandratal |
+| Grade | Moderate to hard; a steep, snowy climb on pass day |
+| Best months | Mid-June to early October |
+
+Heights and timings are approximate, and operators split the stages in different ways.
+
+## Stages
+
+| Day | Route | What to expect |
+|---|---|---|
+| 1 | Manali to Jobra by road, walk to Chika | A short first day through forest to a meadow by the river |
+| 2 | Chika to Balu ka Ghera | Open valley walking, with the first stream crossings |
+| 3 | Balu ka Ghera over the pass to Shea Goru | The long day: a steep climb to the pass, then a sharp descent on snow and scree to a camp at about 3,780 m |
+| 4 | Shea Goru to Chhatru | Down the dry valley to the road; drive to Manali or on to Chandratal |
+
+Your body needs time to adjust to the height. Do not cut the trek to fewer days to save time.
+
+## Best time to go
+
+| Months | What to expect |
+|---|---|
+| Mid-June to early July | Snow on the upper trail and the pass. Cold nights. Streams are high in the afternoon. |
+| July to August | Green meadows and flowers on the Kullu side. Some rain on that side; Lahaul stays drier. |
+| September to early October | Clear skies and cold nights. Fewer people. |
+| Late October to May | Deep snow. The pass is not a trek for ordinary walkers in this season. |
+
+The Chandratal road from Batal usually opens a few weeks after the Kunzum road, around June or later. Check our [road and pass status page](/travel-guides/himachal-road-status/) before you plan the add-on.
+
+## Permits and rules
+
+- Indian trekkers do not need an inner line permit for this route.
+- Operators usually arrange the forest department entry for the route. If you go on your own, ask at the forest office in Manali before you start.
+- Carry photo ID. The return drive goes through the [Atal Tunnel](/destinations/rohtang-pass-atal-tunnel/), so no Rohtang permit is needed unless you drive over the old pass.
+- Carry all your waste back down. Do not wash with soap in the streams.
+
+## Safety
+
+- **River crossings:** Cross early in the day, when the water is lowest, and only with a guide. Do not cross alone.
+- **Altitude:** Headache, nausea and breathlessness at rest are warning signs. If they get worse, go down. Never climb higher with these signs.
+- **Weather:** Snow can fall on the pass even in summer. Turn back if visibility drops on pass day.
+- **Getting lost:** In June 2025, Lahaul-Spiti police had to find 31 trekkers who went missing between Hampta Pass and Chhatru. Stay with your group and your guide.
+- **Help:** Call **112**. Mobile signal is weak or absent for most of the trek.
+
+## What to carry
+
+- Trekking shoes with ankle support and a good grip, plus gaiters for snow.
+- A warm jacket, thermal layers, gloves and a cap. Nights below freezing are common.
+- A rain jacket, sunglasses and strong sunscreen.
+- Two water bottles, a headtorch and a small first-aid kit.
+
+## Frequently asked questions
+
+### How difficult is the Hampta Pass trek?
+
+It is a moderate to hard trek. Most days are steady walking, but pass day is long and steep, with snow and a sharp descent. Fit beginners can do it with a good operator and an extra rest day.
+
+### What is the best month for Hampta Pass?
+
+Mid-June to early October. July and August bring flowers on the Kullu side, and September has the clearest skies.
+
+### Do I need a permit for Hampta Pass?
+
+Indian trekkers need no inner line permit. A forest department entry is usually arranged by the operator; if you trek on your own, ask at the forest office in Manali.
+
+### Can I see Chandratal on the Hampta Pass trek?
+
+Yes. Many groups drive from Chhatru to Chandratal on the last day, when the Batal to Chandratal road is open.
+
+### Is Hampta Pass open in winter?
+
+No. From late October to May the pass is under deep snow, and it is not safe for ordinary trekkers.
+
+@@ t-bhrigu|destination|bhrigu-lake|Bhrigu Lake trek (new page)|create|Bhrigu Lake Trek|Kullu|p13-bhrigu|s13-wiki-bhrigu,s13-trib-bhrigu-2023
+ex: Plan the Bhrigu Lake trek near Manali: routes from Gulaba and Vashisht, height, days, best months, camping, local customs and safety.
+an: A small high lake at about 4,235 m above Manali, usually reached in 2 to 3 days from Gulaba between June and October.
+d: Bhrigu Lake trek guide: routes from Gulaba and Vashisht, about 4,235 m height, 2 to 3 days, best months, camps, local customs and safety tips.
+f: alt=About 4,235 m;time=2 to 3 days;town=Manali, about 20 km by road to Gulaba
+Bhrigu Lake is a small glacial lake at about 4,235 m, in the meadows east of Rohtang Pass and high above Manali. It is named after the sage Bhrigu, and local people consider it sacred. For most of the year it is frozen; from about June the ice breaks up and the meadows around it turn green.
+
+The trek is short, but it climbs steeply to a great height. It suits fit walkers who want a high-altitude trek in two or three days.
+
+!! **Short does not mean easy.** You gain well over 1,000 m on the way to the lake. Go with a guide, keep a steady pace, and turn back if you feel unwell. In 2023 a trekker who set out alone lost his way on the way down from the lake and died after a fall near Jogini waterfall.
+
+## The trek at a glance
+
+| Detail | What to expect |
+|---|---|
+| Start | Gulaba, on the road from Manali towards Rohtang Pass |
+| Other route | From Vashisht village above Manali; longer and much steeper |
+| Highest point | Bhrigu Lake, about 4,235 m |
+| Distance | About 6 km from Gulaba to the lake, one way |
+| Time | 2 to 3 days; very fit and well-adjusted trekkers do it in a long day |
+| Best months | June to October |
+
+Heights and timings are approximate.
+
+## Routes and stages
+
+### From Gulaba (most common)
+
+Drive from [Manali](/destinations/manali/) to Gulaba. Walk up through forest to open meadows and camp below the lake for the night. Climb to the lake early the next morning, while the sky is clear, and return to the camp or all the way down to Gulaba.
+
+### From Vashisht
+
+The path starts at Vashisht temple village above Manali and climbs through forest. It is longer and steeper, and the descent is where people go wrong. Take a local guide on this route.
+
+## Best time to go
+
+| Months | What to expect |
+|---|---|
+| Late May to June | Snow on the upper trail. The lake may still be partly frozen. |
+| July to August | Green meadows and flowers. Rain on some days; the trail gets slippery. |
+| September to October | Clear skies, cold nights and the best views of the peaks. |
+| November to May | Deep snow. The road to Gulaba also closes for the winter. |
+
+The road beyond Manali towards Gulaba and Rohtang is officially closed to vehicles from about 15 November. See our [road and pass status page](/travel-guides/himachal-road-status/).
+
+## Local customs and rules
+
+- Do not step into the lake, wash in it or throw anything near it. People in the villages below hold it sacred.
+- Camp in the meadows below the lake, not on its shore.
+- Carry all your waste back down.
+- Carry photo ID. Ask your operator about any forest entry fee before you start.
+
+## Safety
+
+- **Altitude:** You sleep high on the first night. Drink water, walk slowly and go down if a headache gets worse.
+- **Weather:** Clouds build after noon. Plan to reach the lake early in the morning.
+- **Route-finding:** Paths divide in the meadows and in the forest above Manali. Do not take short cuts on the way down.
+- **Help:** Call **112**. Mobile signal is patchy above the tree line.
+
+## Frequently asked questions
+
+### How long is the Bhrigu Lake trek?
+
+About 6 km one way from Gulaba. Most people take 2 to 3 days, with a night in the meadows below the lake.
+
+### Is the Bhrigu Lake trek good for beginners?
+
+Fit beginners can do it with a guide and an overnight camp. The height is the main challenge, so do not rush it into a single day.
+
+### When is Bhrigu Lake not frozen?
+
+Usually from about late June to October. In May and early June it is often still partly under ice and snow.
+
+### Can I camp next to Bhrigu Lake?
+
+It is better not to. Local people consider the lake sacred, so camp in the meadows below it.
+
+### Can I do the Bhrigu Lake trek in winter?
+
+No, not as an ordinary trek. The trail is under deep snow and the road to Gulaba closes from about mid-November.
+
+@@ t-kheerganga|destination|kheerganga|Kheerganga trek (new page)|create|Kheerganga Trek|Kullu|p13-kheerganga|s13-trib-kheer-ban,s13-trib-kheer-2025
+ex: Plan the Kheerganga day trek in the Parvati Valley: route from Barshaini, the camping ban, time limits, best months, where to stay and safety.
+an: A meadow at about 2,960 m above the Parvati Valley, reached by a 12 to 13 km walk from Barshaini; it is a day trek only, as overnight camping is banned.
+d: Kheerganga trek guide: route from Barshaini, the camping ban and day-trek timings, best months, where to stay nearby and safety on the trail.
+f: alt=About 2,960 m;time=1 long day;town=Kasol, about 16 km by road to Barshaini
+Kheerganga is a meadow at about 2,960 m high above the Parvati river, with a small Shiva temple and a hot spring that draws pilgrims as well as trekkers. The walk up from Barshaini passes villages, forest and waterfalls, and it is the best-known trek near [Kasol](/destinations/kasol/).
+
+It is now a **day trek only**. Plan to go up and come back down on the same day, and sleep in one of the villages near the road.
+
+!! **No overnight stay at the top.** The Forest Department banned camping at Kheerganga in July 2024 after about 500 tents had come up on the meadow. Visitors were told to reach before 10 am and start back before 2 pm. Do not book a package that includes a night at Kheerganga.
+
+## The trek at a glance
+
+| Detail | What to expect |
+|---|---|
+| Start | Barshaini, the end of the main road, about 16 km beyond Kasol |
+| Distance | About 12 to 13 km one way |
+| Highest point | About 2,960 m |
+| Time | 4 to 5 hours up and 3 to 4 hours down |
+| Grade | Moderate; long, with some narrow sections above the river |
+| Open | April to October |
+
+## Rules
+
+- **Day trek only.** Camping at the top has been banned since July 2024.
+- **Timings:** reach the top before 10 am and start down before 2 pm.
+- **Numbers:** in February 2025, the daily limit was reported as 320 visitors, with a checkpost planned to record trekkers.
+- **Season:** the route was reported open from April to October.
+- **Where to stay:** Barshaini, Kalga, Nakthan or Tosh, near the start of the trail.
+
+Rules here have changed more than once. Confirm them at Barshaini on the day.
+
+## How to plan the day
+
+### The night before
+
+Sleep in Barshaini, Tosh, Kalga or Nakthan, so that you can start at first light.
+
+### Morning
+
+Start by 6 or 7 am. The route through Nakthan is the most used. Rest at the top for an hour.
+
+### Afternoon
+
+Start down by 2 pm. Reach Barshaini before dark; the path is narrow in places and runs close to the river.
+
+## Best time to go
+
+| Months | What to expect |
+|---|---|
+| April to June | Pleasant walking. Busy at weekends and in school holidays. |
+| July to mid-September | Rain, landslides and a slippery trail. Check the weather and go only on clear days. |
+| Late September to October | Clear skies and cool days. The best season. |
+| November to March | Snow and a closed route. |
+
+## Safety
+
+- **The river:** The path is narrow in places and runs close to the fast Parvati river. Several people have died or gone missing on this route. Stay on the main path and keep children close.
+- **Weather:** Do not walk in heavy rain. Streams and slopes become dangerous quickly.
+- **Daylight:** Carry a headtorch, but plan to be down before dark.
+- **Help:** Call **112**. Mobile signal is patchy above Barshaini.
+
+## What to carry
+
+- Two litres of water, snacks and lunch.
+- Shoes with grip, a rain jacket and a warm layer.
+- A headtorch and a power bank.
+- A bag for your waste. Bring everything back.
+
+## Frequently asked questions
+
+### Is Kheerganga open now?
+
+It is open as a day trek from about April to October. Overnight camping at the top is banned, so plan to return the same day.
+
+### Can I stay overnight at Kheerganga?
+
+No. Camping at the top has been banned since July 2024. Stay in Barshaini, Kalga, Nakthan or Tosh instead.
+
+### How long is the Kheerganga trek?
+
+About 12 to 13 km one way from Barshaini. Most people take 4 to 5 hours up and 3 to 4 hours down.
+
+### Is Kheerganga good for beginners?
+
+Yes, for fit beginners in dry weather, if they start early. It is a long day, so do not attempt it after a late start.
+
+### When is the best time to visit Kheerganga?
+
+Late September to October, and April to June. Avoid the monsoon months and winter.
+
+@@ t-kareri|destination|kareri-lake|Kareri Lake trek (new page)|create|Kareri Lake Trek|Kangra|p13-kareri|s13-trib-kareri,s13-wiki-kareri,s13-trib-kangra-rule
+ex: Plan the Kareri Lake trek near Dharamshala: route from Kareri village, height, distance, best months, the current Kangra winter rules and safety.
+an: A shallow lake at about 2,934 m in the Dhauladhar range above Dharamshala, reached by a 13 km walk from Kareri village; it freezes from about December to March.
+d: Kareri Lake trek guide: route from Kareri village, 2,934 m height, 13 km walk, best months, Kangra winter trekking rules, stays and safety tips.
+f: alt=About 2,934 m;time=2 to 3 days;town=Dharamshala, about 18 km to the north-west
+Kareri Lake is a shallow, clear lake at about 2,934 m in the Dhauladhar range, north-west of [Dharamshala](/destinations/dharamshala/). It is fed by snowmelt from the peaks above, and it freezes for much of the winter.
+
+The trek follows the Nyund stream up from Kareri village, through forest and Gaddi shepherd country. It is quieter than [Triund](/destinations/triund/), and it is also the first stage of longer treks over the Dhauladhar.
+
+!! **Winter rules apply.** From 20 December 2026, trekking at 2,500 m and above is banned in Kangra district for the winter. The Kareri route stays open only with a licensed guide, between sunrise and sunset, after you file a trekker form and signed affidavit at the local police station; report back when you return. As the lake is a long walk, this means no overnight stay while the order is in force.
+
+## The trek at a glance
+
+| Detail | What to expect |
+|---|---|
+| Start | Kareri village, reached by a narrow road of about 9 km from the Ghera power project |
+| Distance | About 13 km one way from Kareri village |
+| Highest point | Kareri Lake, about 2,934 m |
+| Time | 2 to 3 days with a night at the lake in the open season |
+| Grade | Moderate; long, with rocky stretches by the stream |
+| Open | About March or April to November, outside the winter order |
+
+## Stages
+
+### Day 1: Kareri village to the lake
+
+Drive from Dharamshala to Ghera and on to Kareri village. Walk up beside the Nyund stream, through forest and across small bridges. The second half of the walk is rockier and steeper. Stay at the lake, where local people put up tents in the open season.
+
+### Day 2: The lake and back
+
+See the lake in the early morning light, then walk back down to Kareri village and drive to Dharamshala. Add a day if you want to explore the meadows above the lake.
+
+## Best time to go
+
+| Months | What to expect |
+|---|---|
+| March to June | The lake thaws from about April. Pleasant days and cold nights. |
+| July to mid-September | Heavy rain in the Dhauladhar. Slippery rocks and swollen streams. Avoid it. |
+| Late September to November | Clear skies and the best views. |
+| December to March | Heavy snow and a frozen lake. Under the winter order, day trips only with a licensed guide. |
+
+## Rules and stays
+
+- **Winter order (from 20 December 2026):** licensed guide, sunrise to sunset only, trekker form and signed affidavit at the local police station, report back on return. Treks are suspended during weather alerts.
+- **Open season:** local people run tented stays at the lake. Ask the price before you go up.
+- Carry photo ID, and carry all your waste back down.
+
+Read our [Kangra district guide](/districts/kangra/) and [Triund page](/destinations/triund/) for the same rules on other treks.
+
+## Safety
+
+- **Streams:** The path crosses the Nyund stream more than once. In heavy rain, wait or turn back.
+- **Wind and cold:** Strong winds blow at the lake in the evening. Carry warm clothes even in summer.
+- **Snow:** The lake gets very heavy snow in winter. Do not go beyond the lake in snow without an experienced guide.
+- **Help:** Call **112**. The district helpline is **1077**.
+
+## Frequently asked questions
+
+### How long is the Kareri Lake trek?
+
+About 13 km one way from Kareri village. Most people take 2 to 3 days with a night at the lake in the open season.
+
+### Is the Kareri Lake trek open in winter?
+
+Only with conditions. Under the Kangra order in force from 20 December 2026, go with a licensed guide, trek in daylight and file a form and affidavit at the local police station before you set out.
+
+### When is Kareri Lake frozen?
+
+Usually from about December to March or early April.
+
+### Is Kareri Lake harder than Triund?
+
+It is longer and more remote, with a full day of walking each way, but the path is not very steep. Triund is shorter and busier.
+
+### Where do I stay on the Kareri Lake trek?
+
+In the open season, local people run tented stays at the lake. You can also stay in Kareri village before you start.
+
+@@ t-beaskund|destination|beas-kund|Beas Kund trek (new page)|create|Beas Kund Trek|Kullu|p13-beaskund|s13-hp-beaskund,s13-wiki-solang
+ex: Plan the Beas Kund trek from Solang near Manali: route via Dhundi and Bakarthach, height, days, best months, what to carry and safety.
+an: A glacial lake at about 3,700 m below the peaks of the Pir Panjal, the source of the Beas river, reached in about 3 days from Solang near Manali.
+d: Beas Kund trek guide: route from Solang via Dhundi and Bakarthach, about 3,700 m height, 3 days, best months, camps, what to carry and safety.
+f: alt=About 3,700 m;time=2 to 3 days;town=Manali, about 14 km by road to Solang
+Beas Kund is a small glacial lake below the peaks of Hanuman Tibba, Friendship Peak and the Seven Sisters, at the head of the Solang valley. The Beas river is said to rise here, and the lake is linked to the sage Vyas. It is one of the shortest treks from Manali that takes you right up to the high peaks.
+
+The walk starts in [Solang Valley](/destinations/solang-valley/), follows the river through meadows to the shepherd camp of Bakarthach, and climbs over moraine to the lake.
+
+!! **A short trek at real height.** The lake is at about 3,700 m. Sleep a night at Bakarthach before you go up, and go with a guide; the moraine above the camp is easy to lose in fog.
+
+## The trek at a glance
+
+| Detail | What to expect |
+|---|---|
+| Start | Solang Nala, about 14 km from Manali |
+| Camp | Bakarthach, a meadow at about 3,300 m |
+| Highest point | Beas Kund, about 3,700 m (published heights vary) |
+| Distance | About 15 km one way from Solang |
+| Time | 2 to 3 days |
+| Best months | June to October |
+
+Heights and distances are approximate, and sources give different figures.
+
+## Stages
+
+| Day | Route | What to expect |
+|---|---|---|
+| 1 | Solang to Dhundi and Bakarthach | A gentle walk along the river, then a climb to meadows below the peaks |
+| 2 | Bakarthach to Beas Kund and back | A climb over boulders and moraine to the lake; back to camp by afternoon |
+| 3 | Bakarthach to Solang | Down the same way; drive to Manali |
+
+## Best time to go
+
+| Months | What to expect |
+|---|---|
+| June | Snow near the lake and on the moraine. Cold nights. |
+| July to August | Green meadows and flowers. Rain on some days. |
+| September to October | Clear skies and the best views of the peaks. |
+| November to May | Deep snow. Not a trek for ordinary walkers. |
+
+In winter, Solang itself is a snow spot and police may close the road beyond it after snowfall. See our [road and pass status page](/travel-guides/himachal-road-status/).
+
+## Safety
+
+- **Altitude:** Spend the night at Bakarthach before you climb to the lake. Go down if a headache gets worse.
+- **Moraine:** The last stretch crosses loose boulders. Watch your footing and follow your guide.
+- **Weather:** Clouds and rain build after noon. Leave the lake by early afternoon.
+- **Help:** Call **112**. Mobile signal is weak beyond Solang.
+
+## What to carry
+
+- Trekking shoes with a good grip.
+- A warm jacket, gloves and a cap; nights at Bakarthach are cold even in summer.
+- A rain jacket, sunglasses and sunscreen.
+- Water bottles, snacks and a headtorch.
+
+Read our [trekking page](/things-to-do/trekking/) for other treks in Himachal.
+
+## Frequently asked questions
+
+### How difficult is the Beas Kund trek?
+
+It is a moderate trek. The walk to Bakarthach is gentle, and the climb to the lake over moraine is the hardest part.
+
+### How many days do I need for Beas Kund?
+
+Three days from Solang is the usual plan. Very fit trekkers who are used to the height do it in two.
+
+### What is the best time for the Beas Kund trek?
+
+June to October. September and October have the clearest views.
+
+### Is Beas Kund good for a first trek?
+
+Yes, for fit beginners with a guide. It is a good first taste of high-altitude trekking near Manali.
+
+### Can I do Beas Kund in winter?
+
+No, not as an ordinary trek. The valley is under deep snow from about November to May.

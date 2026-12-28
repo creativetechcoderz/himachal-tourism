@@ -175,6 +175,11 @@ if os.path.exists('blog-review.json'):
     _fixed={v['slug'] for v in FACTS['pages'].values()}
     for k,v in json.load(open('blog-review.json',encoding='utf-8'))['pages'].items():
         man_extra['b-'+k]=dict(type='post',slug=v['slug'],label=v['label']+': clearer answers and more links (Dec 2026 review)',mode='review' if v['slug'] in _fixed else 'fix',fields={'last_reviewed':'2026-12-27'},swap=v['swap'])
+for _lf in sorted(_g.glob('links-*.json')):
+    # Links from older pages to new ones. A page that already has a fix uses the separate 'review' slot.
+    _fixed2={v['slug'] for v in FACTS['pages'].values()}
+    for k,v in json.load(open(_lf,encoding='utf-8'))['pages'].items():
+        man_extra['l-'+k]=dict(type=v['type'],slug=v['slug'],label=v['label']+': links to the new trek, route and road status pages',mode='review' if v['slug'] in _fixed2 else 'fix',fields={},swap=v['swap'])
 for k,slug,t in [('winter','winter-road-trip-safety-himachal','Himachal Winter Road Trip Safety: Snow Driving Guide'),
                  ('newyear','new-year-in-himachal','New Year in Himachal 2027: Best Places, Snow and Tips'),
                  ('january','himachal-in-january','Himachal in January 2027: Snow, Weather and Events')]:

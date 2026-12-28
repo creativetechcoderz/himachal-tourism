@@ -11,10 +11,12 @@ Himachal has walks for every level, from a forest path of an hour to high passes
 |---|---|---|
 | **[Triund](/destinations/triund/)**, Kangra | 1 day | Easy to moderate |
 | **[Prashar Lake](/destinations/prashar-lake/)**, Mandi | 1 to 2 days | Easy to moderate |
-| **Kheerganga**, Kullu | 1 long day | Moderate |
+| **[Kheerganga](/destinations/kheerganga/)**, Kullu | 1 long day | Moderate |
 | **Serolsar Lake**, Kullu | Half a day | Easy |
-| **Beas Kund**, Manali | 2 to 3 days | Moderate |
-| **Hampta Pass**, Manali to Lahaul | 4 to 5 days | Moderate to hard |
+| **[Beas Kund](/destinations/beas-kund/)**, Manali | 2 to 3 days | Moderate |
+| **[Hampta Pass](/destinations/hampta-pass/)**, Manali to Lahaul | 4 to 5 days | Moderate to hard |
+| **[Bhrigu Lake](/destinations/bhrigu-lake/)**, Manali | 2 to 3 days | Moderate |
+| **[Kareri Lake](/destinations/kareri-lake/)**, Kangra | 2 to 3 days | Moderate |
 | **Pin Parvati Pass** | 9 days or more | Very hard, experts only |
 
 ## Rules and permits
@@ -574,6 +576,8 @@ Hill roads average 25 to 40 km an hour. Use hours, not kilometres, to plan your 
 - Avoid night driving on hill roads.
 - Get a Rohtang permit only if you plan to cross the pass. The Atal Tunnel does not need one.
 - Read our [road trip guide](/travel-guides/himachal-road-trip-guide/) if you are driving yourself.
+- Route guides: [Delhi to Manali](/travel-guides/delhi-to-manali/), [Delhi to Shimla](/travel-guides/delhi-to-shimla/), [Chandigarh to Dharamshala](/travel-guides/chandigarh-to-dharamshala/) and [Delhi to Spiti](/travel-guides/delhi-to-spiti/).
+- In winter, check our [road and pass status page](/travel-guides/himachal-road-status/) before you drive.
 
 ## Frequently asked questions
 

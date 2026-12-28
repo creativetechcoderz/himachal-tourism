@@ -1,0 +1,280 @@
+@@ r-delhi-manali|travel_guide|delhi-to-manali|Delhi to Manali route guide (new page)|create|Delhi to Manali by Bus, Car and Flight||p14-manali|s14-trib-fourlane,s14-wiki-bhuntar,s14-hrtc
+ex: How to get from Delhi to Manali by bus, car, flight or train and road: distance, travel time, the route, where to stop and winter tips.
+an: Delhi to Manali is about 500 to 540 km by road and usually takes 12 to 14 hours; most people take an overnight Volvo bus from ISBT Kashmere Gate.
+d: Delhi to Manali: distance, travel time, overnight Volvo buses, driving route and stops, flights to Bhuntar, the nearest railway stations and winter tips.
+Manali is the most popular hill trip from Delhi, and there are four ways to do it: an overnight bus, your own car or a taxi, a flight to Bhuntar, or a train to Chandigarh and a bus or taxi onward. This guide compares them and explains the route.
+
+!! **In winter, check the road beyond Manali.** Manali itself stays reachable, but police often stop cars at Solang Nala or Nehru Kund after snow. See our [road and pass status page](/travel-guides/himachal-road-status/) before you plan Solang, Sissu or the Atal Tunnel.
+
+## Delhi to Manali at a glance
+
+| Way to travel | Time | Good for |
+|---|---|---|
+| Overnight Volvo or Scania bus | About 12 to 14 hours | Saving money and a hotel night |
+| Car or taxi | About 11 to 14 hours | Families, groups, stops on the way |
+| Flight to Bhuntar, then taxi | About 1.5 hours in the air, then about 2 hours by road | Short trips, if flights run |
+| Train to Chandigarh, then bus or taxi | About 3 to 4 hours by train, then 7 to 9 hours by road | People who prefer trains |
+
+Road distance is about 500 to 540 km, depending on the route. Holiday traffic, rain and landslides can add several hours.
+
+## By bus
+
+Most travellers take an overnight bus. AC Volvo and Scania buses run every evening from ISBT Kashmere Gate in Delhi and reach Manali the next morning. The state-run HRTC runs ordinary and AC buses; private operators run many more.
+
+- Book HRTC buses on the official [HRTC website](https://www.hrtchp.com/). Fares change with the date and the type of bus.
+- Some buses also stop at other points in Delhi, so check your ticket for the exact pick-up point.
+- In busy weeks, such as Christmas, New Year, May and June, book several days ahead.
+- Overnight buses from Delhi usually stop at Bhuntar and Kullu on the way. Get off there if you are going to [Kasol](/destinations/kasol/).
+
+## By car or taxi
+
+The usual route goes from Delhi through Ambala and Chandigarh or Ropar to Kiratpur, then on the four-lane highway past Bilaspur to Mandi, through the Aut tunnel and up the Beas valley to [Kullu](/districts/kullu/) and [Manali](/destinations/manali/).
+
+| Stretch | What to expect |
+|---|---|
+| Delhi to Kiratpur | Expressway and highway in the plains; heavy traffic leaving Delhi |
+| Kiratpur to Mandi | Four-lane road with tunnels; the hills begin |
+| Mandi to Kullu | The narrow Beas gorge, with the Aut tunnel; slow in rain |
+| Kullu to Manali | About 40 km along the river; jams at weekends |
+
+When the four-lane road from Kiratpur was being finished, The Tribune reported that it would cut the Delhi to Manali drive from about 14 hours to about 10. In practice, plan for 11 to 14 hours with breaks.
+
+**Good places to stop:** dhabas on the highway before Ambala, Kiratpur or Bilaspur for lunch, and [Mandi](/districts/mandi/) if you want to split the drive over two days. Read our [road trip guide](/travel-guides/himachal-road-trip-guide/) and [winter road trip safety guide](/winter-road-trip-safety-himachal/) before you set out.
+
+## By air
+
+The nearest airport is Kullu-Manali Airport at Bhuntar, about 52 km from Manali. Alliance Air flies there from Delhi, but there are few flights, and bad weather often cancels them. If a flight is cancelled, the bus or a taxi from Chandigarh is the backup.
+
+Chandigarh airport has many more flights. From Chandigarh to Manali is about 7 to 9 hours by road.
+
+## By train
+
+There is no railway station near Manali. The practical choice is a train from Delhi to Chandigarh, then an HRTC bus or a taxi onward. A narrow-gauge line reaches Joginder Nagar in Mandi district, but it is slow and far from Manali.
+
+## Which option should you choose?
+
+- **On a budget:** the overnight AC bus.
+- **With family or a group of four:** a taxi or your own car, starting early in the morning.
+- **Short on time:** a flight to Bhuntar, with a spare day in case it is cancelled.
+- **In winter:** a bus or taxi, as flights are cancelled more often and roads beyond Manali may close.
+
+## Frequently asked questions
+
+### How far is Manali from Delhi?
+
+About 500 to 540 km by road, depending on the route.
+
+### How long does Delhi to Manali take by bus?
+
+Usually 12 to 14 hours on an overnight Volvo or Scania bus. Holiday traffic, rain and snow can add more.
+
+### Is there a train to Manali?
+
+No. Take a train to Chandigarh, then a bus or taxi to Manali.
+
+### Which airport is nearest to Manali?
+
+Kullu-Manali Airport at Bhuntar, about 52 km away. Flights are few, so many people fly to Chandigarh instead.
+
+### Is it safe to drive from Delhi to Manali in winter?
+
+Yes, up to Manali in most weeks, if you start early and avoid driving after dark. Beyond Manali, snow often closes the road, so check the road status before you go to Solang or the Atal Tunnel.
+
+@@ r-delhi-shimla|travel_guide|delhi-to-shimla|Delhi to Shimla route guide (new page)|create|Delhi to Shimla by Road, Train and Flight||p14-shimla|s14-wiki-kalka-shimla,s14-wiki-shimla-airport,s14-hrtc
+ex: How to get from Delhi to Shimla by road, the Kalka toy train, bus or flight: distance, travel time, the route and tips for each option.
+an: Delhi to Shimla is about 350 km by road and takes 7 to 9 hours; the most scenic way is a train to Kalka and the toy train up the hills.
+d: Delhi to Shimla: distance, travel time, the Kalka toy train, HRTC and Volvo buses, the driving route and flights to Jubbarhatti, with tips.
+Shimla is the closest big hill town to Delhi, and you can reach it in a day by road, by train or by air. The most memorable way is the narrow-gauge toy train from Kalka, which climbs through more than 100 tunnels and is part of a UNESCO World Heritage Site.
+
+!! **Snow can close the road above Shimla.** Shimla town stays reachable in most weeks of the winter, but after snow, police may stop cars near Dhalli or Kufri. See our [road and pass status page](/travel-guides/himachal-road-status/) if you plan Kufri or Narkanda.
+
+## Delhi to Shimla at a glance
+
+| Way to travel | Time | Good for |
+|---|---|---|
+| Car or taxi | About 7 to 9 hours | Families, groups, stops on the way |
+| Bus | About 8 to 10 hours | A cheap day or night journey |
+| Train to Kalka, then toy train | About 4 hours to Kalka, then about 5 to 6 hours | A scenic journey and train lovers |
+| Flight to Shimla | About 1 hour | Short trips, if flights run |
+
+Road distance is about 350 km.
+
+## By car or taxi
+
+The route goes from Delhi through Panipat and Ambala to Zirakpur near Chandigarh, then to Kalka and up the hills through Dharampur and [Solan](/districts/solan/) to [Shimla](/destinations/shimla/). The hill section from Kalka is about 90 km.
+
+- Start early to avoid the traffic leaving Delhi and the jams near Zirakpur.
+- [Kasauli](/destinations/kasauli/) and [Barog](/destinations/barog/) are short detours if you want to break the journey.
+- Parking in Shimla is limited. Ask your hotel where to leave the car.
+
+## By train: the Kalka toy train
+
+Take a train from Delhi to Kalka, at the foot of the hills. From Kalka, the Kalka to Shimla Railway climbs about 96 km on a narrow-gauge line built in 1903, through tunnels, bridges and small stations. The line was added to the UNESCO World Heritage Site of the Mountain Railways of India in 2008.
+
+- The toy train is slow: plan about 5 to 6 hours from Kalka to Shimla.
+- Book early for weekends and holidays, as seats sell out.
+- If you want to see the line but save time, ride one way and take a taxi the other.
+
+## By bus
+
+HRTC and private operators run ordinary, AC and Volvo buses from ISBT Kashmere Gate in Delhi to Shimla, through the day and overnight. Book HRTC buses on the official [HRTC website](https://www.hrtchp.com/). From Chandigarh, buses to Shimla run very often.
+
+## By air
+
+Shimla Airport is at Jubbarhatti, about 22 km from Shimla. Alliance Air flies there from Delhi, but there are few flights, and weather often cancels them. Chandigarh airport, about 115 km away, has far more flights.
+
+## Frequently asked questions
+
+### How far is Shimla from Delhi?
+
+About 350 km by road.
+
+### How long does Delhi to Shimla take?
+
+About 7 to 9 hours by car, 8 to 10 hours by bus, or a full day by train with the toy train from Kalka.
+
+### How long is the Kalka to Shimla toy train?
+
+The line is about 96 km long, and the journey usually takes 5 to 6 hours.
+
+### Is there a flight from Delhi to Shimla?
+
+Yes, to Jubbarhatti airport, about 22 km from Shimla, but flights are few and often cancelled in bad weather.
+
+### Is the road to Shimla open in winter?
+
+Yes, in most weeks. After heavy snow, roads beyond Shimla, near Kufri and Narkanda, can close for a few hours or a day.
+
+@@ r-chd-dharamshala|travel_guide|chandigarh-to-dharamshala|Chandigarh to Dharamshala route guide (new page)|create|Chandigarh to Dharamshala: All Routes||p14-dharamshala|s14-wiki-kangra-airport,s14-outlook-kvr,s14-hrtc
+ex: How to get from Chandigarh to Dharamshala by bus, car, train or flight: distance, travel time, both road routes, the Kangra toy train and tips.
+an: Chandigarh to Dharamshala is about 240 km by road and takes 6 to 7 hours by car or 7 to 8 hours by bus; Gaggal airport is about 12 km from Dharamshala.
+d: Chandigarh to Dharamshala: distance, travel time, HRTC buses, the driving routes, Kangra Airport at Gaggal and the Kangra Valley toy train.
+Dharamshala and McLeod Ganj are an easy day's journey from Chandigarh. Most people go by bus or car. You can also fly into Kangra Airport at Gaggal, close to Dharamshala, or ride the slow Kangra Valley toy train for part of the way.
+
+## Chandigarh to Dharamshala at a glance
+
+| Way to travel | Time | Good for |
+|---|---|---|
+| Car or taxi | About 6 to 7 hours | Families and groups |
+| Bus | About 7 to 8 hours | A cheap day or night journey |
+| Flight to Gaggal | About 1 hour | Short trips, if flights suit you |
+| Train | A broad-gauge train to Una or Amb Andaura, then a taxi; or Pathankot and the toy train | Train lovers |
+
+Road distance is about 240 km.
+
+## By car or taxi
+
+There are two common routes:
+
+| Route | Via | Notes |
+|---|---|---|
+| Through Una | Ropar, Nangal, Una, Amb and Kangra | Usually the faster choice; flat to Una, then the hills |
+| Through Hamirpur | Ropar, Kiratpur, Bilaspur and Hamirpur | Hillier and slower, but useful if you stop on the way |
+
+Start early, and plan to reach [Dharamshala](/destinations/dharamshala/) or [McLeod Ganj](/destinations/mcleod-ganj/) before dark. The road up to McLeod Ganj is narrow and busy in the evening. [Chintpurni](/destinations/chintpurni/) and [Jwalamukhi](/destinations/jwalamukhi/) temples lie close to the Una route.
+
+## By bus
+
+HRTC and private operators run buses from Chandigarh ISBT to Dharamshala through the day and overnight, including AC Volvo buses. Book HRTC buses on the official [HRTC website](https://www.hrtchp.com/). Many buses go on to McLeod Ganj; check before you book.
+
+## By air
+
+Kangra Airport at Gaggal is about 12 km from Dharamshala. In late 2026, airline listings showed IndiGo flights from Delhi and Chandigarh and Alliance Air flights from Shimla; check current schedules before you plan. The runway is short, so flights are few and weather can cancel them.
+
+## By train
+
+- **To Una or Amb Andaura:** broad-gauge trains reach Una district. From there, a taxi to Dharamshala takes about 3 hours.
+- **The Kangra Valley toy train:** the narrow-gauge line from Pathankot to Joginder Nagar reopened to passengers on 2 June 2026, after the Chakki bridge was rebuilt. It runs through Kangra and Palampur; the full line takes 8.5 to 10 hours. Tickets are sold at the station counter. Ride it for the views, not for speed.
+
+## Frequently asked questions
+
+### How far is Dharamshala from Chandigarh?
+
+About 240 km by road.
+
+### How long does Chandigarh to Dharamshala take?
+
+About 6 to 7 hours by car and 7 to 8 hours by bus.
+
+### Which airport is closest to Dharamshala?
+
+Kangra Airport at Gaggal, about 12 km away.
+
+### Is the Kangra Valley toy train running?
+
+It reopened to passengers on 2 June 2026, after being cut since 2022 when the Chakki bridge was damaged. Check the timings at Pathankot or Kangra station before you go.
+
+### Do buses go directly to McLeod Ganj?
+
+Many do. Others stop at Dharamshala, from where McLeod Ganj is a short taxi or local bus ride up the hill.
+
+@@ r-delhi-spiti|travel_guide|delhi-to-spiti|Delhi to Spiti route guide (new page)|create|Delhi to Spiti: Routes, Days and Season||p14-spiti|s14-wiki-kaza,s12-air-leh,s14-hrtc
+ex: How to get from Delhi to Spiti Valley and Kaza: the Shimla and Kinnaur route, the Manali route, how many days, the season, permits and altitude tips.
+an: Delhi to Kaza is a 3 to 4 day road journey; the Shimla and Kinnaur route is open almost all year, while the Manali route over Kunzum Pass opens only from about June to October.
+d: Delhi to Spiti: the Shimla and Kinnaur route, the Manali route over Kunzum Pass, days needed, season, permits, buses and altitude tips for Kaza.
+Spiti is a high, cold desert in Lahaul and Spiti district, and its main town, [Kaza](/destinations/kaza/), sits at about 3,800 m. There is no fast way to get there from Delhi. You go by road, over two or more days, and the route you take depends on the season.
+
+!! **Spiti is very high.** Going too high too fast causes altitude sickness. Go in through Kinnaur, which climbs slowly, and come out through Manali if the road is open. Read our [first high-altitude trip guide](/first-high-altitude-trip-himachal/).
+
+## The two routes
+
+| Route | Via | Open | Notes |
+|---|---|---|---|
+| Shimla and Kinnaur | Shimla, Narkanda, Rampur, Reckong Peo, Nako, Tabo | Almost all year | Slower climb, better for adjusting to the height; landslides and snow can close it for short periods |
+| Manali and Kunzum Pass | Manali, Atal Tunnel, Gramphu, Batal, Kunzum Pass, Losar | About June to October | Climbs fast to about 4,550 m at Kunzum; closed for the winter |
+
+Distances are long: Delhi to Shimla is about 350 km, and Shimla to Kaza through Kinnaur about 410 to 470 km, depending on the road. Delhi to Manali is about 500 to 540 km, and Manali to Kaza about 200 km over Kunzum.
+
+## How many days?
+
+| Plan | Nights on the way | Example |
+|---|---|---|
+| Through Kinnaur | 3 to 4 | Delhi to Shimla or Narkanda; on to [Sangla](/destinations/sangla-valley/) or [Kalpa](/destinations/kalpa/); on to [Nako](/destinations/nako/) or [Tabo](/destinations/tabo/); then Kaza |
+| Through Manali | 2 to 3 | Delhi to Manali; a rest day in Manali; then Kaza in one long day |
+
+A full loop, in through Kinnaur and out through Manali, needs 8 to 10 days. Our [Spiti circuit guide](/travel-guides/spiti-circuit-route-guide/) explains it day by day.
+
+## Best time to go
+
+| Months | What to expect |
+|---|---|
+| June to September | Both routes open in most years. The best time for a full loop. |
+| October | Clear and cold. Kunzum may close after the first snow. |
+| November to May | Only the Kinnaur route. Very cold, with snow and frozen water pipes. For experienced winter travellers. |
+
+Check our [road and pass status page](/travel-guides/himachal-road-status/) before you set out, especially in winter and in the monsoon.
+
+## By bus
+
+HRTC runs buses from Shimla and Reckong Peo to Kaza through Kinnaur. A Kullu to Kaza bus over Kunzum usually runs only in summer. Buses are slow and basic, so plan rest days. Book where you can on the official [HRTC website](https://www.hrtchp.com/).
+
+## By car
+
+Hire a local taxi with a driver who knows the mountain roads, or drive your own car only if you are used to hill driving. A car with good ground clearance helps on the broken stretches. Fill fuel at Reckong Peo or Kaza, and carry spare water and food.
+
+## Permits
+
+- Indian citizens do not need a permit for Spiti.
+- Foreign nationals need a protected area permit for the stretch of the Kinnaur route near the border, between Kinnaur and Spiti. Read our [permits guide](/travel-guides/himachal-permits-guide/).
+
+## Frequently asked questions
+
+### How many days do I need to reach Spiti from Delhi?
+
+Three to four days through Shimla and Kinnaur, or two to three days through Manali when Kunzum Pass is open.
+
+### Which route to Spiti is better?
+
+Through Kinnaur on the way in, because the slow climb helps your body adjust to the height. Come out through Manali if the Kunzum road is open.
+
+### Is Spiti open in winter?
+
+Yes, but only through Kinnaur. The Manali road over Kunzum Pass is closed from about October or November to June.
+
+### Do I need a permit for Spiti?
+
+Indian citizens do not. Foreign nationals need a protected area permit for the border stretch between Kinnaur and Spiti.
+
+### Can I take a bus from Delhi to Spiti?
+
+Not directly. Take a bus to Shimla or Reckong Peo, then an HRTC bus to Kaza. In summer, a bus also runs from Kullu to Kaza over Kunzum Pass.

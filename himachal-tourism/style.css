@@ -3,7 +3,7 @@ Theme Name: Himachal Tourism
 Theme URI: https://himachal-tourism.com/
 Author: Himachal Tourism
 Description: Custom lightweight WordPress theme for himachal-tourism.com.
-Version: 9.4.1
+Version: 9.4.2
 Requires at least: 6.5
 Requires PHP: 7.4
 Text Domain: himachal-tourism
@@ -1266,3 +1266,4 @@ html{font-display:swap}img{content-visibility:auto}.hero-v2-image{background-ima
 .ht-updated a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 
 .season-v2{background:var(--cream)}
+.ht-road-updates{border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:18px 22px;background:#fffdf6;margin:0 0 28px}.ht-road-updates ul{margin:10px 0 0;padding-left:18px}.ht-road-updates li{margin:8px 0}.ht-road-updated{font-size:13px;color:var(--muted);margin:0}.ht-road-date{display:inline-block;min-width:52px;font-size:12px;font-weight:800;color:var(--blue)}

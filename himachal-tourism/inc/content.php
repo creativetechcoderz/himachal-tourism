@@ -255,7 +255,7 @@ function himachal_home_season($now=null){
     if ($md>=1201 || $md<=110) $posts=['new-year-in-himachal','himachal-in-january','winter-road-trip-safety-himachal'];
     elseif ($m===1) $posts=['himachal-in-january','winter-road-trip-safety-himachal','what-to-pack-himachal-road-trip'];
     else $posts=['winter-road-trip-safety-himachal','what-to-pack-himachal-road-trip','first-high-altitude-trip-himachal'];
-    return ['key'=>'winter','guides'=>['where-to-see-snow-in-himachal','himachal-weather-by-month','himachal-road-trip-guide'],
+    return ['key'=>'winter','guides'=>['himachal-road-status','where-to-see-snow-in-himachal','himachal-weather-by-month','himachal-road-trip-guide'],
       'posts'=>$posts,'kicker'=>'Winter in Himachal','heading'=>'Plan a safe, snowy winter trip.','fill'=>['what-to-pack-himachal-road-trip','first-high-altitude-trip-himachal']];
   }
   if (in_array($m,[7,8,9],true)) return ['key'=>'monsoon','guides'=>['himachal-monsoon-travel','himachal-weather-by-month','himachal-travel-safety-tips'],'posts'=>[]];
@@ -291,3 +291,39 @@ function himachal_updated_line(){
   $date=($reviewed && strtotime($reviewed)) ? date_i18n(get_option('date_format'),strtotime($reviewed)) : get_the_modified_date();
   return ($reviewed ? 'Last reviewed ' : 'Updated ').$date;
 }
+
+/**
+ * [ht_road_updates]: the "Roads and traffic" headlines from the last few daily news posts (news-bot/news_bot.py),
+ * newest first, each with its outlet and date. Nothing is guessed: with no recent reports it says so.
+ */
+function himachal_road_updates(){
+  $posts=get_posts(['post_type'=>'himachal_news','post_status'=>'publish','posts_per_page'=>4,'no_found_rows'=>true,
+    'date_query'=>[['after'=>'5 days ago']]]);
+  $items=[]; $seen=[];
+  foreach($posts as $p){
+    if(!preg_match('~<h2>Roads and traffic</h2>\s*<ul>(.*?)</ul>~s',$p->post_content,$m)) continue;
+    preg_match_all('~<li>(.*?)</li>~s',$m[1],$li);
+    foreach($li[1] as $one){
+      $key=strtolower(wp_strip_all_tags($one)); if(isset($seen[$key])) continue; $seen[$key]=1;
+      $items[]=['html'=>$one,'date'=>get_the_date('j M',$p),'link'=>get_permalink($p)];
+      if(count($items)>=8) break 2;
+    }
+  }
+  $out='<div class="ht-road-updates">';
+  if($items){
+    $out.='<p class="ht-road-updated">Updated '.esc_html(get_the_date('j F Y',$posts[0])).' from established news outlets. Follow each link for the full report.</p><ul>';
+    foreach($items as $i) $out.='<li><span class="ht-road-date">'.esc_html($i['date']).'</span> '.wp_kses_post($i['html']).'</li>';
+    $out.='</ul>';
+  } else {
+    $out.='<p>No road reports from established news outlets in the last few days. That does not mean every road is clear: check with the local police or your hotel before you set out.</p>';
+  }
+  return $out.'</div>';
+}
+add_shortcode('ht_road_updates','himachal_road_updates');
+
+/** A new daily news post changes the road page, so clear its cached copy (LiteSpeed Cache). */
+add_action('transition_post_status',function($new,$old,$post){
+  if($new!=='publish' || $post->post_type!=='himachal_news') return;
+  $page=get_page_by_path('himachal-road-status',OBJECT,'travel_guide');
+  if($page) do_action('litespeed_purge_post',$page->ID);
+},10,3);

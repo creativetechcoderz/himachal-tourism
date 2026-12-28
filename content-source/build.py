@@ -90,7 +90,7 @@ for f in FILES:
         if mode=='insert': open(OUT+key+'.end.html','w').write(tail.strip()+'\n')
         else: html+=tail
         open(OUT+key+'.html','w').write(html+'\n')
-        fields={'last_reviewed':'2026-12-24'}
+        fields={'last_reviewed':'2026-12-29' if int(f[1:])>=12 else '2026-12-24'}
         if typ=='page': fields={}
         if 'ex' in meta: fields['post_excerpt']=meta['ex']
         if 'an' in meta: fields['answer_first']=meta['an']
@@ -192,7 +192,7 @@ print(len(man),{m:sum(1 for e in man.values() if e['mode']==m) for m in('create'
 # checks
 import glob
 live={(dict(destinations='destination',districts='district',**{'travel-guides':'travel_guide','things-to-do':'activity'}).get(u.strip('/').split('/')[0]),u.strip('/').split('/')[-1]) if u.count('/')==3 else ('post',u.strip('/')) for u in open(r'C:/Users/suddi/AppData/Local/Temp/claude/s/786185246109/scratchpad/live-urls.txt') if u.strip()} if os.path.exists(r'C:/Users/suddi/AppData/Local/Temp/claude/s/786185246109/scratchpad/live-urls.txt') else set()
-slugs=live|{('post',x) for x in ('contact','about','corrections','editorial-policy','about-the-team','privacy-policy','terms')}|{(e['type'],e['slug']) for e in man.values()}|{('destination','kasol'),('district','bilaspur'),('travel_guide','himachal-travel-safety-tips'),('activity','camping')}
+slugs=live|{('post',x) for x in ('contact','about','corrections','editorial-policy','about-the-team','privacy-policy','terms','himachal-news','winter-road-trip-safety-himachal','new-year-in-himachal','himachal-in-january')}|{(e['type'],e['slug']) for e in man.values()}|{('destination','kasol'),('district','bilaspur'),('travel_guide','himachal-travel-safety-tips'),('activity','camping')}
 base={'destinations':'destination','districts':'district','travel-guides':'travel_guide','things-to-do':'activity'}
 for k in man:
     h=open(OUT+k+'.html').read()

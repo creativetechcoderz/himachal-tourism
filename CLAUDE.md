@@ -55,3 +55,5 @@ Owner's site: https://himachal-tourism.com/ (WordPress on Hostinger, LiteSpeed C
 - The host returns database errors under many parallel requests. Fetch live pages one at a time.
 - Do not put passwords in this file or in chat.
 - Rules that change: Kangra winter trekking order (from 20 Dec 2026), adventure sports ban 15 Jul to 15 Sep, Rohtang permit days, Kheerganga camping ban.
+- 9.4.1: homepage picks by season (`himachal_home_season()`, `himachal_pick_posts()` in inc/content.php, India time): winter (Nov to Feb) shows winter guides and a "Winter in Himachal" blog row; the monsoon guide shows only Jul to Sep. Scheduled posts never show early.
+- 9.4.2: new page Himachal Road and Pass Status Today (`/travel-guides/himachal-road-status/`, a12.txt, update g-roads). Shortcode `[ht_road_updates]` lists the "Roads and traffic" headlines from the daily news posts of the last 5 days; a new news post purges the page in LiteSpeed. build.py sets last_reviewed 2026-12-29 for a12 and later.

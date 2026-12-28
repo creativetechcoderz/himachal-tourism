@@ -1,0 +1,90 @@
+@@ g-roads|travel_guide|himachal-road-status|Road and pass status page (new page)|create|Himachal Road and Pass Status Today||p12-roads|s12-trib-lahaul-dec26,s8-outlook-snow,s12-trib-rohtang,s12-air-leh,s12-trib-sach,s12-trib-jalori,s12-trib-atal-2022
+ex: Which Himachal passes and mountain roads are open or closed, updated each morning from news reports, with the usual winter closures and how to check before you drive.
+an: In winter the Atal Tunnel stays open but often closes after fresh snow, while Rohtang, Kunzum, Baralacha and Sach Pass stay shut until about May or June.
+d: Himachal road status: latest road news each morning, plus when Atal Tunnel, Rohtang, Kunzum, Baralacha, Sach and Jalori passes usually close and open.
+Before a winter drive in Himachal, most people ask the same question: is the road open today? This page answers it in two parts. The top section lists the latest road news from established outlets, updated automatically each morning. The rest explains which passes close every winter, when they usually open, and how to check the status yourself.
+
+This page is a starting point, not an official notice. Roads in Himachal can close within an hour of fresh snow or a landslide. Always check with the local police or your hotel on the morning you travel.
+
+!! **Fresh snow closes roads fast.** After snowfall, police often stop ordinary cars at a barrier near Solang Nala, Nehru Kund or Marhi above Manali, and allow only 4x4 vehicles beyond it, or none at all. Do not drive past a barrier, and avoid driving after dark on icy roads.
+
+## Latest road news
+
+[ht_road_updates]
+
+## Passes and main roads at a glance
+
+| Road or pass | Height | Usual winter status | Usually opens |
+|---|---|---|---|
+| [Atal Tunnel](/destinations/rohtang-pass-atal-tunnel/), Manali to Lahaul | About 3,000 m | Open all year, but often closed or limited to 4x4 vehicles for a day or more after fresh snow | Reopens once snow is cleared, often within a few days |
+| [Rohtang Pass](/destinations/rohtang-pass-atal-tunnel/), road above Gulaba | About 3,980 m | Officially closed beyond Gulaba from about 15 November; sometimes earlier after snow | Usually the last week of May; sometimes in June |
+| Kunzum Pass, Gramphu to [Kaza](/destinations/kaza/) | About 4,550 m | Closed from about November | About May or June |
+| Baralacha La, Manali to Leh (NH-3) | About 4,890 m | Closed for the winter, usually from the third week of November | After snow is cleared from all four passes, usually in May or June |
+| Shinku La, Darcha to Zanskar | About 5,090 m | Closed in winter | Early summer |
+| Sach Pass (Sache Jot), Chamba to Pangi | About 4,414 m | Closed for winter from about October or November | Usually late May or June |
+| Jalori Pass (NH-305), [Jibhi](/destinations/jibhi-jalori-pass/) to Ani | About 3,130 m | Open in most weeks, but closed after heavy snow, at times for weeks | Reopens after snow clearance, first for 4x4 vehicles |
+| NH-5, Shimla to Kinnaur | About 2,700 m at [Narkanda](/destinations/narkanda/) | Open all year; short closures after snow near Kufri and Narkanda, and landslides in Kinnaur | Usually reopens within hours or a day |
+
+Heights and months are approximate. Opening and closing dates are set each year by the district administration, the Border Roads Organisation (BRO) and the police, depending on the snow.
+
+## Atal Tunnel and Lahaul in winter
+
+The Atal Tunnel is a 9 km road tunnel under the Rohtang range. It made Lahaul reachable in winter, but the road on both sides still gets heavy snow. The stretch from Solang Nala to the south portal, and the road from the north portal to Sissu and Koksar, are where most winter jams happen.
+
+In winter 2026, snow has already closed this road several times. In early December, police guided more than 200 stranded vehicles out of a jam between the tunnel and Solang Nala, and allowed only 4x4 vehicles beyond Marhi. On 27 December, The Tribune reported that 151 roads were blocked in Lahaul and Spiti after heavy snow, that snow around the Atal Tunnel and Sissu had cut off the highway to Keylong, and that a snow avalanche had come down near the tunnel. The BRO and the Public Works Department were clearing the roads.
+
+If you plan to see snow at [Sissu](/destinations/sissu/), keep a spare day and be ready to turn back at the barrier. Read our [where to see snow guide](/travel-guides/where-to-see-snow-in-himachal/) for places that are easier to reach.
+
+## Rohtang Pass in winter
+
+Rohtang Pass is not the same road as the Atal Tunnel. The old pass road climbs above Gulaba to about 3,980 m. Each year it is officially closed to vehicles beyond Gulaba from about 15 November, and in some years earlier after snow or black ice. It usually reopens in the last week of May, after the BRO clears the snow. In the open season, every vehicle beyond Gulaba needs an online permit, and the number of vehicles is capped each day.
+
+## Spiti, Leh and Pangi in winter
+
+- **Spiti:** With Kunzum Pass closed, the only winter road to [Spiti](/destinations/spiti-valley/) is through Kinnaur on NH-5, by way of Reckong Peo, [Nako](/destinations/nako/) and [Tabo](/destinations/tabo/). It is open most of the winter, but snow and rockfall can close it for days. Read our [Spiti circuit guide](/travel-guides/spiti-circuit-route-guide/).
+- **Leh:** The Manali to Leh highway is closed to all vehicles for the winter, usually from the third week of November. In December 2025, the Ladakh Police announced the winter closure and said it would reopen after the snow was cleared from all four passes.
+- **Pangi:** When Sach Pass closes, the road from Chamba to Killar grows from about 172 km to over 650 km, through Manali and Lahaul or through Jammu and Kashmir.
+
+## Jalori Pass and the Shimla side
+
+Jalori Pass links [Jibhi](/destinations/jibhi-jalori-pass/) and the Tirthan valley with Ani and Rampur. It is lower than the big passes, but it gets heavy snow. In early 2025, the road over the pass was closed for 36 days before buses could run again. After a fresh fall that February, the highway authority reopened it first for 4x4 vehicles only.
+
+On the Shimla side, NH-5 stays open, but it can close for a few hours or a day near [Kufri](/destinations/kufri/) and Narkanda after snow. Black ice is common in the early morning and after dark.
+
+## How to check before you drive
+
+1. **Read the latest news at the top of this page** and our daily [Himachal travel update](/himachal-news/).
+2. **Check the IMD forecast** for the district on the morning you travel. A snow or rain alert means closures are likely.
+3. **Follow the district police and administration.** The Kullu and Lahaul-Spiti police and the district administrations post road closures and barrier points on their official social media pages.
+4. **Call your hotel or driver.** People on the spot know where the barrier is that morning.
+5. **In an emergency,** call **112**. The state disaster helpline is **1070**, and the district helpline is **1077**.
+
+## Winter driving tips
+
+- Start early and plan to reach your stay before dark.
+- Carry snow chains, warm clothes, water, snacks and a full tank. Fuel pumps are few beyond Manali and in Lahaul.
+- Do not use a two-wheel-drive car on fresh snow or ice. Hire a local 4x4 taxi with an experienced driver if the police allow only 4x4s.
+- Never stop under a snow slope or a loose rock face.
+- Read our [winter road trip safety guide](/winter-road-trip-safety-himachal/) and [road trip guide](/travel-guides/himachal-road-trip-guide/) before you set out.
+
+## Frequently asked questions
+
+### Is the Atal Tunnel open today?
+
+It is open in most weeks of the year, but it often closes, or is limited to 4x4 vehicles, after fresh snow. Check the latest road news at the top of this page, then confirm with the Lahaul-Spiti or Kullu police or your hotel on the morning you travel.
+
+### Is Rohtang Pass open in winter?
+
+No. The road above Gulaba is officially closed to vehicles from about 15 November and usually reopens in the last week of May. In winter you can still reach Lahaul through the Atal Tunnel when that road is open.
+
+### When does the Manali to Leh highway open?
+
+Usually in May or June, after the BRO clears snow from all four high passes. It closes for the winter around the third week of November.
+
+### Can I reach Spiti in winter?
+
+Yes, but only through Kinnaur on NH-5, by way of Reckong Peo, Nako and Tabo. Kunzum Pass on the Manali side is closed from about November to May or June. The Kinnaur road can also close for days after heavy snow.
+
+### Is Jalori Pass open in winter?
+
+Only on some days. Jalori Pass closes after heavy snow, sometimes for weeks, and reopens first for 4x4 vehicles. Ask locally in Jibhi or Ani before you try to cross.

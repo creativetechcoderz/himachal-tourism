@@ -180,6 +180,12 @@ for _lf in sorted(_g.glob('links-*.json')):
     _fixed2={v['slug'] for v in FACTS['pages'].values()}
     for k,v in json.load(open(_lf,encoding='utf-8'))['pages'].items():
         man_extra['l-'+k]=dict(type=v['type'],slug=v['slug'],label=v['label']+': links to the new trek, route and road status pages',mode='review' if v['slug'] in _fixed2 else 'fix',fields={},swap=v['swap'])
+for k,slug,t in [('hampta','hampta-pass','Hampta Pass Trek: Route, Best Time, Permits and Tips'),
+                 ('bhrigu','bhrigu-lake','Bhrigu Lake Trek: Route from Gulaba, Best Time, Tips'),
+                 ('kheerganga','kheerganga','Kheerganga Trek: Day-Trek Rules, Route and Best Time'),
+                 ('kareri','kareri-lake','Kareri Lake Trek: Route, Best Time and Winter Rules'),
+                 ('beaskund','beas-kund','Beas Kund Trek from Solang: Route, Best Time, Tips')]:
+    man_extra['s-trek-'+k]=dict(type='destination',slug=slug,label=t.split(':')[0]+': clearer search title',mode='seo',fields={},seo_title=t)
 for k,slug,t in [('winter','winter-road-trip-safety-himachal','Himachal Winter Road Trip Safety: Snow Driving Guide'),
                  ('newyear','new-year-in-himachal','New Year in Himachal 2027: Best Places, Snow and Tips'),
                  ('january','himachal-in-january','Himachal in January 2027: Snow, Weather and Events')]:

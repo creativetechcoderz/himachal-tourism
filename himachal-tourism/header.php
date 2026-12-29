@@ -11,12 +11,17 @@ $ht_news_items = array();
 $ht_ticker_label = 'Himachal News';
 $ht_ticker_url = get_post_type_archive_link('himachal_news');
 if(himachal_opt('ht_ticker_on')):
-$ht_news = new WP_Query(array('post_type'=>'himachal_news','post_status'=>'publish','posts_per_page'=>5,'no_found_rows'=>true,'ignore_sticky_posts'=>true));
+$ht_news = new WP_Query(array('post_type'=>'himachal_news','post_status'=>'publish','posts_per_page'=>2,'no_found_rows'=>true,'ignore_sticky_posts'=>true));
 if($ht_news->have_posts()):
   while($ht_news->have_posts()): $ht_news->the_post();
     $ht_news_items[] = array('title'=>wp_trim_words(get_the_title(),14,'…'),'date'=>get_the_date('d M Y'),'url'=>get_permalink());
   endwhile;
   wp_reset_postdata();
+  // Guides that stay useful, so every page links to them rather than to short-lived round-ups.
+  foreach(array('himachal-road-status'=>'Road and pass status','how-to-reach-himachal-pradesh'=>'How to reach Himachal','best-time-to-visit-himachal-pradesh'=>'Best time to visit') as $ht_slug=>$ht_label){
+    $ht_guide = get_page_by_path($ht_slug, OBJECT, 'travel_guide');
+    if($ht_guide && $ht_guide->post_status==='publish') $ht_news_items[] = array('title'=>$ht_label,'date'=>'Guide','url'=>get_permalink($ht_guide));
+  }
 else:
   // No news published yet: show the latest blog stories, labelled as stories rather than news.
   $ht_blog_page = (int) get_option('page_for_posts');

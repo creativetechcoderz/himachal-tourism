@@ -190,6 +190,28 @@ for k,slug,t in [('winter','winter-road-trip-safety-himachal','Himachal Winter R
                  ('newyear','new-year-in-himachal','New Year in Himachal 2027: Best Places, Snow and Tips'),
                  ('january','himachal-in-january','Himachal in January 2027: Snow, Weather and Events')]:
     man_extra['s-blog-'+k]=dict(type='post',slug=slug,label='Blog: '+t.split(':')[0]+': shorter search title',mode='seo',fields={},seo_title=t)
+# SEO audit, 30 Dec 2026: the 8 main destinations had a generic title and description.
+for slug,t,d in [
+    ('manali','Manali Travel Guide: Places, Best Time, How to Reach','Manali (2,050 m) in 3 days: Old Manali, Solang, Naggar, the Atal Tunnel and the Rohtang permit, best months, how to reach and safety tips.'),
+    ('shimla','Shimla Travel Guide: Places, Toy Train and Best Time','Shimla (2,200 m) on foot: the Ridge, Mall, Christ Church and Jakhoo, day trips to Kufri and Narkanda, a 3-day plan and the Kalka toy train.'),
+    ('kasol','Kasol Travel Guide: Parvati Valley, Kheerganga, Best Time','Kasol (1,580 m) in the Parvati Valley: Manikaran, Tosh, the Kheerganga day-trek rule, a 3-day plan, best months and the road from Bhuntar.'),
+    ('dalhousie','Dalhousie Travel Guide: Places, Khajjiar, Best Time','Dalhousie, the 1850s hill town on five hills: Gandhi and Subhash Chowk, Panchpula, a Khajjiar day, a 2-day plan and Pathankot, 80 km away.'),
+    ('khajjiar','Khajjiar Travel Guide: Meadow, Lake, Best Time, How to Reach','Khajjiar (1,900 m): the cedar-ringed meadow, lake and Khajji Nag temple, how to beat the noon crowds, best months and the road from Dalhousie.'),
+    ('spiti-valley','Spiti Valley Travel Guide: Routes, Permits, Best Time','Spiti trip planning: Kaza (3,800 m), monasteries and fossil villages, the Shimla and Manali routes, permits, a 7-day plan and the best months.'),
+    ('kasauli','Kasauli Travel Guide: Places, Weekend Plan, How to Reach','Kasauli (1,900 m), a quiet cantonment 35 km from Kalka: the Upper and Lower Mall, Christ Church, Gilbert Trail, a 2-day plan and how to reach.'),
+    ('sangla-valley','Sangla Valley Travel Guide: Chitkul, Kamru, Best Time','Sangla and the Baspa Valley in Kinnaur: Kamru fort, Batseri, Rakcham and Chitkul, a 3-day plan, best months and the road via Karcham.')]:
+    man_extra['s-dest-'+slug]=dict(type='destination',slug=slug,label=t.split(':')[0]+': specific search title and description',mode='seo',fields={},seo_title=t,desc=d)
+# Blog posts that took the district guides' searches: give them their own angle.
+for k,slug,t in [('mandi','why-mandi-deserves-more-than-a-stopover','Mandi Beyond a Stopover: Rewalsar, Prashar Lake, Barot'),
+                 ('kangra','kangra-beyond-dharamshala','Kangra Beyond Dharamshala: Palampur, Bir and Heritage'),
+                 ('villages','respectful-travel-himachal-villages','Village Etiquette in Himachal: How to Visit Respectfully')]:
+    man_extra['s-blog-'+k]=dict(type='post',slug=slug,label='Blog: '+t.split(':')[0]+': own search angle',mode='seo',fields={},seo_title=t)
+man_extra['s-road']=dict(type='travel_guide',slug='himachal-road-status',label='Road and pass status: title that matches the page',mode='seo',fields={},
+    seo_title='Himachal Road and Pass Status: Winter Closures, How to Check',
+    desc='Which Himachal passes close in winter, the latest road reports from news outlets, and how to check a road yourself before you drive: 112, 1070, 1077.')
+man_extra['e-editorial']=dict(type='page',slug='editorial-policy',label='Editorial policy: say plainly that the daily news round-up is automatic',mode='fix',fields={},
+    swap=[['A person reviews every page before it is published','A person reviews every guide and blog post before it is published'],
+          ['that did not happen.</p>','that did not happen.</p><p>The one exception is the daily news round-up in our <a href="/himachal-news/">News</a> section. A script puts it together each morning from headlines published by established news outlets and links to their reports. No person reviews it before it goes live, each round-up says so, and we keep these round-ups out of search results. Our guides never rely on a round-up alone.</p>']])
 # Rule changes (rules-*.json, see apply_rules.py): the same swaps, applied to the live pages.
 for _rf in sorted(_g.glob('rules-*.json')):
     for k,v in json.load(open(_rf,encoding='utf-8'))['pages'].items():

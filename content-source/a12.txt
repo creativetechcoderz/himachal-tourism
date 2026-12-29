@@ -1,4 +1,4 @@
-@@ g-roads|travel_guide|himachal-road-status|Road and pass status page (new page)|create|Himachal Road and Pass Status Today||p12-roads|s12-trib-lahaul-dec26,s8-outlook-snow,s12-trib-rohtang,s12-air-leh,s12-trib-sach,s12-trib-jalori,s12-trib-atal-2022
+@@ g-roads|travel_guide|himachal-road-status|Road and pass status page (new page)|create|Himachal Road and Pass Status: Closures and How to Check||p12-roads|s12-trib-lahaul-dec26,s8-outlook-snow,s12-trib-rohtang,s12-air-leh,s12-trib-sach,s12-trib-jalori,s12-trib-atal-2022
 ex: Which Himachal passes and mountain roads are open or closed, updated each morning from news reports, with the usual winter closures and how to check before you drive.
 an: In winter the Atal Tunnel stays open but often closes after fresh snow, while Rohtang, Kunzum, Baralacha and Sach Pass stay shut until about May or June.
 d: Himachal road status: latest road news each morning, plus when Atal Tunnel, Rohtang, Kunzum, Baralacha, Sach and Jalori passes usually close and open.

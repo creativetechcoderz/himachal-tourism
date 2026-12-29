@@ -327,3 +327,8 @@ add_action('transition_post_status',function($new,$old,$post){
   $page=get_page_by_path('himachal-road-status',OBJECT,'travel_guide');
   if($page) do_action('litespeed_purge_post',$page->ID);
 },10,3);
+
+/** The blog list shows 9 posts a page (index.php). Make the main query match, or /blog/page/2/ is a 404. */
+add_action('pre_get_posts',function($q){
+  if(!is_admin() && $q->is_main_query() && $q->is_home()) $q->set('posts_per_page',9);
+});

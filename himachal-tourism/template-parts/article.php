@@ -25,7 +25,7 @@ foreach ($extra as $label => $value) {
         <?php himachal_breadcrumbs(); ?>
         <div class="destination-hero-copy">
             <span class="eyebrow-pill"><span></span><?php echo esc_html($eyebrow); ?></span>
-            <h1><?php the_title(); ?></h1>
+            <h1><?php the_title(); if (is_singular('activity') && stripos(get_the_title(), 'Himachal') === false) echo ' in Himachal Pradesh'; ?></h1>
             <?php if ($lead) : ?><p><?php echo esc_html($lead); ?></p><?php endif; ?>
             <p class="ht-updated"><?php echo himachal_byline(); ?></p>
         </div>

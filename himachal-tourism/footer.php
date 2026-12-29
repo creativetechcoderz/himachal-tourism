@@ -19,6 +19,9 @@ $ht_districts = get_posts(array('post_type' => 'district', 'post_status' => 'pub
     <?php if ($ht_districts) : ?><div class="footer-districts"><h3>Districts</h3><ul>
       <?php foreach ($ht_districts as $ht_d) : ?><li><a href="<?php echo esc_url(get_permalink($ht_d)); ?>"><?php echo esc_html(get_the_title($ht_d)); ?></a></li><?php endforeach; ?>
     </ul></div><?php endif; ?>
+    <div><h3>Plan your trip</h3><ul>
+      <?php foreach (array('himachal-travel-guide-for-first-time-visitors' => 'First-time visitors', 'how-to-reach-himachal-pradesh' => 'How to reach', 'best-time-to-visit-himachal-pradesh' => 'Best time to visit', 'himachal-road-status' => 'Road and pass status', 'himachal-permits-guide' => 'Permits') as $ht_slug => $ht_name) : $ht_g = get_page_by_path($ht_slug, OBJECT, 'travel_guide'); if ($ht_g && $ht_g->post_status === 'publish') : ?><li><a href="<?php echo esc_url(get_permalink($ht_g)); ?>"><?php echo esc_html($ht_name); ?></a></li>
+      <?php endif; endforeach; ?></ul></div>
     <div><h3>Popular</h3><ul>
       <?php foreach (himachal_popular_ids(5) as $ht_id) : ?><li><a href="<?php echo esc_url(get_permalink($ht_id)); ?>"><?php echo esc_html(get_the_title($ht_id)); ?></a></li><?php endforeach; ?>
     </ul></div>

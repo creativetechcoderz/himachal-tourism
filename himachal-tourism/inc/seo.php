@@ -6,7 +6,37 @@
  */
 if (!defined('ABSPATH')) exit;
 
-function himachal_site_name(){ return 'himachal-tourism.com'; }
+function himachal_site_name(){ return 'Himachal-Tourism.com'; }
+
+/**
+ * Pages kept out of Google (SEO audit, 30 Dec 2026). The daily news round-ups are lists of other outlets'
+ * headlines put together automatically, so they stay useful to visitors but are not offered to search.
+ * The /himachal-news/ listing stays indexed. Date archives only repeat the blog.
+ */
+function himachal_is_noindex_view(){ return is_singular('himachal_news') || is_date(); }
+
+add_filter('aioseo_robots_meta',function($a){
+  if(himachal_is_noindex_view()){ $a=(array)$a; unset($a['index']); $a['noindex']='noindex'; }
+  return $a;
+});
+add_filter('wp_robots',function($r){
+  if(himachal_is_noindex_view()){ unset($r['index']); $r['noindex']=true; }
+  return $r;
+});
+
+/** Leave the news round-ups and the region pages (they redirect to the district guides) out of the sitemap index. */
+add_filter('aioseo_sitemap_indexes',function($indexes){
+  return array_values(array_filter((array)$indexes,function($i){ return !preg_match('~/(himachal_news|district_region)-sitemap~',(string)($i['loc'] ?? '')); }));
+});
+add_filter('wp_sitemaps_post_types',function($t){ unset($t['himachal_news']); return $t; });
+add_filter('wp_sitemaps_taxonomies',function($t){ unset($t['district_region']); return $t; });
+
+/** The old /news/ page repeats the News section: send it there and keep it out of the sitemap. */
+function himachal_old_news_page_id(){ $p=get_page_by_path('news'); return $p ? (int)$p->ID : 0; }
+add_action('template_redirect',function(){
+  if(is_page() && ($id=himachal_old_news_page_id()) && get_queried_object_id()===$id && ($to=get_post_type_archive_link('himachal_news'))){ wp_safe_redirect($to,301); exit; }
+},0);
+add_filter('aioseo_sitemap_exclude_posts',function($ids){ if($id=himachal_old_news_page_id()) $ids[]=$id; return $ids; });
 
 function himachal_is_seo_plugin_active(){
   return defined('AIOSEO_VERSION') || function_exists('aioseo') || defined('WPSEO_VERSION') || defined('RANK_MATH_VERSION');
@@ -35,6 +65,7 @@ function himachal_share_image(){
 /* ---- All in One SEO ---- */
 
 add_filter('aioseo_facebook_tags',function($tags){
+  $tags['og:site_name']=himachal_site_name();
   if(empty($tags['og:image']) && ($img=himachal_share_image())){
     $tags['og:image']=$img['url'];
     if(is_ssl()) $tags['og:image:secure_url']=$img['url'];
@@ -54,6 +85,7 @@ add_filter('aioseo_twitter_tags',function($tags){
 add_filter('aioseo_title',function($title){
   if($t=himachal_archive_type()) return himachal_opt("ht_{$t}_seo_title") ?: $title;
   if(is_singular('district')) return trim((string)get_post_meta(get_queried_object_id(),'seo_title',true)) ?: $title;
+  if(is_singular('himachal_news')) return himachal_text(get_the_title(get_queried_object_id())); // already says Himachal; the suffix only made it too long
   return $title;
 },20);
 
@@ -71,7 +103,19 @@ add_action('wp_head',function(){
   foreach($tags as $k=>$v) if($v && !is_wp_error($v)) echo '<meta property="'.esc_attr($k).'" content="'.esc_attr($v).'">'."\n";
 },3);
 
-add_filter('aioseo_schema_output',function($graphs){ return himachal_schema_people(array_merge((array)$graphs,himachal_schema_nodes())); });
+add_filter('aioseo_schema_output',function($graphs){ return himachal_schema_names(himachal_schema_people(array_merge((array)$graphs,himachal_schema_nodes()))); });
+
+/** One name for the site everywhere, and a plain statement that it is not the government site. */
+function himachal_schema_names($nodes){
+  $home=home_url('/');
+  foreach($nodes as &$n){
+    if(!is_array($n)) continue;
+    if(($n['@id'] ?? '')===$home.'#organization'){ $n['name']=himachal_site_name(); $n['description']='An independent travel guide to Himachal Pradesh. Not the official website of the Himachal Pradesh government or its tourism department.'; }
+    if(($n['@id'] ?? '')===$home.'#website'){ $n['name']=himachal_site_name(); $n['alternateName']='Himachal Tourism travel guide'; }
+  }
+  unset($n);
+  return $nodes;
+}
 
 /**
  * AIOSEO names the WordPress login as the author. Use the names visitors see instead:
@@ -80,6 +124,7 @@ add_filter('aioseo_schema_output',function($graphs){ return himachal_schema_peop
 function himachal_schema_people($nodes){
   if(!is_singular() || is_front_page()) return $nodes;
   $home=home_url('/'); $id=get_queried_object_id(); $team_url=home_url('/about-the-team/');
+  $automatic=is_singular('himachal_news'); // put together by a script, so no person is named as reviewer
   $team=array('@type'=>'Organization','name'=>trim((string)get_post_meta($id,'content_author',true)) ?: 'Himachal Tourism Editorial Team','url'=>$team_url,'parentOrganization'=>array('@id'=>$home.'#organization'));
   $reviewer=trim((string)get_post_meta($id,'content_reviewer',true)) ?: 'Sumeet Kaura';
   $person=array('@type'=>'Person','@id'=>$team_url.'#'.sanitize_title($reviewer),'name'=>$reviewer,'url'=>$team_url,'worksFor'=>array('@id'=>$home.'#organization'));
@@ -103,13 +148,13 @@ function himachal_schema_people($nodes){
       if(empty($n['author'])) $n['author']=$team;
       if($cites && empty($n['citation'])) $n['citation']=$cites;
     }
-    if($t==='WebPage' || (is_array($t) && in_array('WebPage',$t,true))){
+    if(!$automatic && ($t==='WebPage' || (is_array($t) && in_array('WebPage',$t,true)))){
       $n['reviewedBy']=array('@id'=>$person['@id']);
       if($reviewed && strtotime($reviewed)) $n['lastReviewed']=gmdate('Y-m-d',strtotime($reviewed));
     }
   }
   unset($n);
-  $out[]=$person;
+  if(!$automatic) $out[]=$person;
   return $out;
 }
 

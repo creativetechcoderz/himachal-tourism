@@ -16,7 +16,10 @@ function himachal_site_name(){ return 'Himachal-Tourism.com'; }
 function himachal_is_noindex_view(){ return is_singular('himachal_news') || is_date(); }
 
 add_filter('aioseo_robots_meta',function($a){
-  if(himachal_is_noindex_view()){ $a=(array)$a; unset($a['index']); $a['noindex']='noindex'; }
+  $a=(array)$a;
+  if(himachal_is_noindex_view()){ unset($a['index']); $a['noindex']='noindex'; }
+  // Page 2 onwards of a list may stay out of the index, but its links must be followed or older posts are never found.
+  if(is_paged() && !empty($a['nofollow'])) unset($a['nofollow']);
   return $a;
 });
 add_filter('wp_robots',function($r){

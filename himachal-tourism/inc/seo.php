@@ -285,3 +285,46 @@ add_action('wp_head',function(){
   }
   if($nodes) echo '<script type="application/ld+json">'.wp_json_encode(array('@context'=>'https://schema.org','@graph'=>$nodes),JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE|JSON_HEX_TAG).'</script>'."\n";
 },20);
+
+/* ---- llms.txt ---- */
+
+/**
+ * /llms.txt for AI search tools (llmstxt.org format). The Hostinger plugin's version lists only posts
+ * and pages, so the theme serves one with the travel guides as well. News round-ups are left out,
+ * as they are left out of search. Turn off Hostinger's llms.txt, or its file is served instead of this.
+ */
+function himachal_llms_txt(){
+  $cached=get_transient('himachal_llms_txt');
+  if($cached) return $cached;
+  $line=function($id){
+    $desc=trim((string)get_post_meta($id,'seo_description',true));
+    if(!$desc && class_exists('\AIOSEO\Plugin\Common\Models\Post')){ $m=\AIOSEO\Plugin\Common\Models\Post::getPost($id); $desc=$m && !empty($m->description) && strpos($m->description,'#')===false ? $m->description : ''; }
+    if(!$desc) $desc=himachal_text(get_post_meta($id,'answer_first',true) ?: get_the_excerpt($id));
+    $desc=wp_html_excerpt(himachal_text($desc),220,'…');
+    return '- ['.himachal_text(get_the_title($id)).']('.get_permalink($id).')'.($desc ? ': '.$desc : '');
+  };
+  $out=array('# '.himachal_site_name(),'','> An independent travel guide to Himachal Pradesh, India: all 12 districts, destinations, treks, routes and practical trip planning. Not the official website of the Himachal Pradesh government.','',
+    'Guides give heights, distances, seasons, permits and rules with linked sources, and each page shows when it was last reviewed. Daily news round-ups are automatic and are not listed here.');
+  $groups=array('travel_guide'=>'Travel guides','district'=>'Districts','destination'=>'Destinations','activity'=>'Things to do','post'=>'Blog');
+  foreach($groups as $type=>$label){
+    $ids=get_posts(array('post_type'=>$type,'post_status'=>'publish','posts_per_page'=>300,'orderby'=>$type==='post'?'date':'title','order'=>$type==='post'?'DESC':'ASC','fields'=>'ids','no_found_rows'=>true));
+    if(!$ids) continue;
+    $out[]=''; $out[]='## '.$label; $out[]='';
+    foreach($ids as $id) $out[]=$line($id);
+  }
+  $out[]=''; $out[]='## About'; $out[]='';
+  foreach(array('about','about-the-team','editorial-policy','corrections','contact') as $slug) if(($p=get_page_by_path($slug)) && $p->post_status==='publish') $out[]=$line($p->ID);
+  $txt=implode("\n",$out)."\n";
+  set_transient('himachal_llms_txt',$txt,6*HOUR_IN_SECONDS);
+  return $txt;
+}
+add_action('save_post',function(){ delete_transient('himachal_llms_txt'); });
+add_action('parse_request',function(){
+  $path=trim((string)parse_url($_SERVER['REQUEST_URI'] ?? '',PHP_URL_PATH),'/');
+  if($path!=='llms.txt') return;
+  status_header(200);
+  header('Content-Type: text/plain; charset=UTF-8');
+  header('X-Robots-Tag: noindex');
+  echo himachal_llms_txt();
+  exit;
+},0);

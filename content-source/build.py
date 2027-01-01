@@ -212,6 +212,8 @@ man_extra['s-road']=dict(type='travel_guide',slug='himachal-road-status',label='
 man_extra['e-editorial']=dict(type='page',slug='editorial-policy',label='Editorial policy: say plainly that the daily news round-up is automatic',mode='fix',fields={},
     swap=[['A person reviews every page before it is published','A person reviews every guide and blog post before it is published'],
           ['that did not happen.</p>','that did not happen.</p><p>The one exception is the daily news round-up in our <a href="/himachal-news/">News</a> section. A script puts it together each morning from headlines published by established news outlets and links to their reports. No person reviews it before it goes live, each round-up says so, and we keep these round-ups out of search results. Our guides never rely on a round-up alone.</p>']])
+man_extra['e-winter-links']=dict(type='post',slug='winter-road-trip-safety-himachal',label='Winter road trip post: link to the New Year and January guides',mode='fix',fields={},
+    swap=[['<h2>Frequently asked questions</h2>','<h2>Plan your winter dates</h2><p>If you are going over the holidays, read <a href="/new-year-in-himachal/">New Year in Himachal</a> for where to stay and how busy the roads get. For snow, cold and events later in the season, see <a href="/himachal-in-january/">Himachal in January</a>.</p><h2>Frequently asked questions</h2>']])
 # Rule changes (rules-*.json, see apply_rules.py): the same swaps, applied to the live pages.
 for _rf in sorted(_g.glob('rules-*.json')):
     for k,v in json.load(open(_rf,encoding='utf-8'))['pages'].items():

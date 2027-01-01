@@ -14,7 +14,7 @@ import xml.etree.ElementTree as ET
 
 WP_URL = os.environ.get('WP_URL', 'https://himachal-tourism.com').rstrip('/')
 DRY = '--dry-run' in sys.argv
-UA = 'HimachalNewsBot/1.1 (+https://himachal-tourism.com/himachal-news/)'
+UA = 'HimachalNewsBot/1.2 (+https://himachal-tourism.com/himachal-news/)'
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 
 QUERIES = [
@@ -53,6 +53,15 @@ def headlines():
             if when < since or key in seen or not any(src.lower() == t.lower() for t in TRUSTED): continue
             if re.search(r'\bvideo\b|\bwatch\b|in pics|photos:|\blive updates\b|\bquiz\b', title, re.I): continue
             # Another state named and Himachal not: skip (Mandi and Kangra are also place names in J&K).
+            # Another state named before Himachal: the story is mainly about that state.
+            other = re.search(r'jammu|kashmir|j&k|\bj-k\b|ladakh|uttarakhand|poonch|srinagar|punjab|haryana|nepal', title, re.I)
+            if other and 'himachal' in title.lower() and other.start() < title.lower().index('himachal'): continue
+            # A month other than this, last or next one in the title: an old story Google re-dated.
+            now = dt.datetime.now(IST)
+            ok = {(now.month + d - 1) % 12 + 1 for d in (-1, 0, 1)}
+            names = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec']
+            ms = re.findall(r'\b(jan(?:uary)?|feb(?:ruary)?|march|april|may(?= \d)|june|july|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\b', title, re.I)
+            if any(names.index(m.lower()[:3]) + 1 not in ok for m in ms): continue
             if 'himachal' not in title.lower() and re.search(r'jammu|kashmir|j&k|\bj-k\b|ladakh|uttarakhand|poonch|srinagar|punjab|haryana|nepal', title, re.I): continue
             if 'himachal' not in title.lower() and not re.search(r'shimla|manali|rohtang|atal tunnel|spiti|kinnaur|kullu|dharamshala|chamba|kangra|mandi|solan|kasauli|dalhousie', title, re.I): continue
             seen.add(key)
@@ -139,7 +148,7 @@ def resolve_links(groups):
                 i['link'] = publisher_link(i['link']) or i['link']
                 time.sleep(1)
     # Video clips are not reports a traveller can read.
-    video = re.compile(r'/videos?/|videoshow|short-videos|/et-tv/|/watch/|youtube\.com', re.I)
+    video = re.compile(r'/videos?/|/shorts/|videoshow|short-videos|/et-tv/|/watch/|youtube\.com', re.I)
     for g in groups: g[3][:] = [i for i in g[3] if not video.search(i['link'] or '')]
     groups[:] = [g for g in groups if g[3]]
 
